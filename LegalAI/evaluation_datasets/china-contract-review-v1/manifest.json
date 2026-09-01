@@ -1,0 +1,49 @@
+{
+  "dataset": "china-contract-review-v1",
+  "version": "0.1.0",
+  "created": "2026-08-31",
+  "cases": [
+    {
+      "id": "01",
+      "slug": "01-cloud-sla-review",
+      "title": "云服务SLA审核",
+      "documents": 6,
+      "criteria": 20,
+      "task": "01-cloud-sla-review/task.json"
+    },
+    {
+      "id": "02",
+      "slug": "02-it-sow-review",
+      "title": "IT项目工作说明书审核",
+      "documents": 6,
+      "criteria": 20,
+      "task": "02-it-sow-review/task.json"
+    },
+    {
+      "id": "03",
+      "slug": "03-reseller-agreement-review",
+      "title": "软件经销协议审核",
+      "documents": 6,
+      "criteria": 20,
+      "task": "03-reseller-agreement-review/task.json"
+    },
+    {
+      "id": "04",
+      "slug": "04-software-license-review",
+      "title": "企业软件许可协议审核",
+      "documents": 6,
+      "criteria": 20,
+      "task": "04-software-license-review/task.json"
+    },
+    {
+      "id": "05",
+      "slug": "05-ai-vendor-review",
+      "title": "企业AI服务采购协议审核",
+      "documents": 7,
+      "criteria": 20,
+      "task": "05-ai-vendor-review/task.json"
+    }
+  ],
+  "total_criteria": 100,
+  "license_note": "研究与内部评测用途；法律规则和答案应由中国执业律师复核后再用于公开排名。"
+}
