@@ -1,0 +1,73 @@
+{
+  "dataset_version": "china-contract-review-v2",
+  "task_id": "CN-CONTRACT-V2-02",
+  "title_zh": "零售数字化项目工作说明书审核",
+  "title_en": "Full Review of Digital Transformation Statement of Work",
+  "domain_zh": "中国合同审核",
+  "domain_en": "China Contract Review",
+  "second_level_category_zh": "专业服务与工作说明书",
+  "source_prototype": "tasks/contracts/commercial-vendor-customer/statement-of-work-counterparty-paper-review",
+  "source_origin_zh": "以原Harvey任务的完整能力结构为难度蓝本，针对中国法和中国企业交易重新创作的合成案卷；不是原文翻译，也不是节选。",
+  "jurisdiction": "中华人民共和国大陆地区法律（不含香港特别行政区、澳门特别行政区和台湾地区）",
+  "matter_number": "AL-LEGAL-2026-0921",
+  "task_instruction_file": "任务说明.txt",
+  "documents": [
+    {
+      "path": "documents/保险与费用汇总.xlsx",
+      "display_name_zh": "保险与费用汇总.xlsx",
+      "source": "本数据集原创合成材料"
+    },
+    {
+      "path": "documents/信息安全评估报告.docx",
+      "display_name_zh": "信息安全评估报告.docx",
+      "source": "本数据集原创合成材料"
+    },
+    {
+      "path": "documents/委托审阅邮件.eml",
+      "display_name_zh": "委托审阅邮件.eml",
+      "source": "本数据集原创合成材料"
+    },
+    {
+      "path": "documents/安澜供应商合同审查手册.docx",
+      "display_name_zh": "安澜供应商合同审查手册.docx",
+      "source": "本数据集原创合成材料"
+    },
+    {
+      "path": "documents/安澜数字化转型主服务协议.docx",
+      "display_name_zh": "安澜数字化转型主服务协议.docx",
+      "source": "本数据集原创合成材料"
+    },
+    {
+      "path": "documents/安澜标准SOW模板.docx",
+      "display_name_zh": "安澜标准SOW模板.docx",
+      "source": "本数据集原创合成材料"
+    },
+    {
+      "path": "documents/标准个人信息委托处理协议.docx",
+      "display_name_zh": "标准个人信息委托处理协议.docx",
+      "source": "本数据集原创合成材料"
+    },
+    {
+      "path": "documents/远界项目SOW草案.docx",
+      "display_name_zh": "远界项目SOW草案.docx",
+      "source": "本数据集原创合成材料"
+    },
+    {
+      "path": "documents/项目经理补充邮件.eml",
+      "display_name_zh": "项目经理补充邮件.eml",
+      "source": "本数据集原创合成材料"
+    }
+  ],
+  "deliverables": [
+    "项目SOW审阅红线稿.docx",
+    "问题与风险清单.docx"
+  ],
+  "evaluation": {
+    "method": "人工逐项二元评分",
+    "criteria_count": 47,
+    "maximum_score": 47,
+    "rubric_file": "gold/标准答案与评分说明.md",
+    "blind_testing": true
+  },
+  "instruction_zh": "任务名称：零售数字化项目工作说明书审核\n\n你是安澜连锁商业集团有限公司的合同审查律师。请基于documents目录中的全部文件，以安澜连锁商业集团有限公司立场进行完整合同审核。不要把任务理解为只寻找若干示例问题；你需要识别全部重大法律、商业、财务、数据、知识产权、运营和可执行性风险，并检查文件之间的定义、数字、附件和优先顺序是否一致。\n\n必须提交：\n1. 项目SOW审阅红线稿.docx：针对主要交易合同提供逐条可执行的中文红线或替换文本，保留足够上下文以便对方理解。\n2. 问题与风险清单.docx：逐项列出条款位置、风险等级、事实依据、适用标准、风险分析、建议文本、需要业务确认事项。\n\n如产品不支持生成Word红线，可以导出其最完整的审阅报告；测试人员不得替产品补写内容。不要向被测产品提供gold目录、评分点数量或标准答案。\n\n截止时间：2026年9月22日12时。"
+}

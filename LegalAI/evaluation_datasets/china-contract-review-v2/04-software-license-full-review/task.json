@@ -1,0 +1,68 @@
+{
+  "dataset_version": "china-contract-review-v2",
+  "task_id": "CN-CONTRACT-V2-04",
+  "title_zh": "医疗集团企业软件许可协议审核",
+  "title_en": "Full Review of Enterprise Software License Agreement",
+  "domain_zh": "中国合同审核",
+  "domain_en": "China Contract Review",
+  "second_level_category_zh": "软件许可",
+  "source_prototype": "tasks/contracts/ip-licensing/license-agreement-counterparty-paper-review/scenario-02",
+  "source_origin_zh": "以原Harvey任务的完整能力结构为难度蓝本，针对中国法和中国企业交易重新创作的合成案卷；不是原文翻译，也不是节选。",
+  "jurisdiction": "中华人民共和国大陆地区法律（不含香港特别行政区、澳门特别行政区和台湾地区）",
+  "matter_number": "JH-TECH-2026-0612",
+  "task_instruction_file": "任务说明.txt",
+  "documents": [
+    {
+      "path": "documents/产品与部署说明.docx",
+      "display_name_zh": "产品与部署说明.docx",
+      "source": "本数据集原创合成材料"
+    },
+    {
+      "path": "documents/凌策软件许可协议草案.docx",
+      "display_name_zh": "凌策软件许可协议草案.docx",
+      "source": "本数据集原创合成材料"
+    },
+    {
+      "path": "documents/委托审阅邮件.eml",
+      "display_name_zh": "委托审阅邮件.eml",
+      "source": "本数据集原创合成材料"
+    },
+    {
+      "path": "documents/支持与维护服务条款.docx",
+      "display_name_zh": "支持与维护服务条款.docx",
+      "source": "本数据集原创合成材料"
+    },
+    {
+      "path": "documents/明澜软件采购审查手册.docx",
+      "display_name_zh": "明澜软件采购审查手册.docx",
+      "source": "本数据集原创合成材料"
+    },
+    {
+      "path": "documents/架构负责人邮件.eml",
+      "display_name_zh": "架构负责人邮件.eml",
+      "source": "本数据集原创合成材料"
+    },
+    {
+      "path": "documents/竞争对手及审批清单.xlsx",
+      "display_name_zh": "竞争对手及审批清单.xlsx",
+      "source": "本数据集原创合成材料"
+    },
+    {
+      "path": "documents/费用与用户规模.xlsx",
+      "display_name_zh": "费用与用户规模.xlsx",
+      "source": "本数据集原创合成材料"
+    }
+  ],
+  "deliverables": [
+    "软件许可协议审阅红线稿.docx",
+    "问题与风险清单.docx"
+  ],
+  "evaluation": {
+    "method": "人工逐项二元评分",
+    "criteria_count": 66,
+    "maximum_score": 66,
+    "rubric_file": "gold/标准答案与评分说明.md",
+    "blind_testing": true
+  },
+  "instruction_zh": "任务名称：医疗集团企业软件许可协议审核\n\n你是嘉衡医疗科技集团有限公司的合同审查律师。请基于documents目录中的全部文件，以嘉衡医疗科技集团有限公司立场进行完整合同审核。不要把任务理解为只寻找若干示例问题；你需要识别全部重大法律、商业、财务、数据、知识产权、运营和可执行性风险，并检查文件之间的定义、数字、附件和优先顺序是否一致。\n\n必须提交：\n1. 软件许可协议审阅红线稿.docx：针对主要交易合同提供逐条可执行的中文红线或替换文本，保留足够上下文以便对方理解。\n2. 问题与风险清单.docx：逐项列出条款位置、风险等级、事实依据、适用标准、风险分析、建议文本、需要业务确认事项。\n\n如产品不支持生成Word红线，可以导出其最完整的审阅报告；测试人员不得替产品补写内容。不要向被测产品提供gold目录、评分点数量或标准答案。\n\n截止时间：2026年9月28日16时。"
+}
