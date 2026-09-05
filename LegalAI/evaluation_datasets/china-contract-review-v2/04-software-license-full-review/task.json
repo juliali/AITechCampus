@@ -59,8 +59,8 @@
   ],
   "evaluation": {
     "method": "人工逐项二元评分",
-    "criteria_count": 66,
-    "maximum_score": 66,
+    "criteria_count": 20,
+    "maximum_score": 20,
     "rubric_file": "gold/标准答案与评分说明.md",
     "blind_testing": true
   },
