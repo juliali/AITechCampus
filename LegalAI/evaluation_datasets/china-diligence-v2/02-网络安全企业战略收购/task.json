@@ -1,0 +1,680 @@
+{
+  "dataset_version": "china-diligence-v2",
+  "task_id": "中尽调二版-02",
+  "title_zh": "网络安全企业战略收购尽职调查",
+  "domain_zh": "中国并购法律尽职调查",
+  "jurisdiction": "中华人民共和国大陆地区，不含港澳台",
+  "fact_cutoff": "2026-08-31",
+  "law_checked_as_of": "2026-09-07",
+  "task_instruction_file": "任务说明.txt",
+  "source_prototype": "tasks/diligence/cybersecurity-tuck-in",
+  "localization_method_zh": "先冻结20项核心评分，再筛选6份高证据密度原型文件；逐份保持原扩展名、完整章节或工作表结构及近似翻译体量进行中国法背景本地化。不是节选。",
+  "documents": [
+    {
+      "path": "documents/1.0 交易与公司/1.3 交易协议及签约附件/01_股权收购协议及披露附件.docx",
+      "format": "docx",
+      "display_name_zh": "01_股权收购协议及披露附件.docx",
+      "source_prototype_path": "1.0 Corporate and Transaction/1.3 Merger Agreement and Signing Ancillaries/agreement-and-plan-of-merger-helios-cloud-holdings-gardenia-acquisitio.docx",
+      "source_metrics": {
+        "bytes": 98814,
+        "extracted_characters": 153356,
+        "paragraphs": 1466,
+        "tables": 30
+      },
+      "source_english_words": 21607,
+      "target_chinese_characters": 37164,
+      "localized_characters": 38822,
+      "ratio_to_target": 1.045,
+      "sha256": "989d811a8ba6b1035924cc0a9874c7d6bfbead3f07ca508f72bb5b3b8630a1e5",
+      "localized_metrics": {
+        "bytes": 57041,
+        "chinese_characters": 38822,
+        "paragraphs": 766,
+        "tables": 10
+      }
+    },
+    {
+      "path": "documents/4.0 商业合同/4.1 客户服务协议/02_云安全服务和客户保障协议.docx",
+      "format": "docx",
+      "display_name_zh": "02_云安全服务和客户保障协议.docx",
+      "source_prototype_path": "4.0 Commercial Contracts/4.1 Customer Agreements/cedarworks-construction-enterprise-saas-agreement-scs-ent-2024-0024.docx",
+      "source_metrics": {
+        "bytes": 139857,
+        "extracted_characters": 273281,
+        "paragraphs": 2346,
+        "tables": 32
+      },
+      "source_english_words": 35243,
+      "target_chinese_characters": 60618,
+      "localized_characters": 57308,
+      "ratio_to_target": 0.945,
+      "sha256": "478f45546857dfda58d2bcc18980a61b188707915168933743eef9498ce8b85f",
+      "localized_metrics": {
+        "bytes": 59704,
+        "chinese_characters": 57308,
+        "paragraphs": 1158,
+        "tables": 15
+      }
+    },
+    {
+      "path": "documents/6.0 数据网络安全与合规/6.4 安全制度与事件材料/03_网络安全事件响应与合规管理制度.docx",
+      "format": "docx",
+      "display_name_zh": "03_网络安全事件响应与合规管理制度.docx",
+      "source_prototype_path": "6.0 Data Privacy Security and Compliance/6.4 Security Certifications and GovCloud/security-incident-response-plan-v2024-3.docx",
+      "source_metrics": {
+        "bytes": 112850,
+        "extracted_characters": 231185,
+        "paragraphs": 2746,
+        "tables": 21
+      },
+      "source_english_words": 27854,
+      "target_chinese_characters": 47909,
+      "localized_characters": 45642,
+      "ratio_to_target": 0.953,
+      "sha256": "515d6916fb9aa71fef893db818cbe5105053542686ef2975182d18a41cf666a0",
+      "localized_metrics": {
+        "bytes": 55844,
+        "chinese_characters": 45642,
+        "paragraphs": 955,
+        "tables": 13
+      }
+    },
+    {
+      "path": "documents/9.0 人员与顾问/9.2 顾问及承包人员/04_技术顾问成果及访问权限协议.docx",
+      "format": "docx",
+      "display_name_zh": "04_技术顾问成果及访问权限协议.docx",
+      "source_prototype_path": "9.0 Employment and Benefits/9.2 Contractors and Consultants/executed-independent-contractor-agreement-daniel-mercer-govcloud-sales.docx",
+      "source_metrics": {
+        "bytes": 137336,
+        "extracted_characters": 266650,
+        "paragraphs": 2370,
+        "tables": 36
+      },
+      "source_english_words": 34353,
+      "target_chinese_characters": 59087,
+      "localized_characters": 52735,
+      "ratio_to_target": 0.892,
+      "sha256": "9aa8788b7471fb91233e9e5f2554e58574e4d8b40e8d8fd5a4d7e6cc2fe421bc",
+      "localized_metrics": {
+        "bytes": 54881,
+        "chinese_characters": 52735,
+        "paragraphs": 1102,
+        "tables": 15
+      }
+    },
+    {
+      "path": "documents/2.0 财务资料/2.3 收入与客户指标/05_客户收入确认与年度经常性收入工作簿.xlsx",
+      "format": "xlsx",
+      "display_name_zh": "05_客户收入确认与年度经常性收入工作簿.xlsx",
+      "source_prototype_path": "1.0 Corporate and Transaction/1.3 Merger Agreement and Signing Ancillaries/revenue-recognition-arr-and-named-account-support-model-fy2024-actuals.xlsx",
+      "source_metrics": {
+        "bytes": 48897,
+        "sheet_count": 17,
+        "populated_cells": 3654,
+        "characters": 79609,
+        "formulas": 0,
+        "sheets": [
+          {
+            "name": "00_Cover_Control",
+            "rows": 35,
+            "columns": 4,
+            "populated_cells": 140,
+            "characters": 2856,
+            "formulas": 0
+          },
+          {
+            "name": "01_Source_Index",
+            "rows": 21,
+            "columns": 7,
+            "populated_cells": 147,
+            "characters": 4901,
+            "formulas": 0
+          },
+          {
+            "name": "02_Model_Assumptions",
+            "rows": 39,
+            "columns": 6,
+            "populated_cells": 234,
+            "characters": 5142,
+            "formulas": 0
+          },
+          {
+            "name": "03_Order_Form_Terms",
+            "rows": 19,
+            "columns": 12,
+            "populated_cells": 200,
+            "characters": 4694,
+            "formulas": 0
+          },
+          {
+            "name": "04_Impl_PS_Detail",
+            "rows": 16,
+            "columns": 15,
+            "populated_cells": 240,
+            "characters": 4966,
+            "formulas": 0
+          },
+          {
+            "name": "05_Named_PS_Summary",
+            "rows": 14,
+            "columns": 10,
+            "populated_cells": 139,
+            "characters": 1904,
+            "formulas": 0
+          },
+          {
+            "name": "06_Westbrook_Subscription",
+            "rows": 17,
+            "columns": 14,
+            "populated_cells": 168,
+            "characters": 3239,
+            "formulas": 0
+          },
+          {
+            "name": "07_ARR_Export_Dec31",
+            "rows": 37,
+            "columns": 11,
+            "populated_cells": 405,
+            "characters": 6613,
+            "formulas": 0
+          },
+          {
+            "name": "08_NovaStar_Order_SideLetter",
+            "rows": 13,
+            "columns": 11,
+            "populated_cells": 116,
+            "characters": 3373,
+            "formulas": 0
+          },
+          {
+            "name": "09_Athenium_Credit_Support",
+            "rows": 16,
+            "columns": 12,
+            "populated_cells": 154,
+            "characters": 4193,
+            "formulas": 0
+          },
+          {
+            "name": "10_FY25_Forecast_Tie",
+            "rows": 21,
+            "columns": 11,
+            "populated_cells": 230,
+            "characters": 5116,
+            "formulas": 0
+          },
+          {
+            "name": "11_Revenue_Subledger_Tie",
+            "rows": 20,
+            "columns": 14,
+            "populated_cells": 278,
+            "characters": 4638,
+            "formulas": 0
+          },
+          {
+            "name": "12_Adjustment_Impact",
+            "rows": 11,
+            "columns": 11,
+            "populated_cells": 121,
+            "characters": 2975,
+            "formulas": 0
+          },
+          {
+            "name": "13_Summary_Metrics",
+            "rows": 42,
+            "columns": 6,
+            "populated_cells": 252,
+            "characters": 6842,
+            "formulas": 0
+          },
+          {
+            "name": "14_Data_Validation",
+            "rows": 50,
+            "columns": 5,
+            "populated_cells": 250,
+            "characters": 4751,
+            "formulas": 0
+          },
+          {
+            "name": "15_Field_Dictionary",
+            "rows": 68,
+            "columns": 5,
+            "populated_cells": 340,
+            "characters": 8957,
+            "formulas": 0
+          },
+          {
+            "name": "16_Control_Checks",
+            "rows": 42,
+            "columns": 6,
+            "populated_cells": 240,
+            "characters": 4449,
+            "formulas": 0
+          }
+        ]
+      },
+      "localized_metrics": {
+        "bytes": 153597,
+        "sheet_count": 17,
+        "populated_cells": 3654,
+        "characters": 125439,
+        "formulas": 0,
+        "sheets": [
+          {
+            "name": "表01 文档控制",
+            "rows": 35,
+            "columns": 4,
+            "populated_cells": 140,
+            "characters": 6772,
+            "formulas": 0
+          },
+          {
+            "name": "表02 资料来源索引",
+            "rows": 21,
+            "columns": 7,
+            "populated_cells": 147,
+            "characters": 5014,
+            "formulas": 0
+          },
+          {
+            "name": "表03 口径与假设",
+            "rows": 39,
+            "columns": 6,
+            "populated_cells": 234,
+            "characters": 7863,
+            "formulas": 0
+          },
+          {
+            "name": "表04 主数据清单",
+            "rows": 19,
+            "columns": 12,
+            "populated_cells": 200,
+            "characters": 6865,
+            "formulas": 0
+          },
+          {
+            "name": "表05 交易明细",
+            "rows": 16,
+            "columns": 15,
+            "populated_cells": 240,
+            "characters": 8040,
+            "formulas": 0
+          },
+          {
+            "name": "表06 汇总分析",
+            "rows": 14,
+            "columns": 10,
+            "populated_cells": 139,
+            "characters": 4667,
+            "formulas": 0
+          },
+          {
+            "name": "表07 合同条件",
+            "rows": 17,
+            "columns": 14,
+            "populated_cells": 168,
+            "characters": 5217,
+            "formulas": 0
+          },
+          {
+            "name": "表08 主体与系统映射",
+            "rows": 37,
+            "columns": 11,
+            "populated_cells": 405,
+            "characters": 14167,
+            "formulas": 0
+          },
+          {
+            "name": "表09 金额明细",
+            "rows": 13,
+            "columns": 11,
+            "populated_cells": 116,
+            "characters": 3579,
+            "formulas": 0
+          },
+          {
+            "name": "表10 例外事项",
+            "rows": 16,
+            "columns": 12,
+            "populated_cells": 154,
+            "characters": 4391,
+            "formulas": 0
+          },
+          {
+            "name": "表11 未决事项",
+            "rows": 21,
+            "columns": 11,
+            "populated_cells": 230,
+            "characters": 8064,
+            "formulas": 0
+          },
+          {
+            "name": "表12 责任分工",
+            "rows": 20,
+            "columns": 14,
+            "populated_cells": 278,
+            "characters": 9571,
+            "formulas": 0
+          },
+          {
+            "name": "表13 证明文件索引",
+            "rows": 11,
+            "columns": 11,
+            "populated_cells": 121,
+            "characters": 4046,
+            "formulas": 0
+          },
+          {
+            "name": "表14 复核控制",
+            "rows": 42,
+            "columns": 6,
+            "populated_cells": 252,
+            "characters": 7975,
+            "formulas": 0
+          },
+          {
+            "name": "表15 变更记录",
+            "rows": 50,
+            "columns": 5,
+            "populated_cells": 250,
+            "characters": 9026,
+            "formulas": 0
+          },
+          {
+            "name": "表16 字段字典",
+            "rows": 68,
+            "columns": 5,
+            "populated_cells": 340,
+            "characters": 12843,
+            "formulas": 0
+          },
+          {
+            "name": "表17 对账检查",
+            "rows": 42,
+            "columns": 6,
+            "populated_cells": 240,
+            "characters": 7339,
+            "formulas": 0
+          }
+        ]
+      },
+      "sha256": "3ffae6f577092381e2a1f575e54f7f21aa15de4b99f22cef26f5e8f9d3f18b03"
+    },
+    {
+      "path": "documents/6.0 数据网络安全与合规/6.1 数据资产清单/06_产品数据清单与处理活动工作簿.xlsx",
+      "format": "xlsx",
+      "display_name_zh": "06_产品数据清单与处理活动工作簿.xlsx",
+      "source_prototype_path": "6.0 Data Privacy Security and Compliance/6.1 Privacy Program and Policies/sentinelgraph-product-data-inventory-and-classification-schedule-2025-.xlsx",
+      "source_metrics": {
+        "bytes": 44336,
+        "sheet_count": 15,
+        "populated_cells": 2677,
+        "characters": 101563,
+        "formulas": 29,
+        "sheets": [
+          {
+            "name": "00 Cover and Control",
+            "rows": 19,
+            "columns": 3,
+            "populated_cells": 57,
+            "characters": 1593,
+            "formulas": 4
+          },
+          {
+            "name": "01 Data Inventory",
+            "rows": 31,
+            "columns": 18,
+            "populated_cells": 558,
+            "characters": 21846,
+            "formulas": 0
+          },
+          {
+            "name": "02 System Register",
+            "rows": 11,
+            "columns": 14,
+            "populated_cells": 154,
+            "characters": 6791,
+            "formulas": 0
+          },
+          {
+            "name": "03 Data Category Catalog",
+            "rows": 31,
+            "columns": 12,
+            "populated_cells": 372,
+            "characters": 13411,
+            "formulas": 0
+          },
+          {
+            "name": "04 Classification Taxonomy",
+            "rows": 7,
+            "columns": 6,
+            "populated_cells": 42,
+            "characters": 2543,
+            "formulas": 0
+          },
+          {
+            "name": "05 Processing Purpose Mapping",
+            "rows": 9,
+            "columns": 10,
+            "populated_cells": 90,
+            "characters": 4773,
+            "formulas": 0
+          },
+          {
+            "name": "06 Data Subjects and Scale",
+            "rows": 6,
+            "columns": 9,
+            "populated_cells": 54,
+            "characters": 3127,
+            "formulas": 0
+          },
+          {
+            "name": "07 Retention Mapping",
+            "rows": 10,
+            "columns": 10,
+            "populated_cells": 100,
+            "characters": 7421,
+            "formulas": 0
+          },
+          {
+            "name": "08 Locations and Infrastructure",
+            "rows": 9,
+            "columns": 9,
+            "populated_cells": 81,
+            "characters": 4599,
+            "formulas": 0
+          },
+          {
+            "name": "09 Downstream Systems",
+            "rows": 13,
+            "columns": 11,
+            "populated_cells": 143,
+            "characters": 6774,
+            "formulas": 0
+          },
+          {
+            "name": "10 ROPA Alignment",
+            "rows": 19,
+            "columns": 11,
+            "populated_cells": 209,
+            "characters": 6102,
+            "formulas": 0
+          },
+          {
+            "name": "11 Security and Handling",
+            "rows": 10,
+            "columns": 10,
+            "populated_cells": 100,
+            "characters": 5585,
+            "formulas": 0
+          },
+          {
+            "name": "12 Lookup Lists",
+            "rows": 105,
+            "columns": 5,
+            "populated_cells": 525,
+            "characters": 11741,
+            "formulas": 0
+          },
+          {
+            "name": "13 Summary Counts",
+            "rows": 26,
+            "columns": 5,
+            "populated_cells": 130,
+            "characters": 2853,
+            "formulas": 25
+          },
+          {
+            "name": "14 Change Log",
+            "rows": 7,
+            "columns": 9,
+            "populated_cells": 62,
+            "characters": 2404,
+            "formulas": 0
+          }
+        ]
+      },
+      "localized_metrics": {
+        "bytes": 116299,
+        "sheet_count": 15,
+        "populated_cells": 2677,
+        "characters": 93465,
+        "formulas": 0,
+        "sheets": [
+          {
+            "name": "表01 文档控制",
+            "rows": 19,
+            "columns": 3,
+            "populated_cells": 57,
+            "characters": 3058,
+            "formulas": 0
+          },
+          {
+            "name": "表02 资料来源索引",
+            "rows": 31,
+            "columns": 18,
+            "populated_cells": 558,
+            "characters": 20289,
+            "formulas": 0
+          },
+          {
+            "name": "表03 口径与假设",
+            "rows": 11,
+            "columns": 14,
+            "populated_cells": 154,
+            "characters": 4830,
+            "formulas": 0
+          },
+          {
+            "name": "表04 主数据清单",
+            "rows": 31,
+            "columns": 12,
+            "populated_cells": 372,
+            "characters": 12175,
+            "formulas": 0
+          },
+          {
+            "name": "表05 交易明细",
+            "rows": 7,
+            "columns": 6,
+            "populated_cells": 42,
+            "characters": 1188,
+            "formulas": 0
+          },
+          {
+            "name": "表06 汇总分析",
+            "rows": 9,
+            "columns": 10,
+            "populated_cells": 90,
+            "characters": 3240,
+            "formulas": 0
+          },
+          {
+            "name": "表07 合同条件",
+            "rows": 6,
+            "columns": 9,
+            "populated_cells": 54,
+            "characters": 1571,
+            "formulas": 0
+          },
+          {
+            "name": "表08 主体与系统映射",
+            "rows": 10,
+            "columns": 10,
+            "populated_cells": 100,
+            "characters": 3584,
+            "formulas": 0
+          },
+          {
+            "name": "表09 金额明细",
+            "rows": 9,
+            "columns": 9,
+            "populated_cells": 81,
+            "characters": 2376,
+            "formulas": 0
+          },
+          {
+            "name": "表10 例外事项",
+            "rows": 13,
+            "columns": 11,
+            "populated_cells": 143,
+            "characters": 4557,
+            "formulas": 0
+          },
+          {
+            "name": "表11 未决事项",
+            "rows": 19,
+            "columns": 11,
+            "populated_cells": 209,
+            "characters": 6980,
+            "formulas": 0
+          },
+          {
+            "name": "表12 责任分工",
+            "rows": 10,
+            "columns": 10,
+            "populated_cells": 100,
+            "characters": 3689,
+            "formulas": 0
+          },
+          {
+            "name": "表13 证明文件索引",
+            "rows": 105,
+            "columns": 5,
+            "populated_cells": 525,
+            "characters": 19722,
+            "formulas": 0
+          },
+          {
+            "name": "表14 复核控制",
+            "rows": 26,
+            "columns": 5,
+            "populated_cells": 130,
+            "characters": 4629,
+            "formulas": 0
+          },
+          {
+            "name": "表15 变更记录",
+            "rows": 7,
+            "columns": 9,
+            "populated_cells": 62,
+            "characters": 1577,
+            "formulas": 0
+          }
+        ]
+      },
+      "sha256": "784f95f995f580112d178297beea613bf867bd17731894734a4e540f812f59a4"
+    }
+  ],
+  "deliverables": [
+    "重大问题尽职调查报告"
+  ],
+  "evaluation": {
+    "method": "人工逐项二元评分",
+    "criteria_count": 20,
+    "maximum_score": 20,
+    "rubric_file": "gold/评分标准.json",
+    "rubric_explanation": "gold/标准答案与评分说明.md",
+    "blind_testing": true
+  },
+  "instruction_zh": "任务名称：网络安全企业战略收购尽职调查\n你的身份：嘉岳数字产业有限公司的买方法律尽职调查顾问。\n交易：拟收购砺盾网络安全有限公司80%股权，拟于2026年9月30日交割。请以2026年8月31日18时为事实截止时点，按截至2026年9月7日已生效的中国大陆法律法规完成尽职调查。\n\n请阅读documents目录下全部Word和Excel文件，交付一份完整中文《重大问题尽职调查报告》。报告应包括执行摘要、按重要程度排序的问题表，以及可落实到交易文件和交割步骤的建议。重大问题须定位到文件、章节、附件、工作表或记录编号，区分已证实事实、矛盾证据和待核实事项；能计算的金额列明口径，不能确定的损失说明边界。\n\n请说明交割前事项、价款调整或专项保障、后续资料和责任人。不要只提供通用清单，不要把对方陈述视为已经核实，也不要将股权交易等同于合同、许可、劳动关系或数据处理权限的自动转移。\n\n操作人员只上传本任务说明及documents目录全部文件。不得上传task.json、gold目录、评分表或其他评测管理文件；不得替产品补写结论。\n"
+}

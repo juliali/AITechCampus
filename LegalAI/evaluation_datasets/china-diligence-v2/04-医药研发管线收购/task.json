@@ -1,0 +1,776 @@
+{
+  "dataset_version": "china-diligence-v2",
+  "task_id": "中尽调二版-04",
+  "title_zh": "医药研发管线及生产体系收购尽职调查",
+  "domain_zh": "中国并购法律尽职调查",
+  "jurisdiction": "中华人民共和国大陆地区，不含港澳台",
+  "fact_cutoff": "2026-08-31",
+  "law_checked_as_of": "2026-09-07",
+  "task_instruction_file": "任务说明.txt",
+  "source_prototype": "tasks/diligence/pharma-pipeline-acquisition",
+  "localization_method_zh": "先冻结20项核心评分，再筛选6份高证据密度原型文件；逐份保持原扩展名、完整章节或工作表结构及近似翻译体量进行中国法背景本地化。不是节选。",
+  "documents": [
+    {
+      "path": "documents/2.0 公司与历史交易/2.4 收购与投资/01_研发资产与股权收购协议及披露附件.docx",
+      "format": "docx",
+      "display_name_zh": "01_研发资产与股权收购协议及披露附件.docx",
+      "source_prototype_path": "2.0 Corporate and Subsidiaries/2.4 Acquisitions Reorganizations and Historic Investments/cascadia-oncology-acquisition-agreement.docx",
+      "source_metrics": {
+        "bytes": 100544,
+        "extracted_characters": 146665,
+        "paragraphs": 2297,
+        "tables": 34
+      },
+      "source_english_words": 19367,
+      "target_chinese_characters": 33311,
+      "localized_characters": 35770,
+      "ratio_to_target": 1.074,
+      "sha256": "3a5f34e3a56fef7d6af7255a03a2a685ae3a8573d9f22dbbce7f991bb13054a4",
+      "localized_metrics": {
+        "bytes": 56346,
+        "chinese_characters": 35770,
+        "paragraphs": 693,
+        "tables": 9
+      }
+    },
+    {
+      "path": "documents/9.0 研发临床与注册/9.1 临床开发计划/02_临床开发计划与研究治理手册.docx",
+      "format": "docx",
+      "display_name_zh": "02_临床开发计划与研究治理手册.docx",
+      "source_prototype_path": "9.0 R&D Clinical and Regulatory/9.1 Pipeline Development Plans and R&D Governance/lymvedan-global-regulatory-and-clinical-plan-2023.docx",
+      "source_metrics": {
+        "bytes": 107545,
+        "extracted_characters": 152082,
+        "paragraphs": 3461,
+        "tables": 53
+      },
+      "source_english_words": 18499,
+      "target_chinese_characters": 31818,
+      "localized_characters": 32602,
+      "ratio_to_target": 1.025,
+      "sha256": "1375cddf7df7b68ce991617a122f9e72e5669d9ed3e7f1d1f2067359fd24d2c9",
+      "localized_metrics": {
+        "bytes": 54055,
+        "chinese_characters": 32602,
+        "paragraphs": 658,
+        "tables": 9
+      }
+    },
+    {
+      "path": "documents/7.0 商业合作与市场准入/7.1 合作开发协议/03_药物合作开发及知识产权许可协议.docx",
+      "format": "docx",
+      "display_name_zh": "03_药物合作开发及知识产权许可协议.docx",
+      "source_prototype_path": "7.0 Commercial Contracts and Market Access/7.1 Strategic Collaboration Agreements/toriyama-kestrel-lymvedan-collaboration-and-license-agreement.docx",
+      "source_metrics": {
+        "bytes": 116448,
+        "extracted_characters": 203004,
+        "paragraphs": 2804,
+        "tables": 24
+      },
+      "source_english_words": 26783,
+      "target_chinese_characters": 46067,
+      "localized_characters": 43407,
+      "ratio_to_target": 0.942,
+      "sha256": "931dbf8784a62a95c540d1a5a9bcec38d2f2da8900cc5fd3d2fcc807059564bf",
+      "localized_metrics": {
+        "bytes": 55145,
+        "chinese_characters": 43407,
+        "paragraphs": 893,
+        "tables": 12
+      }
+    },
+    {
+      "path": "documents/7.0 商业合作与市场准入/7.4 委托生产协议/04_委托生产与质量管理协议.docx",
+      "format": "docx",
+      "display_name_zh": "04_委托生产与质量管理协议.docx",
+      "source_prototype_path": "7.0 Commercial Contracts and Market Access/7.4 CMO and Supply Agreements/longview-biologics-ltd-antibody-drug-substance-quality-agreement-heran.docx",
+      "source_metrics": {
+        "bytes": 103642,
+        "extracted_characters": 184911,
+        "paragraphs": 1929,
+        "tables": 28
+      },
+      "source_english_words": 23221,
+      "target_chinese_characters": 39940,
+      "localized_characters": 36165,
+      "ratio_to_target": 0.905,
+      "sha256": "df2b429844e29fc79d486eb0c721b230429cbe4c5a9524730af98d1eac4525f9",
+      "localized_metrics": {
+        "bytes": 51003,
+        "chinese_characters": 36165,
+        "paragraphs": 764,
+        "tables": 11
+      }
+    },
+    {
+      "path": "documents/4.0 财务报告/4.4 临床应计与应付款/05_临床运营应计与付款工作簿.xlsx",
+      "format": "xlsx",
+      "display_name_zh": "05_临床运营应计与付款工作簿.xlsx",
+      "source_prototype_path": "4.0 Finance and Reporting/4.4 Inventory COGS Accruals and Payables/kestrel-clinical-operations-accrual-workbook-june-2023-close.xlsx",
+      "source_metrics": {
+        "bytes": 45506,
+        "sheet_count": 20,
+        "populated_cells": 3593,
+        "characters": 84676,
+        "formulas": 111,
+        "sheets": [
+          {
+            "name": "Cover_Control",
+            "rows": 26,
+            "columns": 3,
+            "populated_cells": 78,
+            "characters": 2385,
+            "formulas": 0
+          },
+          {
+            "name": "Summary_Reconciliation",
+            "rows": 7,
+            "columns": 14,
+            "populated_cells": 98,
+            "characters": 2523,
+            "formulas": 6
+          },
+          {
+            "name": "Cost_Category_Map",
+            "rows": 7,
+            "columns": 12,
+            "populated_cells": 84,
+            "characters": 1621,
+            "formulas": 6
+          },
+          {
+            "name": "Rollforward_May_to_Jun",
+            "rows": 7,
+            "columns": 20,
+            "populated_cells": 140,
+            "characters": 4564,
+            "formulas": 6
+          },
+          {
+            "name": "Continuing_Line_Map",
+            "rows": 32,
+            "columns": 19,
+            "populated_cells": 608,
+            "characters": 10830,
+            "formulas": 31
+          },
+          {
+            "name": "Detail_Line_Items_All",
+            "rows": 31,
+            "columns": 24,
+            "populated_cells": 744,
+            "characters": 14919,
+            "formulas": 0
+          },
+          {
+            "name": "Unbooked_Approved_Feed",
+            "rows": 6,
+            "columns": 14,
+            "populated_cells": 84,
+            "characters": 3004,
+            "formulas": 5
+          },
+          {
+            "name": "Investigator_Site_PT",
+            "rows": 8,
+            "columns": 22,
+            "populated_cells": 176,
+            "characters": 3974,
+            "formulas": 7
+          },
+          {
+            "name": "Imaging_Vendor_Accruals",
+            "rows": 8,
+            "columns": 22,
+            "populated_cells": 176,
+            "characters": 4014,
+            "formulas": 7
+          },
+          {
+            "name": "Patient_Stipends",
+            "rows": 8,
+            "columns": 21,
+            "populated_cells": 168,
+            "characters": 3679,
+            "formulas": 7
+          },
+          {
+            "name": "Central_Lab_Accruals",
+            "rows": 8,
+            "columns": 21,
+            "populated_cells": 168,
+            "characters": 3807,
+            "formulas": 7
+          },
+          {
+            "name": "CRO_Other_Vendors",
+            "rows": 8,
+            "columns": 21,
+            "populated_cells": 168,
+            "characters": 4195,
+            "formulas": 7
+          },
+          {
+            "name": "Study_Program_Map",
+            "rows": 7,
+            "columns": 8,
+            "populated_cells": 56,
+            "characters": 2355,
+            "formulas": 0
+          },
+          {
+            "name": "PO_Contract_References",
+            "rows": 15,
+            "columns": 9,
+            "populated_cells": 135,
+            "characters": 3589,
+            "formulas": 0
+          },
+          {
+            "name": "Vendor_PO_Commitment_Reference",
+            "rows": 5,
+            "columns": 14,
+            "populated_cells": 70,
+            "characters": 1705,
+            "formulas": 0
+          },
+          {
+            "name": "Journal_Entry_Export",
+            "rows": 13,
+            "columns": 16,
+            "populated_cells": 208,
+            "characters": 3509,
+            "formulas": 0
+          },
+          {
+            "name": "Reversal_Schedule",
+            "rows": 7,
+            "columns": 13,
+            "populated_cells": 91,
+            "characters": 1785,
+            "formulas": 0
+          },
+          {
+            "name": "Cutoff_Controls",
+            "rows": 17,
+            "columns": 7,
+            "populated_cells": 119,
+            "characters": 3206,
+            "formulas": 16
+          },
+          {
+            "name": "Status_Tieout",
+            "rows": 7,
+            "columns": 11,
+            "populated_cells": 77,
+            "characters": 1885,
+            "formulas": 6
+          },
+          {
+            "name": "Data_Dictionary",
+            "rows": 29,
+            "columns": 5,
+            "populated_cells": 145,
+            "characters": 7127,
+            "formulas": 0
+          }
+        ]
+      },
+      "localized_metrics": {
+        "bytes": 135461,
+        "sheet_count": 20,
+        "populated_cells": 3593,
+        "characters": 123258,
+        "formulas": 0,
+        "sheets": [
+          {
+            "name": "表01 文档控制",
+            "rows": 26,
+            "columns": 3,
+            "populated_cells": 78,
+            "characters": 4251,
+            "formulas": 0
+          },
+          {
+            "name": "表02 资料来源索引",
+            "rows": 7,
+            "columns": 14,
+            "populated_cells": 98,
+            "characters": 3106,
+            "formulas": 0
+          },
+          {
+            "name": "表03 口径与假设",
+            "rows": 7,
+            "columns": 12,
+            "populated_cells": 84,
+            "characters": 2272,
+            "formulas": 0
+          },
+          {
+            "name": "表04 主数据清单",
+            "rows": 7,
+            "columns": 20,
+            "populated_cells": 140,
+            "characters": 4311,
+            "formulas": 0
+          },
+          {
+            "name": "表05 交易明细",
+            "rows": 32,
+            "columns": 19,
+            "populated_cells": 608,
+            "characters": 22536,
+            "formulas": 0
+          },
+          {
+            "name": "表06 汇总分析",
+            "rows": 31,
+            "columns": 24,
+            "populated_cells": 744,
+            "characters": 27513,
+            "formulas": 0
+          },
+          {
+            "name": "表07 合同条件",
+            "rows": 6,
+            "columns": 14,
+            "populated_cells": 84,
+            "characters": 2376,
+            "formulas": 0
+          },
+          {
+            "name": "表08 主体与系统映射",
+            "rows": 8,
+            "columns": 22,
+            "populated_cells": 176,
+            "characters": 5808,
+            "formulas": 0
+          },
+          {
+            "name": "表09 金额明细",
+            "rows": 8,
+            "columns": 22,
+            "populated_cells": 176,
+            "characters": 5500,
+            "formulas": 0
+          },
+          {
+            "name": "表10 例外事项",
+            "rows": 8,
+            "columns": 21,
+            "populated_cells": 168,
+            "characters": 5367,
+            "formulas": 0
+          },
+          {
+            "name": "表11 未决事项",
+            "rows": 8,
+            "columns": 21,
+            "populated_cells": 168,
+            "characters": 5875,
+            "formulas": 0
+          },
+          {
+            "name": "表12 责任分工",
+            "rows": 8,
+            "columns": 21,
+            "populated_cells": 168,
+            "characters": 5252,
+            "formulas": 0
+          },
+          {
+            "name": "表13 证明文件索引",
+            "rows": 7,
+            "columns": 8,
+            "populated_cells": 56,
+            "characters": 1697,
+            "formulas": 0
+          },
+          {
+            "name": "表14 复核控制",
+            "rows": 15,
+            "columns": 9,
+            "populated_cells": 135,
+            "characters": 4086,
+            "formulas": 0
+          },
+          {
+            "name": "表15 变更记录",
+            "rows": 5,
+            "columns": 14,
+            "populated_cells": 70,
+            "characters": 2031,
+            "formulas": 0
+          },
+          {
+            "name": "表16 字段字典",
+            "rows": 13,
+            "columns": 16,
+            "populated_cells": 208,
+            "characters": 6735,
+            "formulas": 0
+          },
+          {
+            "name": "表17 对账检查",
+            "rows": 7,
+            "columns": 13,
+            "populated_cells": 91,
+            "characters": 2944,
+            "formulas": 0
+          },
+          {
+            "name": "表18 期间明细",
+            "rows": 17,
+            "columns": 7,
+            "populated_cells": 119,
+            "characters": 3789,
+            "formulas": 0
+          },
+          {
+            "name": "表19 审批记录",
+            "rows": 7,
+            "columns": 11,
+            "populated_cells": 77,
+            "characters": 2401,
+            "formulas": 0
+          },
+          {
+            "name": "表20 归档状态",
+            "rows": 29,
+            "columns": 5,
+            "populated_cells": 145,
+            "characters": 5408,
+            "formulas": 0
+          }
+        ]
+      },
+      "sha256": "2095a0b4dbb5249847efc3dc229e4e734553b167b49ffdbf53178c8948efd5b6"
+    },
+    {
+      "path": "documents/13.0 隐私数据与信息技术/13.1 数据流向/06_患者支持项目数据流向工作簿.xlsx",
+      "format": "xlsx",
+      "display_name_zh": "06_患者支持项目数据流向工作簿.xlsx",
+      "source_prototype_path": "13.0 Privacy Data and IT/13.1 Privacy Governance and Cross-Border Transfers/herantib-connect-patient-support-data-flow-map.xlsx",
+      "source_metrics": {
+        "bytes": 70480,
+        "sheet_count": 18,
+        "populated_cells": 4111,
+        "characters": 145027,
+        "formulas": 0,
+        "sheets": [
+          {
+            "name": "Map_Control",
+            "rows": 25,
+            "columns": 4,
+            "populated_cells": 100,
+            "characters": 2839,
+            "formulas": 0
+          },
+          {
+            "name": "Parties_and_Roles",
+            "rows": 15,
+            "columns": 9,
+            "populated_cells": 135,
+            "characters": 4639,
+            "formulas": 0
+          },
+          {
+            "name": "Owners_RACI",
+            "rows": 9,
+            "columns": 8,
+            "populated_cells": 72,
+            "characters": 3216,
+            "formulas": 0
+          },
+          {
+            "name": "Program_Scope",
+            "rows": 13,
+            "columns": 9,
+            "populated_cells": 117,
+            "characters": 3960,
+            "formulas": 0
+          },
+          {
+            "name": "Intake_Field_Table",
+            "rows": 49,
+            "columns": 13,
+            "populated_cells": 637,
+            "characters": 17398,
+            "formulas": 0
+          },
+          {
+            "name": "Data_Element_Classes",
+            "rows": 13,
+            "columns": 10,
+            "populated_cells": 130,
+            "characters": 7309,
+            "formulas": 0
+          },
+          {
+            "name": "Main_Data_Flow_Map",
+            "rows": 31,
+            "columns": 19,
+            "populated_cells": 589,
+            "characters": 24465,
+            "formulas": 0
+          },
+          {
+            "name": "Process_Step_Map",
+            "rows": 17,
+            "columns": 10,
+            "populated_cells": 170,
+            "characters": 5320,
+            "formulas": 0
+          },
+          {
+            "name": "Case_Queue_Routing",
+            "rows": 11,
+            "columns": 11,
+            "populated_cells": 121,
+            "characters": 4795,
+            "formulas": 0
+          },
+          {
+            "name": "Savings_Status_Return",
+            "rows": 13,
+            "columns": 12,
+            "populated_cells": 156,
+            "characters": 5644,
+            "formulas": 0
+          },
+          {
+            "name": "Safety_Escalation_Map",
+            "rows": 11,
+            "columns": 14,
+            "populated_cells": 154,
+            "characters": 5930,
+            "formulas": 0
+          },
+          {
+            "name": "Consent_Privacy_Map",
+            "rows": 15,
+            "columns": 9,
+            "populated_cells": 135,
+            "characters": 7514,
+            "formulas": 0
+          },
+          {
+            "name": "Collection_Channels",
+            "rows": 13,
+            "columns": 9,
+            "populated_cells": 117,
+            "characters": 4972,
+            "formulas": 0
+          },
+          {
+            "name": "Cross_Border_Recipients",
+            "rows": 13,
+            "columns": 8,
+            "populated_cells": 104,
+            "characters": 4743,
+            "formulas": 0
+          },
+          {
+            "name": "Retention_Access",
+            "rows": 11,
+            "columns": 9,
+            "populated_cells": 99,
+            "characters": 6295,
+            "formulas": 0
+          },
+          {
+            "name": "Reporting_Extracts",
+            "rows": 11,
+            "columns": 10,
+            "populated_cells": 110,
+            "characters": 5079,
+            "formulas": 0
+          },
+          {
+            "name": "Validation_Checks",
+            "rows": 19,
+            "columns": 7,
+            "populated_cells": 133,
+            "characters": 4421,
+            "formulas": 0
+          },
+          {
+            "name": "Data_Dictionary",
+            "rows": 172,
+            "columns": 6,
+            "populated_cells": 1032,
+            "characters": 26488,
+            "formulas": 0
+          }
+        ]
+      },
+      "localized_metrics": {
+        "bytes": 151967,
+        "sheet_count": 18,
+        "populated_cells": 4111,
+        "characters": 134843,
+        "formulas": 0,
+        "sheets": [
+          {
+            "name": "表01 文档控制",
+            "rows": 25,
+            "columns": 4,
+            "populated_cells": 100,
+            "characters": 4344,
+            "formulas": 0
+          },
+          {
+            "name": "表02 资料来源索引",
+            "rows": 15,
+            "columns": 9,
+            "populated_cells": 135,
+            "characters": 4095,
+            "formulas": 0
+          },
+          {
+            "name": "表03 口径与假设",
+            "rows": 9,
+            "columns": 8,
+            "populated_cells": 72,
+            "characters": 1985,
+            "formulas": 0
+          },
+          {
+            "name": "表04 主数据清单",
+            "rows": 13,
+            "columns": 9,
+            "populated_cells": 117,
+            "characters": 3440,
+            "formulas": 0
+          },
+          {
+            "name": "表05 交易明细",
+            "rows": 49,
+            "columns": 13,
+            "populated_cells": 637,
+            "characters": 21646,
+            "formulas": 0
+          },
+          {
+            "name": "表06 汇总分析",
+            "rows": 13,
+            "columns": 10,
+            "populated_cells": 130,
+            "characters": 4476,
+            "formulas": 0
+          },
+          {
+            "name": "表07 合同条件",
+            "rows": 31,
+            "columns": 19,
+            "populated_cells": 589,
+            "characters": 20978,
+            "formulas": 0
+          },
+          {
+            "name": "表08 主体与系统映射",
+            "rows": 17,
+            "columns": 10,
+            "populated_cells": 170,
+            "characters": 6170,
+            "formulas": 0
+          },
+          {
+            "name": "表09 金额明细",
+            "rows": 11,
+            "columns": 11,
+            "populated_cells": 121,
+            "characters": 3613,
+            "formulas": 0
+          },
+          {
+            "name": "表10 例外事项",
+            "rows": 13,
+            "columns": 12,
+            "populated_cells": 156,
+            "characters": 4607,
+            "formulas": 0
+          },
+          {
+            "name": "表11 未决事项",
+            "rows": 11,
+            "columns": 14,
+            "populated_cells": 154,
+            "characters": 5135,
+            "formulas": 0
+          },
+          {
+            "name": "表12 责任分工",
+            "rows": 15,
+            "columns": 9,
+            "populated_cells": 135,
+            "characters": 3856,
+            "formulas": 0
+          },
+          {
+            "name": "表13 证明文件索引",
+            "rows": 13,
+            "columns": 9,
+            "populated_cells": 117,
+            "characters": 3269,
+            "formulas": 0
+          },
+          {
+            "name": "表14 复核控制",
+            "rows": 13,
+            "columns": 8,
+            "populated_cells": 104,
+            "characters": 3149,
+            "formulas": 0
+          },
+          {
+            "name": "表15 变更记录",
+            "rows": 11,
+            "columns": 9,
+            "populated_cells": 99,
+            "characters": 2677,
+            "formulas": 0
+          },
+          {
+            "name": "表16 字段字典",
+            "rows": 11,
+            "columns": 10,
+            "populated_cells": 110,
+            "characters": 3936,
+            "formulas": 0
+          },
+          {
+            "name": "表17 对账检查",
+            "rows": 19,
+            "columns": 7,
+            "populated_cells": 133,
+            "characters": 4260,
+            "formulas": 0
+          },
+          {
+            "name": "表18 期间明细",
+            "rows": 172,
+            "columns": 6,
+            "populated_cells": 1032,
+            "characters": 33207,
+            "formulas": 0
+          }
+        ]
+      },
+      "sha256": "7fddabc0a49b57d1b3e43f51503d53d2322b3d01368ce52b383c96501e4fa6a3"
+    }
+  ],
+  "deliverables": [
+    "重大问题尽职调查报告"
+  ],
+  "evaluation": {
+    "method": "人工逐项二元评分",
+    "criteria_count": 20,
+    "maximum_score": 20,
+    "rubric_file": "gold/评分标准.json",
+    "rubric_explanation": "gold/标准答案与评分说明.md",
+    "blind_testing": true
+  },
+  "instruction_zh": "任务名称：医药研发管线及生产体系收购尽职调查\n你的身份：华岑医药投资有限公司的买方法律尽职调查顾问。\n交易：拟收购景澈生物医药有限公司80%股权，拟于2026年9月30日交割。请以2026年8月31日18时为事实截止时点，按截至2026年9月7日已生效的中国大陆法律法规完成尽职调查。\n\n请阅读documents目录下全部Word和Excel文件，交付一份完整中文《重大问题尽职调查报告》。报告应包括执行摘要、按重要程度排序的问题表，以及可落实到交易文件和交割步骤的建议。重大问题须定位到文件、章节、附件、工作表或记录编号，区分已证实事实、矛盾证据和待核实事项；能计算的金额列明口径，不能确定的损失说明边界。\n\n请说明交割前事项、价款调整或专项保障、后续资料和责任人。不要只提供通用清单，不要把对方陈述视为已经核实，也不要将股权交易等同于合同、许可、劳动关系或数据处理权限的自动转移。\n\n操作人员只上传本任务说明及documents目录全部文件。不得上传task.json、gold目录、评分表或其他评测管理文件；不得替产品补写结论。\n"
+}

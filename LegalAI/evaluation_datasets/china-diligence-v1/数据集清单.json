@@ -1,0 +1,62 @@
+{
+  "version": "china-diligence-v1",
+  "case_count": 5,
+  "score_per_case": 20,
+  "total_score": 100,
+  "fact_cutoff": "2026-08-31",
+  "legal_checked_on": "2026-09-07",
+  "language": "简体中文",
+  "origin": "原创仿真全文案卷，原型能力迁移，不是原文节选或逐字翻译",
+  "cases": [
+    {
+      "id": "01",
+      "slug": "01-企业软件控股收购",
+      "title": "企业软件公司控股收购尽职调查",
+      "prototype": "enterprise-software-diversification",
+      "source_document": "documents/5.0 Commercial Contracts/5.1 Strategic OEM and Hardware Partner Agreements/bellwether-global-oem-and-support-msa.docx",
+      "source_count": 879,
+      "characters": 16176,
+      "documents": 10
+    },
+    {
+      "id": "02",
+      "slug": "02-网络安全企业战略收购",
+      "title": "网络安全企业战略收购尽职调查",
+      "prototype": "cybersecurity-tuck-in",
+      "source_document": "documents/4.0 Commercial Contracts/4.2 Customer Notices Account Correspondence and Tenders/westbrook-defense-govcloud-access-cure-notice.docx",
+      "source_count": 635,
+      "characters": 16010,
+      "documents": 10
+    },
+    {
+      "id": "03",
+      "slug": "03-连锁餐饮控股收购",
+      "title": "连锁餐饮加盟体系控股收购尽职调查",
+      "prototype": "restaurant-pe-buyout",
+      "source_document": "documents/5.0 Franchise System and Franchise Regulatory/5.4 International Master Franchise Network/boardwalk-brasil-master-franchise-agreement.docx",
+      "source_count": 653,
+      "characters": 16171,
+      "documents": 10
+    },
+    {
+      "id": "04",
+      "slug": "04-医药研发管线收购",
+      "title": "医药研发管线及生产体系收购尽职调查",
+      "prototype": "pharma-pipeline-acquisition",
+      "source_document": "documents/12.0 Human Resources and Benefits/12.4 Consultants Contractors and Independent Contractor Program/craig-sedgwick-separation-and-consulting-agreement-001.docx",
+      "source_count": 555,
+      "characters": 16467,
+      "documents": 10
+    },
+    {
+      "id": "05",
+      "slug": "05-区域商超横向并购",
+      "title": "区域商超横向并购及交割整合尽职调查",
+      "prototype": "grocery-horizontal-merger",
+      "source_document": "documents/5.0 Real Estate Environmental and Insurance/5.1 Real Property Portfolio/amador-ridge-realty-llc-harbor-vine-pleasanton-office-lease.docx",
+      "source_count": 686,
+      "characters": 15285,
+      "documents": 10
+    }
+  ]
+}

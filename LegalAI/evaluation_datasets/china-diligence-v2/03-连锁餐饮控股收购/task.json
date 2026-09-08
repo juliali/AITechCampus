@@ -1,0 +1,760 @@
+{
+  "dataset_version": "china-diligence-v2",
+  "task_id": "中尽调二版-03",
+  "title_zh": "连锁餐饮加盟体系控股收购尽职调查",
+  "domain_zh": "中国并购法律尽职调查",
+  "jurisdiction": "中华人民共和国大陆地区，不含港澳台",
+  "fact_cutoff": "2026-08-31",
+  "law_checked_as_of": "2026-09-07",
+  "task_instruction_file": "任务说明.txt",
+  "source_prototype": "tasks/diligence/restaurant-pe-buyout",
+  "localization_method_zh": "先冻结20项核心评分，再筛选6份高证据密度原型文件；逐份保持原扩展名、完整章节或工作表结构及近似翻译体量进行中国法背景本地化。不是节选。",
+  "documents": [
+    {
+      "path": "documents/1.0 交易与出售程序/1.1 收购协议/01_股权收购协议及披露附件.docx",
+      "format": "docx",
+      "display_name_zh": "01_股权收购协议及披露附件.docx",
+      "source_prototype_path": "1.0 Transaction and Sale Process/1.1 Definitive Acquisition Agreements/agreement-and-plan-of-merger-boardwalk-subs-inc-and-bfp-sandwich-holdi.docx",
+      "source_metrics": {
+        "bytes": 105825,
+        "extracted_characters": 172604,
+        "paragraphs": 1498,
+        "tables": 16
+      },
+      "source_english_words": 24378,
+      "target_chinese_characters": 41930,
+      "localized_characters": 43355,
+      "ratio_to_target": 1.034,
+      "sha256": "1e01c8d640aa68b9bef01a3e60b300b962061cc902a95dc469c1f905be362e8a",
+      "localized_metrics": {
+        "bytes": 58125,
+        "chinese_characters": 43355,
+        "paragraphs": 853,
+        "tables": 11
+      }
+    },
+    {
+      "path": "documents/5.0 特许经营体系/5.1 加盟合同及运营标准/02_品牌加盟经营合同及运营手册.docx",
+      "format": "docx",
+      "display_name_zh": "02_品牌加盟经营合同及运营手册.docx",
+      "source_prototype_path": "5.0 Franchise System and Franchise Regulatory/5.1 Franchise Agreement Templates and Contract Database/st-louis-subs-llc-store-il-blv-0124-u-s-franchise-agreement.docx",
+      "source_metrics": {
+        "bytes": 111957,
+        "extracted_characters": 200172,
+        "paragraphs": 1633,
+        "tables": 27
+      },
+      "source_english_words": 26036,
+      "target_chinese_characters": 44782,
+      "localized_characters": 43960,
+      "ratio_to_target": 0.982,
+      "sha256": "23c41a21ac5d786cd286c3e40125bf4b7e70598df29831c8bcac755b5bf230c0",
+      "localized_metrics": {
+        "bytes": 56789,
+        "chinese_characters": 43960,
+        "paragraphs": 898,
+        "tables": 12
+      }
+    },
+    {
+      "path": "documents/5.0 特许经营体系/5.4 品牌与采购安排/03_商标许可与核心食材采购综合协议.docx",
+      "format": "docx",
+      "display_name_zh": "03_商标许可与核心食材采购综合协议.docx",
+      "source_prototype_path": "5.0 Franchise System and Franchise Regulatory/5.4 International Master Franchise Network/boardwalk-brasil-master-franchise-and-trademark-license-agreement.docx",
+      "source_metrics": {
+        "bytes": 109664,
+        "extracted_characters": 188127,
+        "paragraphs": 1687,
+        "tables": 16
+      },
+      "source_english_words": 24399,
+      "target_chinese_characters": 41966,
+      "localized_characters": 40519,
+      "ratio_to_target": 0.966,
+      "sha256": "7623fb95d163c028a6c6e4344b6c0602ed9ee6e981f3db491c24c604abc047ce",
+      "localized_metrics": {
+        "bytes": 54584,
+        "chinese_characters": 40519,
+        "paragraphs": 819,
+        "tables": 11
+      }
+    },
+    {
+      "path": "documents/9.0 场地环境与许可/9.1 门店物业/04_培训门店租赁及许可核验档案.docx",
+      "format": "docx",
+      "display_name_zh": "04_培训门店租赁及许可核验档案.docx",
+      "source_prototype_path": "9.0 Real Estate Facilities Environmental and Permits/9.1 Real Property Portfolio/ct-rd-003-new-haven-training-store-lease-abstract.docx",
+      "source_metrics": {
+        "bytes": 59903,
+        "extracted_characters": 55498,
+        "paragraphs": 482,
+        "tables": 11
+      },
+      "source_english_words": 7412,
+      "target_chinese_characters": 18000,
+      "localized_characters": 17371,
+      "ratio_to_target": 0.965,
+      "sha256": "0c0fe13b3c42ad786fe17d919cf6a213ab1a64398302af7a11f92883c5e2e2b1",
+      "localized_metrics": {
+        "bytes": 45980,
+        "chinese_characters": 17371,
+        "paragraphs": 374,
+        "tables": 6
+      }
+    },
+    {
+      "path": "documents/3.0 财务会计/3.4 预算与经营利润/05_经营预算与收入结构工作簿.xlsx",
+      "format": "xlsx",
+      "display_name_zh": "05_经营预算与收入结构工作簿.xlsx",
+      "source_prototype_path": "3.0 Financial Reporting and Accounting/3.4 Forecasts Budgets and Adjusted OIBDA Support/fy2024-management-budget-geography-and-revenue-stream-detail.xlsx",
+      "source_metrics": {
+        "bytes": 59426,
+        "sheet_count": 24,
+        "populated_cells": 5641,
+        "characters": 79550,
+        "formulas": 0,
+        "sheets": [
+          {
+            "name": "Cover_Control",
+            "rows": 27,
+            "columns": 5,
+            "populated_cells": 135,
+            "characters": 2802,
+            "formulas": 0
+          },
+          {
+            "name": "Entity_Register",
+            "rows": 21,
+            "columns": 9,
+            "populated_cells": 189,
+            "characters": 3948,
+            "formulas": 0
+          },
+          {
+            "name": "Version_Baseline_Map",
+            "rows": 46,
+            "columns": 9,
+            "populated_cells": 414,
+            "characters": 7198,
+            "formulas": 0
+          },
+          {
+            "name": "Budget_Assumptions",
+            "rows": 62,
+            "columns": 8,
+            "populated_cells": 496,
+            "characters": 6432,
+            "formulas": 0
+          },
+          {
+            "name": "Consolidated_Summary",
+            "rows": 36,
+            "columns": 11,
+            "populated_cells": 396,
+            "characters": 3663,
+            "formulas": 0
+          },
+          {
+            "name": "Revenue_Stream_Summary",
+            "rows": 21,
+            "columns": 12,
+            "populated_cells": 252,
+            "characters": 3320,
+            "formulas": 0
+          },
+          {
+            "name": "Revenue_Stream_Detail",
+            "rows": 37,
+            "columns": 10,
+            "populated_cells": 370,
+            "characters": 6150,
+            "formulas": 0
+          },
+          {
+            "name": "Consolidated_OIBDA",
+            "rows": 26,
+            "columns": 11,
+            "populated_cells": 286,
+            "characters": 2933,
+            "formulas": 0
+          },
+          {
+            "name": "Geography_Summary",
+            "rows": 9,
+            "columns": 12,
+            "populated_cells": 108,
+            "characters": 1258,
+            "formulas": 0
+          },
+          {
+            "name": "United_States_Geography",
+            "rows": 26,
+            "columns": 9,
+            "populated_cells": 234,
+            "characters": 3770,
+            "formulas": 0
+          },
+          {
+            "name": "Canada_Geography",
+            "rows": 16,
+            "columns": 9,
+            "populated_cells": 144,
+            "characters": 2132,
+            "formulas": 0
+          },
+          {
+            "name": "United_Kingdom_Geography",
+            "rows": 16,
+            "columns": 9,
+            "populated_cells": 144,
+            "characters": 2332,
+            "formulas": 0
+          },
+          {
+            "name": "Brazil_Geography",
+            "rows": 19,
+            "columns": 11,
+            "populated_cells": 209,
+            "characters": 3654,
+            "formulas": 0
+          },
+          {
+            "name": "Rest_of_World_Geography",
+            "rows": 16,
+            "columns": 9,
+            "populated_cells": 144,
+            "characters": 2392,
+            "formulas": 0
+          },
+          {
+            "name": "BSC_Tech_Revenue",
+            "rows": 13,
+            "columns": 13,
+            "populated_cells": 169,
+            "characters": 2213,
+            "formulas": 0
+          },
+          {
+            "name": "Supplier_Programs_IFPC",
+            "rows": 15,
+            "columns": 13,
+            "populated_cells": 195,
+            "characters": 3144,
+            "formulas": 0
+          },
+          {
+            "name": "Initial_Franchise_Fees",
+            "rows": 13,
+            "columns": 10,
+            "populated_cells": 130,
+            "characters": 1670,
+            "formulas": 0
+          },
+          {
+            "name": "Advertising_Fund_Planning",
+            "rows": 16,
+            "columns": 9,
+            "populated_cells": 144,
+            "characters": 2258,
+            "formulas": 0
+          },
+          {
+            "name": "Operating_Expense_Detail",
+            "rows": 27,
+            "columns": 10,
+            "populated_cells": 270,
+            "characters": 4137,
+            "formulas": 0
+          },
+          {
+            "name": "Headcount_Budget",
+            "rows": 22,
+            "columns": 10,
+            "populated_cells": 220,
+            "characters": 2489,
+            "formulas": 0
+          },
+          {
+            "name": "Monthly_Revenue_Budget",
+            "rows": 13,
+            "columns": 20,
+            "populated_cells": 260,
+            "characters": 1827,
+            "formulas": 0
+          },
+          {
+            "name": "Monthly_P_and_L",
+            "rows": 11,
+            "columns": 21,
+            "populated_cells": 231,
+            "characters": 1837,
+            "formulas": 0
+          },
+          {
+            "name": "Entity_Bridge_Summary",
+            "rows": 25,
+            "columns": 9,
+            "populated_cells": 225,
+            "characters": 4202,
+            "formulas": 0
+          },
+          {
+            "name": "Budget_Checks",
+            "rows": 46,
+            "columns": 6,
+            "populated_cells": 276,
+            "characters": 3789,
+            "formulas": 0
+          }
+        ]
+      },
+      "localized_metrics": {
+        "bytes": 214427,
+        "sheet_count": 24,
+        "populated_cells": 5641,
+        "characters": 187216,
+        "formulas": 0,
+        "sheets": [
+          {
+            "name": "表01 文档控制",
+            "rows": 27,
+            "columns": 5,
+            "populated_cells": 135,
+            "characters": 4816,
+            "formulas": 0
+          },
+          {
+            "name": "表02 资料来源索引",
+            "rows": 21,
+            "columns": 9,
+            "populated_cells": 189,
+            "characters": 5868,
+            "formulas": 0
+          },
+          {
+            "name": "表03 口径与假设",
+            "rows": 46,
+            "columns": 9,
+            "populated_cells": 414,
+            "characters": 13146,
+            "formulas": 0
+          },
+          {
+            "name": "表04 主数据清单",
+            "rows": 62,
+            "columns": 8,
+            "populated_cells": 496,
+            "characters": 14950,
+            "formulas": 0
+          },
+          {
+            "name": "表05 交易明细",
+            "rows": 36,
+            "columns": 11,
+            "populated_cells": 396,
+            "characters": 14044,
+            "formulas": 0
+          },
+          {
+            "name": "表06 汇总分析",
+            "rows": 21,
+            "columns": 12,
+            "populated_cells": 252,
+            "characters": 8011,
+            "formulas": 0
+          },
+          {
+            "name": "表07 合同条件",
+            "rows": 37,
+            "columns": 10,
+            "populated_cells": 370,
+            "characters": 14044,
+            "formulas": 0
+          },
+          {
+            "name": "表08 主体与系统映射",
+            "rows": 26,
+            "columns": 11,
+            "populated_cells": 286,
+            "characters": 9623,
+            "formulas": 0
+          },
+          {
+            "name": "表09 金额明细",
+            "rows": 9,
+            "columns": 12,
+            "populated_cells": 108,
+            "characters": 3172,
+            "formulas": 0
+          },
+          {
+            "name": "表10 例外事项",
+            "rows": 26,
+            "columns": 9,
+            "populated_cells": 234,
+            "characters": 6997,
+            "formulas": 0
+          },
+          {
+            "name": "表11 未决事项",
+            "rows": 16,
+            "columns": 9,
+            "populated_cells": 144,
+            "characters": 4290,
+            "formulas": 0
+          },
+          {
+            "name": "表12 责任分工",
+            "rows": 16,
+            "columns": 9,
+            "populated_cells": 144,
+            "characters": 4580,
+            "formulas": 0
+          },
+          {
+            "name": "表13 证明文件索引",
+            "rows": 19,
+            "columns": 11,
+            "populated_cells": 209,
+            "characters": 7347,
+            "formulas": 0
+          },
+          {
+            "name": "表14 复核控制",
+            "rows": 16,
+            "columns": 9,
+            "populated_cells": 144,
+            "characters": 4326,
+            "formulas": 0
+          },
+          {
+            "name": "表15 变更记录",
+            "rows": 13,
+            "columns": 13,
+            "populated_cells": 169,
+            "characters": 5408,
+            "formulas": 0
+          },
+          {
+            "name": "表16 字段字典",
+            "rows": 15,
+            "columns": 13,
+            "populated_cells": 195,
+            "characters": 6591,
+            "formulas": 0
+          },
+          {
+            "name": "表17 对账检查",
+            "rows": 13,
+            "columns": 10,
+            "populated_cells": 130,
+            "characters": 4906,
+            "formulas": 0
+          },
+          {
+            "name": "表18 期间明细",
+            "rows": 16,
+            "columns": 9,
+            "populated_cells": 144,
+            "characters": 4512,
+            "formulas": 0
+          },
+          {
+            "name": "表19 审批记录",
+            "rows": 27,
+            "columns": 10,
+            "populated_cells": 270,
+            "characters": 10370,
+            "formulas": 0
+          },
+          {
+            "name": "表20 归档状态",
+            "rows": 22,
+            "columns": 10,
+            "populated_cells": 220,
+            "characters": 8352,
+            "formulas": 0
+          },
+          {
+            "name": "表21 补充说明",
+            "rows": 13,
+            "columns": 20,
+            "populated_cells": 260,
+            "characters": 8787,
+            "formulas": 0
+          },
+          {
+            "name": "表22 计算过程",
+            "rows": 11,
+            "columns": 21,
+            "populated_cells": 231,
+            "characters": 7338,
+            "formulas": 0
+          },
+          {
+            "name": "表23 历史版本",
+            "rows": 25,
+            "columns": 9,
+            "populated_cells": 225,
+            "characters": 7088,
+            "formulas": 0
+          },
+          {
+            "name": "表24 完整性校验",
+            "rows": 46,
+            "columns": 6,
+            "populated_cells": 276,
+            "characters": 8650,
+            "formulas": 0
+          }
+        ]
+      },
+      "sha256": "f903233ea54981613136cc9f7a235679d1d0a0bc036f4ed2713c69896a84021f"
+    },
+    {
+      "path": "documents/11.0 人力资源/11.3 工时薪酬及承包人员/06_门店员工工时薪酬与费用工作簿.xlsx",
+      "format": "xlsx",
+      "display_name_zh": "06_门店员工工时薪酬与费用工作簿.xlsx",
+      "source_prototype_path": "11.0 Human Capital Benefits and Compensation/11.3 Wage-Hour Classification and Contractor Records/fwh-franchise-business-consultant-time-and-expense-export-fy2022-annua.xlsx",
+      "source_metrics": {
+        "bytes": 49749,
+        "sheet_count": 13,
+        "populated_cells": 7768,
+        "characters": 96178,
+        "formulas": 0,
+        "sheets": [
+          {
+            "name": "Workbook Index",
+            "rows": 15,
+            "columns": 2,
+            "populated_cells": 30,
+            "characters": 830,
+            "formulas": 0
+          },
+          {
+            "name": "Pay Period Calendar",
+            "rows": 53,
+            "columns": 9,
+            "populated_cells": 477,
+            "characters": 3113,
+            "formulas": 0
+          },
+          {
+            "name": "FBC Population Roster",
+            "rows": 117,
+            "columns": 18,
+            "populated_cells": 2106,
+            "characters": 34031,
+            "formulas": 0
+          },
+          {
+            "name": "Approval Hierarchy",
+            "rows": 6,
+            "columns": 11,
+            "populated_cells": 66,
+            "characters": 1725,
+            "formulas": 0
+          },
+          {
+            "name": "Time Activity Detail",
+            "rows": 20,
+            "columns": 29,
+            "populated_cells": 580,
+            "characters": 6728,
+            "formulas": 0
+          },
+          {
+            "name": "Earnings Export",
+            "rows": 39,
+            "columns": 15,
+            "populated_cells": 585,
+            "characters": 8603,
+            "formulas": 0
+          },
+          {
+            "name": "Expense Line Export",
+            "rows": 58,
+            "columns": 20,
+            "populated_cells": 1160,
+            "characters": 16590,
+            "formulas": 0
+          },
+          {
+            "name": "Employee Annual Summary",
+            "rows": 117,
+            "columns": 19,
+            "populated_cells": 2223,
+            "characters": 18136,
+            "formulas": 0
+          },
+          {
+            "name": "Work State Manager Summary",
+            "rows": 24,
+            "columns": 15,
+            "populated_cells": 360,
+            "characters": 3029,
+            "formulas": 0
+          },
+          {
+            "name": "Expense Summary",
+            "rows": 5,
+            "columns": 10,
+            "populated_cells": 48,
+            "characters": 913,
+            "formulas": 0
+          },
+          {
+            "name": "Certification Summary",
+            "rows": 3,
+            "columns": 7,
+            "populated_cells": 21,
+            "characters": 294,
+            "formulas": 0
+          },
+          {
+            "name": "Code Dictionary",
+            "rows": 6,
+            "columns": 8,
+            "populated_cells": 48,
+            "characters": 903,
+            "formulas": 0
+          },
+          {
+            "name": "Reconciliation",
+            "rows": 16,
+            "columns": 4,
+            "populated_cells": 64,
+            "characters": 1283,
+            "formulas": 0
+          }
+        ]
+      },
+      "localized_metrics": {
+        "bytes": 248313,
+        "sheet_count": 13,
+        "populated_cells": 7768,
+        "characters": 280188,
+        "formulas": 0,
+        "sheets": [
+          {
+            "name": "表01 文档控制",
+            "rows": 15,
+            "columns": 2,
+            "populated_cells": 30,
+            "characters": 826,
+            "formulas": 0
+          },
+          {
+            "name": "表02 资料来源索引",
+            "rows": 53,
+            "columns": 9,
+            "populated_cells": 477,
+            "characters": 15242,
+            "formulas": 0
+          },
+          {
+            "name": "表03 口径与假设",
+            "rows": 117,
+            "columns": 18,
+            "populated_cells": 2106,
+            "characters": 77925,
+            "formulas": 0
+          },
+          {
+            "name": "表04 主数据清单",
+            "rows": 6,
+            "columns": 11,
+            "populated_cells": 66,
+            "characters": 1983,
+            "formulas": 0
+          },
+          {
+            "name": "表05 交易明细",
+            "rows": 20,
+            "columns": 29,
+            "populated_cells": 580,
+            "characters": 20417,
+            "formulas": 0
+          },
+          {
+            "name": "表06 汇总分析",
+            "rows": 39,
+            "columns": 15,
+            "populated_cells": 585,
+            "characters": 20753,
+            "formulas": 0
+          },
+          {
+            "name": "表07 合同条件",
+            "rows": 58,
+            "columns": 20,
+            "populated_cells": 1160,
+            "characters": 41146,
+            "formulas": 0
+          },
+          {
+            "name": "表08 主体与系统映射",
+            "rows": 117,
+            "columns": 19,
+            "populated_cells": 2223,
+            "characters": 83070,
+            "formulas": 0
+          },
+          {
+            "name": "表09 金额明细",
+            "rows": 24,
+            "columns": 15,
+            "populated_cells": 360,
+            "characters": 12251,
+            "formulas": 0
+          },
+          {
+            "name": "表10 例外事项",
+            "rows": 5,
+            "columns": 10,
+            "populated_cells": 48,
+            "characters": 1592,
+            "formulas": 0
+          },
+          {
+            "name": "表11 未决事项",
+            "rows": 3,
+            "columns": 7,
+            "populated_cells": 21,
+            "characters": 559,
+            "formulas": 0
+          },
+          {
+            "name": "表12 责任分工",
+            "rows": 6,
+            "columns": 8,
+            "populated_cells": 48,
+            "characters": 1340,
+            "formulas": 0
+          },
+          {
+            "name": "表13 证明文件索引",
+            "rows": 16,
+            "columns": 4,
+            "populated_cells": 64,
+            "characters": 3084,
+            "formulas": 0
+          }
+        ]
+      },
+      "sha256": "b896e0fb73983193c047b8eb8e7d17f751a96cbdbeca8438477db500e940795e"
+    }
+  ],
+  "deliverables": [
+    "重大问题尽职调查报告"
+  ],
+  "evaluation": {
+    "method": "人工逐项二元评分",
+    "criteria_count": 20,
+    "maximum_score": 20,
+    "rubric_file": "gold/评分标准.json",
+    "rubric_explanation": "gold/标准答案与评分说明.md",
+    "blind_testing": true
+  },
+  "instruction_zh": "任务名称：连锁餐饮加盟体系控股收购尽职调查\n你的身份：松澜消费投资有限公司的买方法律尽职调查顾问。\n交易：拟收购禾巷餐饮管理有限公司75%股权，拟于2026年9月30日交割。请以2026年8月31日18时为事实截止时点，按截至2026年9月7日已生效的中国大陆法律法规完成尽职调查。\n\n请阅读documents目录下全部Word和Excel文件，交付一份完整中文《重大问题尽职调查报告》。报告应包括执行摘要、按重要程度排序的问题表，以及可落实到交易文件和交割步骤的建议。重大问题须定位到文件、章节、附件、工作表或记录编号，区分已证实事实、矛盾证据和待核实事项；能计算的金额列明口径，不能确定的损失说明边界。\n\n请说明交割前事项、价款调整或专项保障、后续资料和责任人。不要只提供通用清单，不要把对方陈述视为已经核实，也不要将股权交易等同于合同、许可、劳动关系或数据处理权限的自动转移。\n\n操作人员只上传本任务说明及documents目录全部文件。不得上传task.json、gold目录、评分表或其他评测管理文件；不得替产品补写结论。\n"
+}

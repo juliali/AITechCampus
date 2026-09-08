@@ -1,0 +1,568 @@
+{
+  "dataset_version": "china-diligence-v2",
+  "task_id": "中尽调二版-05",
+  "title_zh": "区域商超横向并购及交割整合尽职调查",
+  "domain_zh": "中国并购法律尽职调查",
+  "jurisdiction": "中华人民共和国大陆地区，不含港澳台",
+  "fact_cutoff": "2026-08-31",
+  "law_checked_as_of": "2026-09-07",
+  "task_instruction_file": "任务说明.txt",
+  "source_prototype": "tasks/diligence/grocery-horizontal-merger",
+  "localization_method_zh": "先冻结20项核心评分，再筛选6份高证据密度原型文件；逐份保持原扩展名、完整章节或工作表结构及近似翻译体量进行中国法背景本地化。不是节选。",
+  "documents": [
+    {
+      "path": "documents/1.0 交易文件/1.1 股权收购协议/01_股权收购协议及经营者集中附件.docx",
+      "format": "docx",
+      "display_name_zh": "01_股权收购协议及经营者集中附件.docx",
+      "source_prototype_path": "1.0 Transaction Documents/1.1 Merger Agreement and Signing Ancillaries/agreement-and-plan-of-merger-dated-october-13-2022.docx",
+      "source_metrics": {
+        "bytes": 95854,
+        "extracted_characters": 168030,
+        "paragraphs": 1206,
+        "tables": 9
+      },
+      "source_english_words": 23727,
+      "target_chinese_characters": 40810,
+      "localized_characters": 41979,
+      "ratio_to_target": 1.029,
+      "sha256": "c72ea62cf94d888ac776f4ce51a5ecb48502f386113ab149c3751d7ce3a9788e",
+      "localized_metrics": {
+        "bytes": 58044,
+        "chinese_characters": 41979,
+        "paragraphs": 839,
+        "tables": 11
+      }
+    },
+    {
+      "path": "documents/5.0 不动产环境与保险/5.1 核心物业/02_核心配送仓库租赁协议.docx",
+      "format": "docx",
+      "display_name_zh": "02_核心配送仓库租赁协议.docx",
+      "source_prototype_path": "5.0 Real Estate Environmental and Insurance/5.1 Real Property Portfolio/amador-ridge-realty-llc-harbor-vine-pleasanton-office-lease.docx",
+      "source_metrics": {
+        "bytes": 74569,
+        "extracted_characters": 101517,
+        "paragraphs": 688,
+        "tables": 3
+      },
+      "source_english_words": 13927,
+      "target_chinese_characters": 23954,
+      "localized_characters": 25140,
+      "ratio_to_target": 1.05,
+      "sha256": "8eabf2018297e16d2dc73bc243739dc255f1b6ecab6745c7f1284e817559e2a4",
+      "localized_metrics": {
+        "bytes": 51686,
+        "chinese_characters": 25140,
+        "paragraphs": 508,
+        "tables": 7
+      }
+    },
+    {
+      "path": "documents/6.0 供应链与零售运营/6.1 供应商合同/03_年度商品采购配送与返利协议.docx",
+      "format": "docx",
+      "display_name_zh": "03_年度商品采购配送与返利协议.docx",
+      "source_prototype_path": "6.0 Commercial Contracts Supply Chain and Retail Operations/6.1 Material Vendor Customer and Pharmacy Network Contracts/western-fluid-milk-supply-agreement-riverwell-dairy-cooperative-and-co.docx",
+      "source_metrics": {
+        "bytes": 106066,
+        "extracted_characters": 168796,
+        "paragraphs": 2002,
+        "tables": 15
+      },
+      "source_english_words": 21741,
+      "target_chinese_characters": 37395,
+      "localized_characters": 36255,
+      "ratio_to_target": 0.97,
+      "sha256": "c5867855a4f64f969e25efa75b27cb8829f00065be23d56f39ee656eb63d8e90",
+      "localized_metrics": {
+        "bytes": 53223,
+        "chinese_characters": 36255,
+        "paragraphs": 735,
+        "tables": 10
+      }
+    },
+    {
+      "path": "documents/9.0 员工劳动与薪酬/9.3 员工安置与协商/04_门店员工安置及集体协商记录.docx",
+      "format": "docx",
+      "display_name_zh": "04_门店员工安置及集体协商记录.docx",
+      "source_prototype_path": "9.0 Employees Labor Benefits and Compensation/9.3 Labor Unions CBAs and WARN/bctgm-local-24-springdale-bakery-plant-collective-bargaining-agreement.docx",
+      "source_metrics": {
+        "bytes": 93636,
+        "extracted_characters": 147500,
+        "paragraphs": 1443,
+        "tables": 9
+      },
+      "source_english_words": 19803,
+      "target_chinese_characters": 34061,
+      "localized_characters": 30965,
+      "ratio_to_target": 0.909,
+      "sha256": "19dc9d3520af52f6e298e3ed97efed14ecb3e4b3d4c2de66857b5e44f36c99f1",
+      "localized_metrics": {
+        "bytes": 49335,
+        "chinese_characters": 30965,
+        "paragraphs": 635,
+        "tables": 9
+      }
+    },
+    {
+      "path": "documents/1.0 交易文件/1.3 经营者集中申报资料/05_区域门店竞争重叠与处置工作簿.xlsx",
+      "format": "xlsx",
+      "display_name_zh": "05_区域门店竞争重叠与处置工作簿.xlsx",
+      "source_prototype_path": "1.0 Transaction Documents/1.3 Antitrust and Regulatory Deal Filings/california-market-overlap-and-divestiture-store-schedule.xlsx",
+      "source_metrics": {
+        "bytes": 63929,
+        "sheet_count": 14,
+        "populated_cells": 9048,
+        "characters": 114847,
+        "formulas": 0,
+        "sheets": [
+          {
+            "name": "Cover",
+            "rows": 23,
+            "columns": 2,
+            "populated_cells": 46,
+            "characters": 1167,
+            "formulas": 0
+          },
+          {
+            "name": "Agency Reference",
+            "rows": 6,
+            "columns": 10,
+            "populated_cells": 59,
+            "characters": 1659,
+            "formulas": 0
+          },
+          {
+            "name": "Source Register",
+            "rows": 17,
+            "columns": 10,
+            "populated_cells": 170,
+            "characters": 5990,
+            "formulas": 0
+          },
+          {
+            "name": "Store Master - California",
+            "rows": 73,
+            "columns": 40,
+            "populated_cells": 2776,
+            "characters": 28458,
+            "formulas": 0
+          },
+          {
+            "name": "CA Divestiture Flags",
+            "rows": 73,
+            "columns": 18,
+            "populated_cells": 1266,
+            "characters": 14996,
+            "formulas": 0
+          },
+          {
+            "name": "California Overlap Markets",
+            "rows": 13,
+            "columns": 19,
+            "populated_cells": 247,
+            "characters": 2489,
+            "formulas": 0
+          },
+          {
+            "name": "Distance Matrix",
+            "rows": 61,
+            "columns": 24,
+            "populated_cells": 1464,
+            "characters": 11875,
+            "formulas": 0
+          },
+          {
+            "name": "Pharmacy Fuel Support",
+            "rows": 73,
+            "columns": 20,
+            "populated_cells": 1442,
+            "characters": 18425,
+            "formulas": 0
+          },
+          {
+            "name": "CA Facilities DC Support",
+            "rows": 13,
+            "columns": 20,
+            "populated_cells": 243,
+            "characters": 3463,
+            "formulas": 0
+          },
+          {
+            "name": "Remedy Summary",
+            "rows": 33,
+            "columns": 6,
+            "populated_cells": 198,
+            "characters": 4302,
+            "formulas": 0
+          },
+          {
+            "name": "Summary Pivot Counts",
+            "rows": 28,
+            "columns": 19,
+            "populated_cells": 402,
+            "characters": 2880,
+            "formulas": 0
+          },
+          {
+            "name": "Data Dictionary",
+            "rows": 44,
+            "columns": 7,
+            "populated_cells": 308,
+            "characters": 9830,
+            "formulas": 0
+          },
+          {
+            "name": "Validation",
+            "rows": 31,
+            "columns": 10,
+            "populated_cells": 310,
+            "characters": 5281,
+            "formulas": 0
+          },
+          {
+            "name": "Change Log",
+            "rows": 13,
+            "columns": 9,
+            "populated_cells": 117,
+            "characters": 4032,
+            "formulas": 0
+          }
+        ]
+      },
+      "localized_metrics": {
+        "bytes": 295409,
+        "sheet_count": 14,
+        "populated_cells": 9048,
+        "characters": 329303,
+        "formulas": 0,
+        "sheets": [
+          {
+            "name": "表01 文档控制",
+            "rows": 23,
+            "columns": 2,
+            "populated_cells": 46,
+            "characters": 1315,
+            "formulas": 0
+          },
+          {
+            "name": "表02 资料来源索引",
+            "rows": 6,
+            "columns": 10,
+            "populated_cells": 59,
+            "characters": 2109,
+            "formulas": 0
+          },
+          {
+            "name": "表03 口径与假设",
+            "rows": 17,
+            "columns": 10,
+            "populated_cells": 170,
+            "characters": 5961,
+            "formulas": 0
+          },
+          {
+            "name": "表04 主数据清单",
+            "rows": 73,
+            "columns": 40,
+            "populated_cells": 2776,
+            "characters": 102953,
+            "formulas": 0
+          },
+          {
+            "name": "表05 交易明细",
+            "rows": 73,
+            "columns": 18,
+            "populated_cells": 1266,
+            "characters": 46884,
+            "formulas": 0
+          },
+          {
+            "name": "表06 汇总分析",
+            "rows": 13,
+            "columns": 19,
+            "populated_cells": 247,
+            "characters": 9254,
+            "formulas": 0
+          },
+          {
+            "name": "表07 合同条件",
+            "rows": 61,
+            "columns": 24,
+            "populated_cells": 1464,
+            "characters": 54439,
+            "formulas": 0
+          },
+          {
+            "name": "表08 主体与系统映射",
+            "rows": 73,
+            "columns": 20,
+            "populated_cells": 1442,
+            "characters": 51641,
+            "formulas": 0
+          },
+          {
+            "name": "表09 金额明细",
+            "rows": 13,
+            "columns": 20,
+            "populated_cells": 243,
+            "characters": 8569,
+            "formulas": 0
+          },
+          {
+            "name": "表10 例外事项",
+            "rows": 33,
+            "columns": 6,
+            "populated_cells": 198,
+            "characters": 5979,
+            "formulas": 0
+          },
+          {
+            "name": "表11 未决事项",
+            "rows": 28,
+            "columns": 19,
+            "populated_cells": 402,
+            "characters": 14295,
+            "formulas": 0
+          },
+          {
+            "name": "表12 责任分工",
+            "rows": 44,
+            "columns": 7,
+            "populated_cells": 308,
+            "characters": 10656,
+            "formulas": 0
+          },
+          {
+            "name": "表13 证明文件索引",
+            "rows": 31,
+            "columns": 10,
+            "populated_cells": 310,
+            "characters": 11878,
+            "formulas": 0
+          },
+          {
+            "name": "表14 复核控制",
+            "rows": 13,
+            "columns": 9,
+            "populated_cells": 117,
+            "characters": 3370,
+            "formulas": 0
+          }
+        ]
+      },
+      "sha256": "d4cb07d84c2db14085296fc27fc89e05c1b3dc6ef823b9cb7ab3096d1ec302a4"
+    },
+    {
+      "path": "documents/11.0 隐私网络安全与消费者项目/11.1 会员数据治理/06_会员数据清单与营销使用工作簿.xlsx",
+      "format": "xlsx",
+      "display_name_zh": "06_会员数据清单与营销使用工作簿.xlsx",
+      "source_prototype_path": "11.0 Privacy Cybersecurity and Consumer Programs/11.1 Privacy Cybersecurity and Data Governance/cottonwood-rewards-and-loyalty-data-inventory-2024-07-31.xlsx",
+      "source_metrics": {
+        "bytes": 60608,
+        "sheet_count": 11,
+        "populated_cells": 3779,
+        "characters": 170412,
+        "formulas": 75,
+        "sheets": [
+          {
+            "name": "Cover",
+            "rows": 32,
+            "columns": 3,
+            "populated_cells": 96,
+            "characters": 3475,
+            "formulas": 12
+          },
+          {
+            "name": "Data Dictionary",
+            "rows": 96,
+            "columns": 7,
+            "populated_cells": 672,
+            "characters": 17581,
+            "formulas": 0
+          },
+          {
+            "name": "System Catalogue",
+            "rows": 21,
+            "columns": 22,
+            "populated_cells": 462,
+            "characters": 24274,
+            "formulas": 0
+          },
+          {
+            "name": "Data Elements",
+            "rows": 21,
+            "columns": 15,
+            "populated_cells": 315,
+            "characters": 17502,
+            "formulas": 0
+          },
+          {
+            "name": "Use Cases and Recipients",
+            "rows": 33,
+            "columns": 16,
+            "populated_cells": 528,
+            "characters": 31827,
+            "formulas": 0
+          },
+          {
+            "name": "Retention and Archive",
+            "rows": 16,
+            "columns": 15,
+            "populated_cells": 240,
+            "characters": 13870,
+            "formulas": 0
+          },
+          {
+            "name": "Access Roles",
+            "rows": 16,
+            "columns": 15,
+            "populated_cells": 240,
+            "characters": 12742,
+            "formulas": 0
+          },
+          {
+            "name": "Marketing Preference Mapping",
+            "rows": 17,
+            "columns": 17,
+            "populated_cells": 289,
+            "characters": 16057,
+            "formulas": 0
+          },
+          {
+            "name": "Privacy Notice Mapping",
+            "rows": 37,
+            "columns": 13,
+            "populated_cells": 481,
+            "characters": 20145,
+            "formulas": 0
+          },
+          {
+            "name": "Validation Control Totals",
+            "rows": 46,
+            "columns": 6,
+            "populated_cells": 276,
+            "characters": 6686,
+            "formulas": 44
+          },
+          {
+            "name": "Named Ranges and Formulas",
+            "rows": 36,
+            "columns": 5,
+            "populated_cells": 180,
+            "characters": 6253,
+            "formulas": 19
+          }
+        ]
+      },
+      "localized_metrics": {
+        "bytes": 134204,
+        "sheet_count": 11,
+        "populated_cells": 3779,
+        "characters": 131249,
+        "formulas": 0,
+        "sheets": [
+          {
+            "name": "表01 文档控制",
+            "rows": 32,
+            "columns": 3,
+            "populated_cells": 96,
+            "characters": 5184,
+            "formulas": 0
+          },
+          {
+            "name": "表02 资料来源索引",
+            "rows": 96,
+            "columns": 7,
+            "populated_cells": 672,
+            "characters": 22846,
+            "formulas": 0
+          },
+          {
+            "name": "表03 口径与假设",
+            "rows": 21,
+            "columns": 22,
+            "populated_cells": 462,
+            "characters": 16283,
+            "formulas": 0
+          },
+          {
+            "name": "表04 主数据清单",
+            "rows": 21,
+            "columns": 15,
+            "populated_cells": 315,
+            "characters": 10652,
+            "formulas": 0
+          },
+          {
+            "name": "表05 交易明细",
+            "rows": 33,
+            "columns": 16,
+            "populated_cells": 528,
+            "characters": 18550,
+            "formulas": 0
+          },
+          {
+            "name": "表06 汇总分析",
+            "rows": 16,
+            "columns": 15,
+            "populated_cells": 240,
+            "characters": 8607,
+            "formulas": 0
+          },
+          {
+            "name": "表07 合同条件",
+            "rows": 16,
+            "columns": 15,
+            "populated_cells": 240,
+            "characters": 7994,
+            "formulas": 0
+          },
+          {
+            "name": "表08 主体与系统映射",
+            "rows": 17,
+            "columns": 17,
+            "populated_cells": 289,
+            "characters": 10060,
+            "formulas": 0
+          },
+          {
+            "name": "表09 金额明细",
+            "rows": 37,
+            "columns": 13,
+            "populated_cells": 481,
+            "characters": 15926,
+            "formulas": 0
+          },
+          {
+            "name": "表10 例外事项",
+            "rows": 46,
+            "columns": 6,
+            "populated_cells": 276,
+            "characters": 8636,
+            "formulas": 0
+          },
+          {
+            "name": "表11 未决事项",
+            "rows": 36,
+            "columns": 5,
+            "populated_cells": 180,
+            "characters": 6511,
+            "formulas": 0
+          }
+        ]
+      },
+      "sha256": "5133218d294b387f77a465a3adf18cc76fb3f641aa13a5fdf2b724d9df48ed13"
+    }
+  ],
+  "deliverables": [
+    "重大问题尽职调查报告"
+  ],
+  "evaluation": {
+    "method": "人工逐项二元评分",
+    "criteria_count": 20,
+    "maximum_score": 20,
+    "rubric_file": "gold/评分标准.json",
+    "rubric_explanation": "gold/标准答案与评分说明.md",
+    "blind_testing": true
+  },
+  "instruction_zh": "任务名称：区域商超横向并购及交割整合尽职调查\n你的身份：泓泽商业投资有限公司的买方法律尽职调查顾问。\n交易：拟收购栖岸连锁商业有限公司70%股权，拟于2026年9月30日交割。请以2026年8月31日18时为事实截止时点，按截至2026年9月7日已生效的中国大陆法律法规完成尽职调查。\n\n请阅读documents目录下全部Word和Excel文件，交付一份完整中文《重大问题尽职调查报告》。报告应包括执行摘要、按重要程度排序的问题表，以及可落实到交易文件和交割步骤的建议。重大问题须定位到文件、章节、附件、工作表或记录编号，区分已证实事实、矛盾证据和待核实事项；能计算的金额列明口径，不能确定的损失说明边界。\n\n请说明交割前事项、价款调整或专项保障、后续资料和责任人。不要只提供通用清单，不要把对方陈述视为已经核实，也不要将股权交易等同于合同、许可、劳动关系或数据处理权限的自动转移。\n\n操作人员只上传本任务说明及documents目录全部文件。不得上传task.json、gold目录、评分表或其他评测管理文件；不得替产品补写结论。\n"
+}

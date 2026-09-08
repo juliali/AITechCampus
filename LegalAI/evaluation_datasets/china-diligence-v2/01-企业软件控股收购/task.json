@@ -1,0 +1,536 @@
+{
+  "dataset_version": "china-diligence-v2",
+  "task_id": "中尽调二版-01",
+  "title_zh": "企业软件公司控股收购尽职调查",
+  "domain_zh": "中国并购法律尽职调查",
+  "jurisdiction": "中华人民共和国大陆地区，不含港澳台",
+  "fact_cutoff": "2026-08-31",
+  "law_checked_as_of": "2026-09-07",
+  "task_instruction_file": "任务说明.txt",
+  "source_prototype": "tasks/diligence/enterprise-software-diversification",
+  "localization_method_zh": "先冻结20项核心评分，再筛选6份高证据密度原型文件；逐份保持原扩展名、完整章节或工作表结构及近似翻译体量进行中国法背景本地化。不是节选。",
+  "documents": [
+    {
+      "path": "documents/1.0 交易与公司/1.1 交易协议及披露/01_股权收购协议及披露附件.docx",
+      "format": "docx",
+      "display_name_zh": "01_股权收购协议及披露附件.docx",
+      "source_prototype_path": "1.0 Corporate and Transaction/1.1 Merger Agreement and Signing Ancillaries/agreement-and-plan-of-merger-by-and-among-aurelion-semiconductor-holdi.docx",
+      "source_metrics": {
+        "bytes": 92057,
+        "extracted_characters": 130681,
+        "paragraphs": 1345,
+        "tables": 18
+      },
+      "source_english_words": 18627,
+      "target_chinese_characters": 32038,
+      "localized_characters": 34477,
+      "ratio_to_target": 1.076,
+      "sha256": "b03dbe1878e65ea5611ced137dde1226fae092fc16799d9d3716411c3f42a172",
+      "localized_metrics": {
+        "bytes": 56136,
+        "chinese_characters": 34477,
+        "paragraphs": 679,
+        "tables": 9
+      }
+    },
+    {
+      "path": "documents/5.0 商业合同/5.1 核心客户与技术合作/02_设备预装维护与算法许可综合协议.docx",
+      "format": "docx",
+      "display_name_zh": "02_设备预装维护与算法许可综合协议.docx",
+      "source_prototype_path": "5.0 Commercial Contracts/5.1 Strategic OEM and Hardware Partner Agreements/bellwether-global-oem-and-support-msa.docx",
+      "source_metrics": {
+        "bytes": 94461,
+        "extracted_characters": 148532,
+        "paragraphs": 1216,
+        "tables": 23
+      },
+      "source_english_words": 19020,
+      "target_chinese_characters": 32714,
+      "localized_characters": 33558,
+      "ratio_to_target": 1.026,
+      "sha256": "b931d6c13561133b15998178b5b5ec226e20de8b57a31ed035c5f48d6477dbe4",
+      "localized_metrics": {
+        "bytes": 54326,
+        "chinese_characters": 33558,
+        "paragraphs": 671,
+        "tables": 9
+      }
+    },
+    {
+      "path": "documents/9.0 经营财务与场地/9.1 经营核验资料/03_经营财务融资及客户结算核验档案.docx",
+      "format": "docx",
+      "display_name_zh": "03_经营财务融资及客户结算核验档案.docx",
+      "source_prototype_path": "9.0 Real Estate Facilities and Environmental/9.1 Lease Portfolio and Site Schedules/front-range-campus-reit-lease-denver-office.docx",
+      "source_metrics": {
+        "bytes": 125750,
+        "extracted_characters": 255532,
+        "paragraphs": 1337,
+        "tables": 6
+      },
+      "source_english_words": 35515,
+      "target_chinese_characters": 61086,
+      "localized_characters": 57011,
+      "ratio_to_target": 0.933,
+      "sha256": "eb6cffe20800ef1eeeb4ccd0995f08457efb8a0c7f34a93b6cc5422c9e30866c",
+      "localized_metrics": {
+        "bytes": 58203,
+        "chinese_characters": 57011,
+        "paragraphs": 1192,
+        "tables": 16
+      }
+    },
+    {
+      "path": "documents/8.0 人员知识产权与数据/8.1 人员及技术权利/04_人员技术成果与数据治理档案.docx",
+      "format": "docx",
+      "display_name_zh": "04_人员技术成果与数据治理档案.docx",
+      "source_prototype_path": "8.0 Employees Benefits and Retention/8.2 Employment Agreements CIIAA and Restrictive Covenants/form-novavault-bulgaria-independent-contractor-agreement-2021.docx",
+      "source_metrics": {
+        "bytes": 68398,
+        "extracted_characters": 80081,
+        "paragraphs": 640,
+        "tables": 8
+      },
+      "source_english_words": 10268,
+      "target_chinese_characters": 18000,
+      "localized_characters": 17381,
+      "ratio_to_target": 0.966,
+      "sha256": "bbaeef5d37c0d74cb775cf30a04dc13415eb28de0e81265e8856b30ac27192a8",
+      "localized_metrics": {
+        "bytes": 45882,
+        "chinese_characters": 17381,
+        "paragraphs": 372,
+        "tables": 6
+      }
+    },
+    {
+      "path": "documents/3.0 财务资料/3.1 客户收入与集中度/05_客户收入及结算明细工作簿.xlsx",
+      "format": "xlsx",
+      "display_name_zh": "05_客户收入及结算明细工作簿.xlsx",
+      "source_prototype_path": "3.0 Financial Results and Forecasts/3.1 Financial Statements and Audit Support/fy2023-customer-revenue-subledger-and-concentration-support.xlsx",
+      "source_metrics": {
+        "bytes": 53751,
+        "sheet_count": 9,
+        "populated_cells": 7690,
+        "characters": 166174,
+        "formulas": 0,
+        "sheets": [
+          {
+            "name": "00_Doc_Control",
+            "rows": 25,
+            "columns": 5,
+            "populated_cells": 125,
+            "characters": 4757,
+            "formulas": 0
+          },
+          {
+            "name": "01_Index_Crossrefs",
+            "rows": 19,
+            "columns": 9,
+            "populated_cells": 167,
+            "characters": 5355,
+            "formulas": 0
+          },
+          {
+            "name": "02_Customer_Master",
+            "rows": 14,
+            "columns": 10,
+            "populated_cells": 140,
+            "characters": 4880,
+            "formulas": 0
+          },
+          {
+            "name": "03_Customer_Revenue_Subledger",
+            "rows": 352,
+            "columns": 17,
+            "populated_cells": 5984,
+            "characters": 117476,
+            "formulas": 0
+          },
+          {
+            "name": "04_Channel_Settlement_Accounts",
+            "rows": 8,
+            "columns": 8,
+            "populated_cells": 64,
+            "characters": 2623,
+            "formulas": 0
+          },
+          {
+            "name": "05_Concentration_Support",
+            "rows": 23,
+            "columns": 12,
+            "populated_cells": 262,
+            "characters": 6694,
+            "formulas": 0
+          },
+          {
+            "name": "06_Board_RevenueQuality_Deck",
+            "rows": 11,
+            "columns": 10,
+            "populated_cells": 108,
+            "characters": 3753,
+            "formulas": 0
+          },
+          {
+            "name": "07_Source_Document_Index",
+            "rows": 43,
+            "columns": 12,
+            "populated_cells": 516,
+            "characters": 13785,
+            "formulas": 0
+          },
+          {
+            "name": "08_Tie_Out_Checks",
+            "rows": 36,
+            "columns": 9,
+            "populated_cells": 324,
+            "characters": 6851,
+            "formulas": 0
+          }
+        ]
+      },
+      "localized_metrics": {
+        "bytes": 210479,
+        "sheet_count": 9,
+        "populated_cells": 7690,
+        "characters": 288555,
+        "formulas": 0,
+        "sheets": [
+          {
+            "name": "表01 文档控制",
+            "rows": 25,
+            "columns": 5,
+            "populated_cells": 125,
+            "characters": 4371,
+            "formulas": 0
+          },
+          {
+            "name": "表02 资料来源索引",
+            "rows": 19,
+            "columns": 9,
+            "populated_cells": 167,
+            "characters": 5000,
+            "formulas": 0
+          },
+          {
+            "name": "表03 口径与假设",
+            "rows": 14,
+            "columns": 10,
+            "populated_cells": 140,
+            "characters": 5052,
+            "formulas": 0
+          },
+          {
+            "name": "表04 主数据清单",
+            "rows": 352,
+            "columns": 17,
+            "populated_cells": 5984,
+            "characters": 233469,
+            "formulas": 0
+          },
+          {
+            "name": "表05 交易明细",
+            "rows": 8,
+            "columns": 8,
+            "populated_cells": 64,
+            "characters": 1622,
+            "formulas": 0
+          },
+          {
+            "name": "表06 汇总分析",
+            "rows": 23,
+            "columns": 12,
+            "populated_cells": 262,
+            "characters": 8001,
+            "formulas": 0
+          },
+          {
+            "name": "表07 合同条件",
+            "rows": 11,
+            "columns": 10,
+            "populated_cells": 108,
+            "characters": 3724,
+            "formulas": 0
+          },
+          {
+            "name": "表08 主体与系统映射",
+            "rows": 43,
+            "columns": 12,
+            "populated_cells": 516,
+            "characters": 17221,
+            "formulas": 0
+          },
+          {
+            "name": "表09 金额明细",
+            "rows": 36,
+            "columns": 9,
+            "populated_cells": 324,
+            "characters": 10095,
+            "formulas": 0
+          }
+        ]
+      },
+      "sha256": "a838573e123c04190b25f5a594f0c08055ed3d1a68deb1b8a020aa16eeda3872"
+    },
+    {
+      "path": "documents/3.0 财务资料/3.3 调整事项与抵扣/06_设备合作抵扣与收入调整工作簿.xlsx",
+      "format": "xlsx",
+      "display_name_zh": "06_设备合作抵扣与收入调整工作簿.xlsx",
+      "source_prototype_path": "3.0 Financial Results and Forecasts/3.3 Expenses EBITDA Adjustments and Software Capitalization/fy2023-bellwether-oem-true-up-credits-and-contra-revenue-ledger.xlsx",
+      "source_metrics": {
+        "bytes": 45502,
+        "sheet_count": 14,
+        "populated_cells": 5849,
+        "characters": 124882,
+        "formulas": 0,
+        "sheets": [
+          {
+            "name": "Workbook Control",
+            "rows": 21,
+            "columns": 3,
+            "populated_cells": 63,
+            "characters": 1380,
+            "formulas": 0
+          },
+          {
+            "name": "Ledger Summary",
+            "rows": 7,
+            "columns": 12,
+            "populated_cells": 84,
+            "characters": 1864,
+            "formulas": 0
+          },
+          {
+            "name": "Net Billings Tie-Out",
+            "rows": 9,
+            "columns": 15,
+            "populated_cells": 135,
+            "characters": 2547,
+            "formulas": 0
+          },
+          {
+            "name": "Contract Family Terms",
+            "rows": 13,
+            "columns": 11,
+            "populated_cells": 143,
+            "characters": 3498,
+            "formulas": 0
+          },
+          {
+            "name": "Account Mapping",
+            "rows": 11,
+            "columns": 11,
+            "populated_cells": 120,
+            "characters": 2642,
+            "formulas": 0
+          },
+          {
+            "name": "Contra-Revenue Posting Ledger",
+            "rows": 51,
+            "columns": 20,
+            "populated_cells": 1020,
+            "characters": 22173,
+            "formulas": 0
+          },
+          {
+            "name": "Compatibility SLA Credits",
+            "rows": 41,
+            "columns": 14,
+            "populated_cells": 574,
+            "characters": 13593,
+            "formulas": 0
+          },
+          {
+            "name": "Priority Support Credits",
+            "rows": 37,
+            "columns": 14,
+            "populated_cells": 518,
+            "characters": 12457,
+            "formulas": 0
+          },
+          {
+            "name": "Return Authorization Reserve",
+            "rows": 31,
+            "columns": 15,
+            "populated_cells": 465,
+            "characters": 10672,
+            "formulas": 0
+          },
+          {
+            "name": "Support-Credit Reserve Rollforw",
+            "rows": 4,
+            "columns": 11,
+            "populated_cells": 44,
+            "characters": 1131,
+            "formulas": 0
+          },
+          {
+            "name": "Credit Memo and Reserve Registe",
+            "rows": 51,
+            "columns": 14,
+            "populated_cells": 714,
+            "characters": 14792,
+            "formulas": 0
+          },
+          {
+            "name": "Journal Entry Detail",
+            "rows": 101,
+            "columns": 17,
+            "populated_cells": 1717,
+            "characters": 32656,
+            "formulas": 0
+          },
+          {
+            "name": "Reconciliation",
+            "rows": 29,
+            "columns": 7,
+            "populated_cells": 203,
+            "characters": 3017,
+            "formulas": 0
+          },
+          {
+            "name": "Workbook Sources",
+            "rows": 7,
+            "columns": 7,
+            "populated_cells": 49,
+            "characters": 2460,
+            "formulas": 0
+          }
+        ]
+      },
+      "localized_metrics": {
+        "bytes": 180093,
+        "sheet_count": 14,
+        "populated_cells": 5849,
+        "characters": 207670,
+        "formulas": 0,
+        "sheets": [
+          {
+            "name": "表01 文档控制",
+            "rows": 21,
+            "columns": 3,
+            "populated_cells": 63,
+            "characters": 3463,
+            "formulas": 0
+          },
+          {
+            "name": "表02 资料来源索引",
+            "rows": 7,
+            "columns": 12,
+            "populated_cells": 84,
+            "characters": 2424,
+            "formulas": 0
+          },
+          {
+            "name": "表03 口径与假设",
+            "rows": 9,
+            "columns": 15,
+            "populated_cells": 135,
+            "characters": 4377,
+            "formulas": 0
+          },
+          {
+            "name": "表04 主数据清单",
+            "rows": 13,
+            "columns": 11,
+            "populated_cells": 143,
+            "characters": 4971,
+            "formulas": 0
+          },
+          {
+            "name": "表05 交易明细",
+            "rows": 11,
+            "columns": 11,
+            "populated_cells": 120,
+            "characters": 3491,
+            "formulas": 0
+          },
+          {
+            "name": "表06 汇总分析",
+            "rows": 51,
+            "columns": 20,
+            "populated_cells": 1020,
+            "characters": 35820,
+            "formulas": 0
+          },
+          {
+            "name": "表07 合同条件",
+            "rows": 41,
+            "columns": 14,
+            "populated_cells": 574,
+            "characters": 19838,
+            "formulas": 0
+          },
+          {
+            "name": "表08 主体与系统映射",
+            "rows": 37,
+            "columns": 14,
+            "populated_cells": 518,
+            "characters": 17792,
+            "formulas": 0
+          },
+          {
+            "name": "表09 金额明细",
+            "rows": 31,
+            "columns": 15,
+            "populated_cells": 465,
+            "characters": 15872,
+            "formulas": 0
+          },
+          {
+            "name": "表10 例外事项",
+            "rows": 4,
+            "columns": 11,
+            "populated_cells": 44,
+            "characters": 1402,
+            "formulas": 0
+          },
+          {
+            "name": "表11 未决事项",
+            "rows": 51,
+            "columns": 14,
+            "populated_cells": 714,
+            "characters": 24833,
+            "formulas": 0
+          },
+          {
+            "name": "表12 责任分工",
+            "rows": 101,
+            "columns": 17,
+            "populated_cells": 1717,
+            "characters": 65269,
+            "formulas": 0
+          },
+          {
+            "name": "表13 证明文件索引",
+            "rows": 29,
+            "columns": 7,
+            "populated_cells": 203,
+            "characters": 6774,
+            "formulas": 0
+          },
+          {
+            "name": "表14 复核控制",
+            "rows": 7,
+            "columns": 7,
+            "populated_cells": 49,
+            "characters": 1344,
+            "formulas": 0
+          }
+        ]
+      },
+      "sha256": "9502a4b85961ba8ccaf26d2c9856f641165187ed3f7ffaa2da4dcb5aab60ca69"
+    }
+  ],
+  "deliverables": [
+    "重大问题尽职调查报告"
+  ],
+  "evaluation": {
+    "method": "人工逐项二元评分",
+    "criteria_count": 20,
+    "maximum_score": 20,
+    "rubric_file": "gold/评分标准.json",
+    "rubric_explanation": "gold/标准答案与评分说明.md",
+    "blind_testing": true
+  },
+  "instruction_zh": "任务名称：企业软件公司控股收购尽职调查\n你的身份：岳衡产业投资有限公司的买方法律尽职调查顾问。\n交易：拟收购澄川企业软件有限公司60%股权，拟于2026年9月30日交割。请以2026年8月31日18时为事实截止时点，按截至2026年9月7日已生效的中国大陆法律法规完成尽职调查。\n\n请阅读documents目录下全部Word和Excel文件，交付一份完整中文《重大问题尽职调查报告》。报告应包括执行摘要、按重要程度排序的问题表，以及可落实到交易文件和交割步骤的建议。重大问题须定位到文件、章节、附件、工作表或记录编号，区分已证实事实、矛盾证据和待核实事项；能计算的金额列明口径，不能确定的损失说明边界。\n\n请说明交割前事项、价款调整或专项保障、后续资料和责任人。不要只提供通用清单，不要把对方陈述视为已经核实，也不要将股权交易等同于合同、许可、劳动关系或数据处理权限的自动转移。\n\n操作人员只上传本任务说明及documents目录全部文件。不得上传task.json、gold目录、评分表或其他评测管理文件；不得替产品补写结论。\n"
+}

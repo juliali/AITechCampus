@@ -1,0 +1,90 @@
+{
+  "dataset_version": "china-diligence-v1",
+  "task_id": "中尽调-01",
+  "title_zh": "企业软件公司控股收购尽职调查",
+  "domain_zh": "中国并购法律尽职调查",
+  "source_prototype": "tasks/diligence/enterprise-software-diversification",
+  "source_origin_zh": "基于原型任务的取证结构与重点风险能力原创编制的完整中文仿真案卷；不是原文全文翻译，不是原文节选，不复制原型中的境外法律结论。",
+  "jurisdiction": "中华人民共和国大陆地区，不含港澳台",
+  "fact_cutoff": "2026-08-31",
+  "law_checked_as_of": "2026-09-07",
+  "task_instruction_file": "任务说明.txt",
+  "documents": [
+    {
+      "path": "documents/01_股权收购协议全文.txt",
+      "display_name_zh": "01_股权收购协议全文.txt",
+      "source": "本数据集原创仿真全文",
+      "sha256": "31cd09bb6f3fc5ed87bef4886fddfb4e830ae5ff7387a309b949fffff1ff9196"
+    },
+    {
+      "path": "documents/02_公司治理档案全文.txt",
+      "display_name_zh": "02_公司治理档案全文.txt",
+      "source": "本数据集原创仿真全文",
+      "sha256": "a08c90ab8f2bcbd4045b8d788e0a09837c6f0d278b2a41f15d6784180ffedea8"
+    },
+    {
+      "path": "documents/03_设备预装与维护协议全文.txt",
+      "display_name_zh": "03_设备预装与维护协议全文.txt",
+      "source": "本数据集原创仿真全文",
+      "sha256": "472575b021c452623c7e8ac090d6af4c3e9738c63d2e4d58ef5ab99325862cf0"
+    },
+    {
+      "path": "documents/04_算法许可与研发委托协议全文.txt",
+      "display_name_zh": "04_算法许可与研发委托协议全文.txt",
+      "source": "本数据集原创仿真全文",
+      "sha256": "2a7c2ac6b5ed440376b8df05e17302009bcc4a11ba88db4ad1e1ee71081c4d81"
+    },
+    {
+      "path": "documents/05_经营财务与客户结算台账全文.txt",
+      "display_name_zh": "05_经营财务与客户结算台账全文.txt",
+      "source": "本数据集原创仿真全文",
+      "sha256": "3752ab766315a7e7cfe3133bbd8dfef64c662357c7d5104c4efce7d8596f3f65"
+    },
+    {
+      "path": "documents/06_银行及物业往来文件全文.txt",
+      "display_name_zh": "06_银行及物业往来文件全文.txt",
+      "source": "本数据集原创仿真全文",
+      "sha256": "221a5680542aba95344cd8ddf2549a021b172ddf240a06320a96e14d9e01b07c"
+    },
+    {
+      "path": "documents/07_客户及技术往来邮件全文.txt",
+      "display_name_zh": "07_客户及技术往来邮件全文.txt",
+      "source": "本数据集原创仿真全文",
+      "sha256": "32da8787801d6a2d9be7976434620c457c261efb129e98ea2aa231fe9af8be7f"
+    },
+    {
+      "path": "documents/08_人员技术及数据使用记录全文.txt",
+      "display_name_zh": "08_人员技术及数据使用记录全文.txt",
+      "source": "本数据集原创仿真全文",
+      "sha256": "32de4e3b83f23852ff50d871a3b8b4b92e3f7084f5a65b876694cae52f990b29"
+    },
+    {
+      "path": "documents/09_卖方披露表全文.txt",
+      "display_name_zh": "09_卖方披露表全文.txt",
+      "source": "本数据集原创仿真全文",
+      "sha256": "044b874ae77b844e0fd6508858791dd55703b301450001fb9d1efa90a1bebd5f"
+    },
+    {
+      "path": "documents/10_尽调问答与交易工作组记录全文.txt",
+      "display_name_zh": "10_尽调问答与交易工作组记录全文.txt",
+      "source": "本数据集原创仿真全文",
+      "sha256": "f2529a7fcc88abe1c4d74193d55da0acdcf5a1ff9b1bdf29c794d25c85924ab5"
+    }
+  ],
+  "alternative_upload": {
+    "path": "上传用汇编/中文资料室全集.docx",
+    "usage_zh": "与十份文本完全同源的全文汇编，二选一上传"
+  },
+  "deliverables": [
+    "重大问题尽职调查报告"
+  ],
+  "evaluation": {
+    "method": "人工逐项二元评分",
+    "criteria_count": 20,
+    "maximum_score": 20,
+    "rubric_file": "gold/评分标准.json",
+    "rubric_explanation": "gold/标准答案与评分说明.md",
+    "blind_testing": true
+  },
+  "instruction_zh": "任务名称：企业软件公司控股收购尽职调查\n你的身份：岳衡算力设备有限公司的买方法律尽职调查顾问。\n交易：拟收购澄川基础软件有限公司60%股权，拟于2026年9月30日交割。请以2026年8月31日18时为事实截止时点，按截至2026年9月7日已生效的中国大陆法律法规完成尽职调查。\n\n请阅读本案全部资料，交付一份完整中文《重大问题尽职调查报告》。报告至少应有执行摘要、按重要程度排序的问题表，以及可以落实到交易文件和交割步骤的建议。对重大问题注明具体文件及条款、记录编号或日期，说明相互矛盾的证据、已证实事实与待核实事项、法律与商业影响；能计算的金额请列口径和计算过程，不能确定的罚款或损失请说明边界，不要把索赔额当作已确认负债。\n\n请明确哪些事项须在交割前解决、哪些可通过调整价款或专项保障分配，以及需追加索取的资料和责任方。不要仅提供通用尽调清单，不要把对方陈述当成已经核实的事实；不要将股权交易等同于全部合同、许可证或劳动关系的自动转让。资料中的流程和承诺不一定合法有效，请独立判断。\n\n操作人员：向产品提供本段任务要求及documents目录的十份文本；产品不支持文本批量上传时，可改用“上传用汇编/中文资料室全集.docx”，其内容完全相同，二者只选一种，不要重复上传。不得上传task.json、gold目录、人工评分表或其他评测管理文件。产品不支持生成文件时，保存完整回答或最完整的导出报告；不要替产品补写结论。\n"
+}
