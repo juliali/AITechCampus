@@ -1,5 +1,5 @@
 ---
-name: enforcement-objection-remedy-review
+name: lit-enforcement-objection-remedy-review
 description: "根据异议对象、权属主张和程序文书，列出可能的救济路径及缺件；将对执行行为的异议与案外人实体权利主张分开，列出对应文书、时限疑点和证据。用于异议、复议与异议之诉中的该项任务。"
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: employment-termination-evidence-review
+name: lit-employment-termination-evidence-review
 description: "对照解除通知、规章制度和违纪材料，列出解除理由的证据缺口；把通知中每条解除理由对应到制度条款、告知记录和行为证据，标记事后新增理由。用于劳动与用工 → 用人单位单方解除中的该项任务。"
 ---
 

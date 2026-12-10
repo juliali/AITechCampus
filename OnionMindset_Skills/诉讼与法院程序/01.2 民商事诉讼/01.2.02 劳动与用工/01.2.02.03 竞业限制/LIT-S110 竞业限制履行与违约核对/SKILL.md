@@ -1,5 +1,5 @@
 ---
-name: noncompete-performance-and-breach
+name: lit-noncompete-performance-and-breach
 description: "核对岗位、接触信息、约定范围、离职补偿支付和新任职情况；按争议期间列补偿、限制范围及涉嫌竞争证据，标明哪些信息只有推测。用于劳动与用工 → 竞业限制中的该项任务。"
 ---
 

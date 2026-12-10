@@ -1,5 +1,5 @@
 ---
-name: unfair-competition-and-antitrust-issues
+name: lit-unfair-competition-and-antitrust-issues
 description: "按主张区分混淆、商业诋毁、垄断协议或支配地位等行为，梳理市场与交易资料；分别列行为证据、竞争影响与损害材料，标明需市场数据或经济分析的事项。用于知识产权与竞争中的该项任务。"
 ---
 

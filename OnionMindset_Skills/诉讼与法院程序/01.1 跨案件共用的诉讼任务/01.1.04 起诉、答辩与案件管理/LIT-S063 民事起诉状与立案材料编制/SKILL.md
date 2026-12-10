@@ -1,5 +1,5 @@
 ---
-name: civil-complaint-and-filing-materials
+name: lit-civil-complaint-and-filing-materials
 description: "把确认的诉请、当事人资料、事实和证据索引编入起诉状，核对所选法院提交要求；交付可供律师签核的诉状和附件目录，缺失地址、材料、签章逐项列出。用于起诉、答辩与案件管理中的该项任务。"
 ---
 

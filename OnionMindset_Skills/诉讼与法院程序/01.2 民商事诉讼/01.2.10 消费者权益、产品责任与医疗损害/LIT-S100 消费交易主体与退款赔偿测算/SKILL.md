@@ -1,5 +1,5 @@
 ---
-name: consumer-transaction-refunds-and-compensation
+name: lit-consumer-transaction-refunds-and-compensation
 description: "核对宣传承诺、订单、付款、经营者身份、售后过程及具体请求依据；列出退款与赔偿备选金额、触发事实和对应经营者，避免重复计算。用于消费者权益、产品责任与医疗损害中的该项任务。"
 ---
 

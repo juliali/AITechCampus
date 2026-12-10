@@ -1,5 +1,5 @@
 ---
-name: negotiable-instrument-public-notice-and-invalidation
+name: lit-negotiable-instrument-public-notice-and-invalidation
 description: "按票据识别信息、遗失经过、止付记录、公告和权利申报核对材料；形成可识别票据的申请底稿，列明办理阶段与后续需跟进的公告事项。用于财产权利与其他特别申请中的该项任务。"
 ---
 

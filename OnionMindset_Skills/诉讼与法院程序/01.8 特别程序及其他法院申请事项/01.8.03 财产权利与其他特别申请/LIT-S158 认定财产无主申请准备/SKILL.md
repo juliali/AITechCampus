@@ -1,5 +1,5 @@
 ---
-name: ownerless-property-determination
+name: lit-ownerless-property-determination
 description: "核对财产识别、占管状况、权利人查找经过及现存主张；交付财产范围和查找记录，指出出现权利主张时需另行核查的争议。用于财产权利与其他特别申请中的该项任务。"
 ---
 

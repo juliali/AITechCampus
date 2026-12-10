@@ -1,5 +1,5 @@
 ---
-name: payment-order-application
+name: lit-payment-order-application
 description: "根据债权、到期和送达材料，整理支付令申请条件及材料缺口；形成到期债权、送达及管辖核对单，识别可能导致程序转轨的缺口。用于督促程序与调解协议确认中的该项任务。"
 ---
 

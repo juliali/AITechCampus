@@ -1,5 +1,5 @@
 ---
-name: insolvency-claim-confirmation-disputes
+name: lit-insolvency-claim-confirmation-disputes
 description: "对照申报、管理人审查、债权表、异议及基础债权材料；分笔列申报额、审查额、争议差额、担保及异议记录，供起诉或答辩。用于破产衍生诉讼与其他商事纠纷中的该项任务。"
 ---
 

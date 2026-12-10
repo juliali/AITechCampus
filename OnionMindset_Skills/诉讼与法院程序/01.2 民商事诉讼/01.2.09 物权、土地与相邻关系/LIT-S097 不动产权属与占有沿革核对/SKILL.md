@@ -1,5 +1,5 @@
 ---
-name: real-property-title-and-possession-history
+name: lit-real-property-title-and-possession-history
 description: "对照登记、合同、付款、交付和历次占有记录梳理权利来源；逐地块或房屋生成权属时间线，标出登记与实际占有分离的位置。用于物权、土地与相邻关系中的该项任务。"
 ---
 

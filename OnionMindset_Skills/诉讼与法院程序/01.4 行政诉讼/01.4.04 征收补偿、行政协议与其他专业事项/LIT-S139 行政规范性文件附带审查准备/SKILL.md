@@ -1,5 +1,5 @@
 ---
-name: incidental-review-of-administrative-norms
+name: lit-incidental-review-of-administrative-norms
 description: "识别被诉行为具体援引的规范性文件及条款，对照上位依据和制定权限；形成附带审查请求底稿，注明争议条款怎样影响本案及适用版本。用于征收补偿、行政协议与其他专业事项中的该项任务。"
 ---
 

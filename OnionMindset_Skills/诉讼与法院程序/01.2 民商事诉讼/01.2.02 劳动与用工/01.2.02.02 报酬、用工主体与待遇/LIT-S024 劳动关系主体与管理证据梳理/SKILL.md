@@ -1,5 +1,5 @@
 ---
-name: employment-relationship-evidence
+name: lit-employment-relationship-evidence
 description: "从招聘、派工、考核和发薪材料中梳理用工主体及管理证据；列出各主体招用、管理和发薪证据，形成可核实的关系图及待访谈对象。用于劳动与用工 → 报酬、用工主体与待遇中的该项任务。"
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: preservation-release-and-wrongful-losses
+name: lit-preservation-release-and-wrongful-losses
 description: "结合保全裁定、担保、解除申请、冻结期间和损失凭证复原受限范围；分别形成解除或变更申请要点及损失底稿，分清实际损失与推测影响。用于行为保全与庭前程序中的该项任务。"
 ---
 

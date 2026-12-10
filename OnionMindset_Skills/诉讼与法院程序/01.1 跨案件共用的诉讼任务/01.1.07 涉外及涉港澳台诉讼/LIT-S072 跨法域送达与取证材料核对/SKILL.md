@@ -1,5 +1,5 @@
 ---
-name: cross-border-service-and-evidence
+name: lit-cross-border-service-and-evidence
 description: "按相对人所在地、文件形成地和拟使用法院，核对送达路径、译文、授权和证明手续；逐份列明目的地、提交形式、已办手续及缺件，区分不同法域。用于涉外及涉港澳台诉讼中的该项任务。"
 ---
 

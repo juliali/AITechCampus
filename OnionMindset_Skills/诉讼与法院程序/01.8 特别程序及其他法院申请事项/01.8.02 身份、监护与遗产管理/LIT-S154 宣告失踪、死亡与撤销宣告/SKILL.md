@@ -1,5 +1,5 @@
 ---
-name: missing-person-and-death-declarations
+name: lit-missing-person-and-death-declarations
 description: "按失联时间、查找、身份关系及重新出现的证据核对所处程序；列出申请人、起算事实、证明材料及公告或撤销环节，保留不确定日期。用于身份、监护与遗产管理中的该项任务。"
 ---
 

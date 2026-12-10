@@ -1,5 +1,5 @@
 ---
-name: property-and-economic-crime-fund-tracing
+name: lit-property-and-economic-crime-fund-tracing
 description: "根据流水、账册、指控口径及退赔记录核对资金流向、控制与归属；产出逐笔资金表，排除内部划转重复计入，列出数额及参与角色分歧。用于审判、量刑与专业案件中的该项任务。"
 ---
 

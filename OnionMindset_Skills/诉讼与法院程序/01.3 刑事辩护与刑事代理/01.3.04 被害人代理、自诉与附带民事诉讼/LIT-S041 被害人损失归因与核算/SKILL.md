@@ -1,5 +1,5 @@
 ---
-name: victim-loss-causation-and-calculation
+name: lit-victim-loss-causation-and-calculation
 description: "将被害人损失逐项对应到行为、因果关系材料和金额凭证；每笔损失列责任行为、证明凭证、已获赔付及需审查的请求范围。用于被害人代理、自诉与附带民事诉讼中的该项任务。"
 ---
 

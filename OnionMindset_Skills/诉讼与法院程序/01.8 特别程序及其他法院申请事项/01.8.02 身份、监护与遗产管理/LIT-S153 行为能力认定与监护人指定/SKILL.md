@@ -1,5 +1,5 @@
 ---
-name: legal-capacity-and-guardian-appointment
+name: lit-legal-capacity-and-guardian-appointment
 description: "根据诊疗或鉴定、亲属关系、监护争议及本人意愿材料核对申请事项；分清能力认定与监护人选争点，列明利害关系人及需要专业评估的问题。用于身份、监护与遗产管理中的该项任务。"
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: criminal-trial-in-absentia-review
+name: lit-criminal-trial-in-absentia-review
 description: "按被告所在地、送达、辩护安排及亲属参加记录重建程序经过；形成送达与权利保障时间线，标明待补证明及可提出的程序异议。用于刑事特别程序中的该项任务。"
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: third-party-judgment-revocation-review
+name: lit-third-party-judgment-revocation-review
 description: "从原裁判、权利证明、知悉经过及未参加原诉材料梳理受影响权益；列出拟撤销内容、权利受损方式、未参诉原因和需要补证的时间节点。用于裁判后处理与审判监督中的该项任务。"
 ---
 

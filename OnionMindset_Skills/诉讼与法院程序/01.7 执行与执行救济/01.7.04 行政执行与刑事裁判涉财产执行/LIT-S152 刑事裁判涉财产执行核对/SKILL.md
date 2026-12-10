@@ -1,5 +1,5 @@
 ---
-name: criminal-judgment-property-enforcement
+name: lit-criminal-judgment-property-enforcement
 description: "逐项对照财产刑、退赔、追缴、没收主文及查扣返还记录；按财物列裁判依据、权属异议、已执行与待处理部分，能区别案外人财产。用于行政执行与刑事裁判涉财产执行中的该项任务。"
 ---
 

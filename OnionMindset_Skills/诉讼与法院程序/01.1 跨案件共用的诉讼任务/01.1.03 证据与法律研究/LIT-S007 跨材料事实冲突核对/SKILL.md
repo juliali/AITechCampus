@@ -1,5 +1,5 @@
 ---
-name: cross-document-fact-conflict-review
+name: lit-cross-document-fact-conflict-review
 description: "对照同一事件的多份材料，定位日期、金额和表述冲突；产出并排引文及原件位置，列明冲突影响哪项认定、还需调哪份材料。用于证据与法律研究中的该项任务。"
 ---
 

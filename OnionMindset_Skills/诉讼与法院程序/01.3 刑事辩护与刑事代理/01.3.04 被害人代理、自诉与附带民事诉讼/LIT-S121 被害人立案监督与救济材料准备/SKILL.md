@@ -1,5 +1,5 @@
 ---
-name: victim-case-filing-supervision-and-remedies
+name: lit-victim-case-filing-supervision-and-remedies
 description: "按受案、不立案、不起诉等决定及送达记录梳理已有程序和异议依据；按不同决定列可核查的救济渠道、受理机关、时点与申请附件。用于被害人代理、自诉与附带民事诉讼中的该项任务。"
 ---
 

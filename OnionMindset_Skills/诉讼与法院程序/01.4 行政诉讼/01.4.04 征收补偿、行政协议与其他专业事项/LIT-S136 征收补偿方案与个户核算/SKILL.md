@@ -1,5 +1,5 @@
 ---
-name: expropriation-compensation-household-calculation
+name: lit-expropriation-compensation-household-calculation
 description: "按权属、用途、测量、评估、补偿方案和签收记录重算个户金额；形成逐项补偿差额、评估异议及行为时间线，明确争议对象。用于征收补偿、行政协议与其他专业事项中的该项任务。"
 ---
 

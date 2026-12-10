@@ -1,5 +1,5 @@
 ---
-name: civil-appeal-and-response
+name: lit-civil-appeal-and-response
 description: "比对原审卷宗、上诉请求及二审证据，区分事实、法律和程序理由；形成逐项改判或发回请求与理由，或对每项上诉理由的答辩；新证据单列来源。用于裁判后处理与审判监督中的该项任务。"
 ---
 

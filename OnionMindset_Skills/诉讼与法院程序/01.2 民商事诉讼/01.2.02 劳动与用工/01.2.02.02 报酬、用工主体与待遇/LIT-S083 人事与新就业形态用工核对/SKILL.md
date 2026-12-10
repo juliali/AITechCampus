@@ -1,5 +1,5 @@
 ---
-name: personnel-and-platform-employment-review
+name: lit-personnel-and-platform-employment-review
 description: "对照聘用合同、平台规则、派单考核、结算记录与实际管理方式；分别列明聘用或平台关系的证据、相对方、待遇争点及需核实的受案路径。用于劳动与用工 → 报酬、用工主体与待遇中的该项任务。"
 ---
 

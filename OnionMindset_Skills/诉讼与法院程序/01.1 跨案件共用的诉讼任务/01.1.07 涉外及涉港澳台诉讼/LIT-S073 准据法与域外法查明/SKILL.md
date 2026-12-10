@@ -1,5 +1,5 @@
 ---
-name: governing-law-and-foreign-law-research
+name: lit-governing-law-and-foreign-law-research
 description: "提取涉外连接点和选法条款，按争点查找候选法律、权威文本及译本；形成争点与候选准据法对照表，附法源日期、原文、译文差异及待查问题。用于涉外及涉港澳台诉讼中的该项任务。"
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: privacy-and-personal-information-claims
+name: lit-privacy-and-personal-information-claims
 description: "核对信息类别、收集使用目的、同意记录、传播对象与删除或更正请求；按处理行为列依据、争点与救济请求，分清信息来源和传播环节。用于人格权、侵权与损害赔偿中的该项任务。"
 ---
 

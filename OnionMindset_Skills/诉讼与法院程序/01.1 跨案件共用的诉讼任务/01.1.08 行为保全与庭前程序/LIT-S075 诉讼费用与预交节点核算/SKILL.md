@@ -1,5 +1,5 @@
 ---
-name: litigation-costs-and-advance-payment
+name: lit-litigation-costs-and-advance-payment
 description: "按请求性质和标的额，核对缴费通知、减缓免申请、上诉范围与缴费凭证；列示分段试算、法院通知额、差额和截止节点，区分预交与最终承担。用于行为保全与庭前程序中的该项任务。"
 ---
 

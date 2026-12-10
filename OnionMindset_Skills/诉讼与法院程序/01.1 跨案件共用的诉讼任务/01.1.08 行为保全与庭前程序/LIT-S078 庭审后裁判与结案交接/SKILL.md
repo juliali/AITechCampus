@@ -1,5 +1,5 @@
 ---
-name: post-trial-judgment-and-case-handover
+name: lit-post-trial-judgment-and-case-handover
 description: "汇总裁判送达、履行选择、原件去向、费用及未完任务；形成当事人可读的结案说明和带责任人、日期、原始凭证位置的交接表。用于行为保全与庭前程序中的该项任务。"
 ---
 

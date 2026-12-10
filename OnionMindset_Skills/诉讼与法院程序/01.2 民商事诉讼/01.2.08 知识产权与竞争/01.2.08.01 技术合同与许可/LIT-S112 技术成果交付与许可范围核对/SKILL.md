@@ -1,5 +1,5 @@
 ---
-name: technology-delivery-and-license-scope
+name: lit-technology-delivery-and-license-scope
 description: "对照研发任务书、验收版本、权利归属、许可期限及实际使用证据；按成果版本列交付、验收、授权范围及超范围使用线索。用于知识产权与竞争 → 技术合同与许可中的该项任务。"
 ---
 

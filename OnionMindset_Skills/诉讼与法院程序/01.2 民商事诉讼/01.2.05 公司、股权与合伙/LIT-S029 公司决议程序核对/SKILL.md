@@ -1,5 +1,5 @@
 ---
-name: corporate-resolution-procedure-review
+name: lit-corporate-resolution-procedure-review
 description: "逐项核对召集、通知、表决与决议材料，定位程序及内容争点；按议案列通知对象、出席、表决权、票数与会议记录出处，定位可争议环节。用于公司、股权与合伙中的该项任务。"
 ---
 

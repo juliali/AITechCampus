@@ -1,5 +1,5 @@
 ---
-name: judicial-compensation-and-restriction-periods
+name: lit-judicial-compensation-and-restriction-periods
 description: "根据程序文书梳理职权行为、案件结果、羁押或财产受限期间；列明机关、决定、终局处理、实际起止日及凭证，避免重复或漏算期间。用于刑事赔偿与非刑事司法赔偿中的该项任务。"
 ---
 

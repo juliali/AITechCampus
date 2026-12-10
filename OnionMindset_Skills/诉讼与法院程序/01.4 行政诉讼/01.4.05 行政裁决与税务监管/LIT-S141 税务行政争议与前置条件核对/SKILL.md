@@ -1,5 +1,5 @@
 ---
-name: tax-administrative-disputes-and-prerequisites
+name: lit-tax-administrative-disputes-and-prerequisites
 description: "按具体征税、处罚或强制行为梳理税务决定、缴纳或担保凭证及复议经过；按行为分别列金额计算争议、程序条件和已办手续，避免混用救济路径。用于行政裁决与税务监管中的该项任务。"
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: attachment-priority-and-enforcement-distribution
+name: lit-attachment-priority-and-enforcement-distribution
 description: "对照查封、抵押、评估、拍卖、优先权和分配方案材料；分资产列处分价、受偿顺位、争议债权与备选分配额，便于提出异议。用于申请执行与财产处置中的该项任务。"
 ---
 

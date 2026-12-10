@@ -1,5 +1,5 @@
 ---
-name: maritime-claim-preservation-and-ship-arrest
+name: lit-maritime-claim-preservation-and-ship-arrest
 description: "按海事请求、船籍、所有人与经营人关系、船舶位置及担保材料核对申请对象；列明拟扣船舶、请求依据、紧急时点、担保及缺件，与普通财产保全区分。用于海事海商、运输与物流 → 海事特别程序中的该项任务。"
 ---
 

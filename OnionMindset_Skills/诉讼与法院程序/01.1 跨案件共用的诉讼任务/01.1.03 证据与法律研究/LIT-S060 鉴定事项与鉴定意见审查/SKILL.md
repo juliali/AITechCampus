@@ -1,5 +1,5 @@
 ---
-name: expert-appraisal-issues-and-opinion-review
+name: lit-expert-appraisal-issues-and-opinion-review
 description: "比对委托问题、送检材料、方法、结论和异议，区分专业判断与法律评价；给出拟鉴定问题或补充质询清单，每项标明材料依据及对争点的影响。用于证据与法律研究中的该项任务。"
 ---
 

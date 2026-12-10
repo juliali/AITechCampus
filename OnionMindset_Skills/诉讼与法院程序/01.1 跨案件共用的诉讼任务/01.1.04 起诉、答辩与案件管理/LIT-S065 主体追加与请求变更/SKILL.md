@@ -1,5 +1,5 @@
 ---
-name: party-joinder-and-claim-amendment
+name: lit-party-joinder-and-claim-amendment
 description: "结合合同链、诉讼地位及已交换意见，审查增减当事人、追加第三人或变更请求的理由；列出拟申请事项、受影响当事人、需补证据和程序节点，便于决定是否提出。用于起诉、答辩与案件管理中的该项任务。"
 ---
 

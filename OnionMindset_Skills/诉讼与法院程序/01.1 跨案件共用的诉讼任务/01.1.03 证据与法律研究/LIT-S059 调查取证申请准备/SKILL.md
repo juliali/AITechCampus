@@ -1,5 +1,5 @@
 ---
-name: court-evidence-collection-application
+name: lit-court-evidence-collection-application
 description: "根据待证事实和取证障碍，定位材料持有人、调查范围及自行取证记录；申请底稿列明向谁取何物、为何相关、为何无法自行取得；排除无指向的请求。用于证据与法律研究中的该项任务。"
 ---
 

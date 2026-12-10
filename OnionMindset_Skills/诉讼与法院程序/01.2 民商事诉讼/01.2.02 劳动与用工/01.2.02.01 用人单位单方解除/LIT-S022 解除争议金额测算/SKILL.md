@@ -1,5 +1,5 @@
 ---
-name: employment-termination-amount-calculation
+name: lit-employment-termination-amount-calculation
 description: "根据工资和工龄材料，分情形测算解除争议金额；分方案列工资基数、工作年限、算法和差额，基数或起算日有争议时可替换重算。用于劳动与用工 → 用人单位单方解除中的该项任务。"
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: representative-action-common-and-individual-facts
+name: lit-representative-action-common-and-individual-facts
 description: "比对多名当事人的材料，区分共同争点、个别事实和个别损失；提取共通争点，生成逐人差异表，保留个人金额、证据及授权差别。用于代表人诉讼中的该项任务。"
 ---
 

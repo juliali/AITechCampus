@@ -1,5 +1,5 @@
 ---
-name: wages-and-overtime-shortfall-calculation
+name: lit-wages-and-overtime-shortfall-calculation
 description: "对照排班、考勤、工资条和转账记录，逐月列出工时及工资差额；按月列工时、已付和争议差额；无考勤或付款用途不明的月份单列。用于劳动与用工 → 报酬、用工主体与待遇中的该项任务。"
 ---
 

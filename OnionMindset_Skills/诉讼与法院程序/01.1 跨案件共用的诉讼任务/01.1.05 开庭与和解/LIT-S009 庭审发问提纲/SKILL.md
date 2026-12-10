@@ -1,5 +1,5 @@
 ---
-name: trial-questioning-outline
+name: lit-trial-questioning-outline
 description: "根据争议焦点和证据冲突，准备庭审发问提纲；按询问对象列问题、预期核实的事实及追问依据，可在庭上直接定位材料。用于开庭与和解中的该项任务。"
 ---
 

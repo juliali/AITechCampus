@@ -1,5 +1,5 @@
 ---
-name: prosecution-review-written-submissions
+name: lit-prosecution-review-written-submissions
 description: "按拟认定罪名、证据矛盾和补查事项核对不起诉或调整指控的理由；生成分项辩护意见和补查清单，每条连到卷页并注明能够影响的结论。用于审查起诉与阅卷中的该项任务。"
 ---
 

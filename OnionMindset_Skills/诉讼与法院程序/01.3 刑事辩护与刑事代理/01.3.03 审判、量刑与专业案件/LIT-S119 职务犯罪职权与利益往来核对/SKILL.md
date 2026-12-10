@@ -1,5 +1,5 @@
 ---
-name: official-duty-crime-powers-and-benefits
+name: lit-official-duty-crime-powers-and-benefits
 description: "对照任职、授权、经办审批、财物往来及关联人证据；逐项关联职务行为、具体利益和时间，标明靠推断连接的环节。用于审判、量刑与专业案件中的该项任务。"
 ---
 

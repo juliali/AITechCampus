@@ -1,5 +1,5 @@
 ---
-name: administrative-appeal-and-retrial-grounds
+name: lit-administrative-appeal-and-retrial-grounds
 description: "对照原诉请、被诉行为、原审审查范围、救济文书和新材料；按二审或再审分别列可提出的请求、理由及卷页，标明程序与实体问题。用于起诉、应诉与裁判救济中的该项任务。"
 ---
 

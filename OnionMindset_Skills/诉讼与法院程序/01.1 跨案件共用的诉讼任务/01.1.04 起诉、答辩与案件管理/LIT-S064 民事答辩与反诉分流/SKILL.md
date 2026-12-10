@@ -1,5 +1,5 @@
 ---
-name: civil-defense-and-counterclaim-routing
+name: lit-civil-defense-and-counterclaim-routing
 description: "逐项对照诉请、证据和被告目标，区分认可、否认、抗辩及独立请求；形成逐项答辩提纲及反诉备选清单；每项能定位对方主张与己方证据。用于起诉、答辩与案件管理中的该项任务。"
 ---
 

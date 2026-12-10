@@ -1,5 +1,5 @@
 ---
-name: online-defamation-evidence
+name: lit-online-defamation-evidence
 description: "按发布主体、具体表述、传播范围和留存方式整理侵权证据；逐条列出发布者、被指对象、言论全文、传播和影响证据，保留原始链接或留存位置。用于人格权、侵权与损害赔偿中的该项任务。"
 ---
 

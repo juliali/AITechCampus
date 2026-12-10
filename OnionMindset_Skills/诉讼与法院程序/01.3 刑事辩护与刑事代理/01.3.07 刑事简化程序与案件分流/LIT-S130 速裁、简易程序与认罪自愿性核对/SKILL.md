@@ -1,5 +1,5 @@
 ---
-name: expedited-trial-and-voluntary-plea-review
+name: lit-expedited-trial-and-voluntary-plea-review
 description: "结合指控、当事人意见、具结过程、程序告知及争议事项核对程序选择；列出当事人已确认及仍有争议的事项，标明需面谈确认的选择与后果。用于刑事简化程序与案件分流中的该项任务。"
 ---
 

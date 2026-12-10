@@ -1,5 +1,5 @@
 ---
-name: work-injury-benefit-reconciliation
+name: lit-work-injury-benefit-reconciliation
 description: "核对认定、鉴定、工资、医疗费用及已付待遇，区分不同主体和阶段；逐项列待遇、支付主体、已付和争议金额；行政认定争议另指向行政诉讼。用于劳动与用工 → 报酬、用工主体与待遇中的该项任务。"
 ---
 

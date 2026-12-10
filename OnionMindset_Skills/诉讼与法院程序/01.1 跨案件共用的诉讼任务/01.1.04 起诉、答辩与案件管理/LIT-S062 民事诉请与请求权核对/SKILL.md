@@ -1,5 +1,5 @@
 ---
-name: civil-relief-and-claim-basis-review
+name: lit-civil-relief-and-claim-basis-review
 description: "将委托目标拆成诉请，核对各项请求的对象、构成事实、依据、金额及相互关系；形成逐项诉请底稿，标出重复计款、互斥方案及缺乏支撑的请求。用于起诉、答辩与案件管理中的该项任务。"
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: judgment-enforcement-amount-calculation
+name: lit-judgment-enforcement-amount-calculation
 description: "根据生效文书、已付款项和时间节点，制作申请执行金额底稿；分列本金、文书确定的利息、迟延履行金额及已付，标注分段公式与截止日。用于申请执行与财产处置中的该项任务。"
 ---
 

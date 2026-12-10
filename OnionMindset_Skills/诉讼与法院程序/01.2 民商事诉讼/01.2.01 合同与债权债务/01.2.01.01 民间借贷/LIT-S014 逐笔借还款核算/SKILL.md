@@ -1,5 +1,5 @@
 ---
-name: loan-payment-reconciliation
+name: lit-loan-payment-reconciliation
 description: "对照借据、流水和聊天记录，重建逐笔借款、还款及争议余额；输出可复算台账，区分交付本金、利息、还款和归属未明款项，每笔回到凭证。用于合同与债权债务 → 民间借贷中的该项任务。"
 ---
 

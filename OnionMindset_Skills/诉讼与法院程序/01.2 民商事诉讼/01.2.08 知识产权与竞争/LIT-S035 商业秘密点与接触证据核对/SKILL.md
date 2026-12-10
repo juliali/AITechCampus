@@ -1,5 +1,5 @@
 ---
-name: trade-secret-and-access-evidence
+name: lit-trade-secret-and-access-evidence
 description: "将主张的秘密点逐项对应到载体、保密措施和接触证据；每个秘密点对应载体、非公开性材料、保密措施、接触路径和被诉使用线索。用于知识产权与竞争中的该项任务。"
 ---
 

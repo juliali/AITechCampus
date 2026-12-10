@@ -1,5 +1,5 @@
 ---
-name: quality-objections-and-payment-defenses
+name: lit-quality-objections-and-payment-defenses
 description: "对照验收约定、质量异议和售后记录，梳理质量抗辩依据；按批次列明瑕疵主张、通知日期及检测或退换货材料，指出影响哪一笔货款。用于合同与债权债务 → 买卖合同中的该项任务。"
 ---
 

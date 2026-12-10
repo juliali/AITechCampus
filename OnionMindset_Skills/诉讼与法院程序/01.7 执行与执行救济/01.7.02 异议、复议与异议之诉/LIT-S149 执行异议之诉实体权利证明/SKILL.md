@@ -1,5 +1,5 @@
 ---
-name: substantive-rights-in-enforcement-objection-actions
+name: lit-substantive-rights-in-enforcement-objection-actions
 description: "对照查封前后的合同、付款、占有、登记和异议裁定，审查具体执行标的；交付按标的区分的排除或许可执行举证表，标明每项权利形成时间。用于异议、复议与异议之诉中的该项任务。"
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: illegally-obtained-evidence-exclusion
+name: lit-illegally-obtained-evidence-exclusion
 description: "对照讯问笔录、同步录音录像、入所体检及取证记录，提取具体争议线索；按时间、地点、人员和证据编号生成申请底稿，分开已证事实与待调查指称。用于审查起诉与阅卷中的该项任务。"
 ---
 

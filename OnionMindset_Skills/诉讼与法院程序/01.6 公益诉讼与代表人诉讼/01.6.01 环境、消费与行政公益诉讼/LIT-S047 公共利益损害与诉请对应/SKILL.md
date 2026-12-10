@@ -1,5 +1,5 @@
 ---
-name: public-interest-harm-and-relief-mapping
+name: lit-public-interest-harm-and-relief-mapping
 description: "将受影响公共利益、损害范围与诉请逐项对应到证据；逐项列受影响群体或资源、损害范围、拟请求措施及证据，注明个体损害的区别。用于环境、消费与行政公益诉讼中的该项任务。"
 ---
 

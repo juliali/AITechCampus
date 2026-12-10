@@ -1,5 +1,5 @@
 ---
-name: hearing-schedule-and-witness-preparation
+name: lit-hearing-schedule-and-witness-preparation
 description: "从通知、举证安排和证人亲历范围提取庭前任务、联系记录与申请事项；交付出庭任务单，注明人员、待证事实、申请期限及可定位的证据。用于行为保全与庭前程序中的该项任务。"
 ---
 

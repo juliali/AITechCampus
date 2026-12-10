@@ -1,5 +1,5 @@
 ---
-name: criminal-petition-and-retrial-grounds
+name: lit-criminal-petition-and-retrial-grounds
 description: "比对生效裁判、历次申诉答复、新证据与程序错误线索；形成申诉事项表，标出已审理由、新增事实和足以影响裁判的具体环节。用于二审、申诉与刑罚执行中的该项任务。"
 ---
 

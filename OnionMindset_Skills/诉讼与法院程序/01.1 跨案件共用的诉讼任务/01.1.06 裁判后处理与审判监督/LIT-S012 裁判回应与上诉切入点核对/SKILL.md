@@ -1,5 +1,5 @@
 ---
-name: judgment-response-and-appeal-issues
+name: lit-judgment-response-and-appeal-issues
 description: "对照诉请、抗辩和裁判理由，列出未回应事项及上诉切入点；输出逐项对照表，标明原请求、裁判结论、原文位置及可能改变结果的错误。用于裁判后处理与审判监督中的该项任务。"
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: traffic-accident-loss-calculation
+name: lit-traffic-accident-loss-calculation
 description: "将每项索赔金额对应到票据、病历和计算依据，标出重复与缺项；交付分类索赔明细，列出每笔票据、责任分配假设、已赔付及重复项目。用于人格权、侵权与损害赔偿中的该项任务。"
 ---
 

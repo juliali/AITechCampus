@@ -1,5 +1,5 @@
 ---
-name: administrative-coercive-measures-and-enforcement
+name: lit-administrative-coercive-measures-and-enforcement
 description: "对照查封扣押、催告、决定、送达和执行记录，识别行为主体与对象；分开措施和执行行为，列出各自范围、期限、财物状况及对应诉请。用于行政处罚、强制与执行中的该项任务。"
 ---
 

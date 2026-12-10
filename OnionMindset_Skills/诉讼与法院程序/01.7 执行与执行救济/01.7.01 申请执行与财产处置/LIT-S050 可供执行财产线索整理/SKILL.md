@@ -1,5 +1,5 @@
 ---
-name: enforcement-asset-leads
+name: lit-enforcement-asset-leads
 description: "将已取得的财产线索整理成可提交法院的核查事项及来源清单；逐项列财产类型、权属、识别信息、来源和查控请求，法院可据线索定位。用于申请执行与财产处置中的该项任务。"
 ---
 

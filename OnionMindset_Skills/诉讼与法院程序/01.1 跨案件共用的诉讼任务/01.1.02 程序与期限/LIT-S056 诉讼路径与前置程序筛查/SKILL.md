@@ -1,5 +1,5 @@
 ---
-name: litigation-route-and-prerequisite-review
+name: lit-litigation-route-and-prerequisite-review
 description: "根据请求、主体、历史程序及争议解决条款，比对起诉、仲裁、复议等路径的进入条件；形成程序选择单，列出已完成步骤、缺少凭证及错选可能耽误的期限。用于程序与期限中的该项任务。"
 ---
 

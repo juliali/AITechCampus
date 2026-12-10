@@ -1,5 +1,5 @@
 ---
-name: detention-necessity-and-measure-review
+name: lit-detention-necessity-and-measure-review
 description: "围绕羁押必要性整理个人情况、案件事实和可提交的证明材料；按个人状况、社会危险性相关事实、替代措施及证明人列出申请依据和缺件。用于侦查、会见与强制措施中的该项任务。"
 ---
 

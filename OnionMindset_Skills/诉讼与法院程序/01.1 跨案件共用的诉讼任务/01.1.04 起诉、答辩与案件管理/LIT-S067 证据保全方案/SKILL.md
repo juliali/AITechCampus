@@ -1,5 +1,5 @@
 ---
-name: evidence-preservation-plan
+name: lit-evidence-preservation-plan
 description: "定位可能灭失的证据、控制人和保存期限，结合待证事实限定申请范围；申请底稿说明要保全什么、在哪里、何以紧迫及可行的保全方式。用于起诉、答辩与案件管理中的该项任务。"
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: housing-area-discrepancy-review
+name: lit-housing-area-discrepancy-review
 description: "对照合同、补充协议和实测报告，核对面积差异与争议价款；并列合同面积、实测面积、约定口径及计算式，标出需确认的计价条件。用于房地产、物业与建设工程中的该项任务。"
 ---
 

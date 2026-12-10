@@ -1,5 +1,5 @@
 ---
-name: judicial-confirmation-of-mediation
+name: lit-judicial-confirmation-of-mediation
 description: "核对调解协议、当事人身份和申请材料，生成提交前核查单；交付双方身份、协议内容、调解来源、申请时间及签章核对单。用于督促程序与调解协议确认中的该项任务。"
 ---
 

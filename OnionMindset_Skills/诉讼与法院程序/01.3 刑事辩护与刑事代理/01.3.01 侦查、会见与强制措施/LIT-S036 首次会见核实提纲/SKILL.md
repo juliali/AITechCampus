@@ -1,5 +1,5 @@
 ---
-name: initial-criminal-client-interview
+name: lit-initial-criminal-client-interview
 description: "根据已知案情和家属材料，生成首次会见需要核实的问题；按当事人亲历、听闻、需查卷三类整理问题，标明哪些情况影响下一次申请。用于侦查、会见与强制措施中的该项任务。"
 ---
 

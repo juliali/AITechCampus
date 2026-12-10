@@ -1,5 +1,5 @@
 ---
-name: negotiable-instrument-recourse-chain
+name: lit-negotiable-instrument-recourse-chain
 description: "读取票面、电子票据流转、提示付款及拒付凭证，梳理各手签章和时间；按被追索人列权利链、时点与缺失凭证，能定位断链环节。用于金融、保险、证券与票据中的该项任务。"
 ---
 

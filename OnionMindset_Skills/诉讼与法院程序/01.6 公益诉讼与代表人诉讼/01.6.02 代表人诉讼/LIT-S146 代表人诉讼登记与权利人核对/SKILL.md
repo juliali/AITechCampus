@@ -1,5 +1,5 @@
 ---
-name: representative-action-registration-and-rightsholders
+name: lit-representative-action-registration-and-rightsholders
 description: "对照代表人文件、公告、登记、授权及个人交易或损失记录；逐人显示参与依据、范围、材料缺项和需单独处理的请求。用于代表人诉讼中的该项任务。"
 ---
 

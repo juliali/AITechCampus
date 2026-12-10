@@ -1,5 +1,5 @@
 ---
-name: administrative-defense-and-contemporaneous-record
+name: lit-administrative-defense-and-contemporaneous-record
 description: "按被诉决定的事实、职权、程序和依据，核对行为作出当时已经掌握的材料；交付分争点答辩底稿，分别标出当时卷内、事后形成及无法定位的材料。用于起诉、应诉与裁判救济中的该项任务。"
 ---
 

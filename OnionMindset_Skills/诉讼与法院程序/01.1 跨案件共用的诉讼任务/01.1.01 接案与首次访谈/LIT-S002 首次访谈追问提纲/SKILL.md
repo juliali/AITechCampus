@@ -1,5 +1,5 @@
 ---
-name: client-intake-question-outline
+name: lit-client-intake-question-outline
 description: "把已知事实、当事人推测和互相矛盾的陈述分开，生成追问提纲；按当事人能回答、需找第三方、需查文件分列问题；每问对应一个会影响判断的事实缺口。用于接案与首次访谈中的该项任务。"
 ---
 

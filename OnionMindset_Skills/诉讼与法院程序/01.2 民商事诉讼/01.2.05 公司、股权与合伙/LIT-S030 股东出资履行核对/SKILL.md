@@ -1,5 +1,5 @@
 ---
-name: shareholder-capital-contribution-review
+name: lit-shareholder-capital-contribution-review
 description: "对照章程、登记、流水和股权变动，重建各股东出资履行情况；逐人列认缴、到期、实缴、转股及资金流回，说明归属不明的出资。用于公司、股权与合伙中的该项任务。"
 ---
 

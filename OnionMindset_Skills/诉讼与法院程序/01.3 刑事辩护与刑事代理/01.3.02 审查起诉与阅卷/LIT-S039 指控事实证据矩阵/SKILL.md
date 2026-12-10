@@ -1,5 +1,5 @@
 ---
-name: criminal-charge-evidence-matrix
+name: lit-criminal-charge-evidence-matrix
 description: "按指控事实逐项对应在卷证据，列出证据冲突和辩方线索；逐项列有罪、无罪和存疑材料，显示缺少哪个行为、主观要素或因果环节的证据。用于审查起诉与阅卷中的该项任务。"
 ---
 

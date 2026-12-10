@@ -1,5 +1,5 @@
 ---
-name: neighboring-property-interference-remedies
+name: lit-neighboring-property-interference-remedies
 description: "结合界址图、现场记录、通行排水资料及替代方案识别妨害范围；给出带位置标记的事实表及可执行请求，标明需现场勘验或测量的点。用于物权、土地与相邻关系中的该项任务。"
 ---
 

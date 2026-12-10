@@ -1,5 +1,5 @@
 ---
-name: state-compensation-and-committee-applications
+name: lit-state-compensation-and-committee-applications
 description: "按请求种类对照既有申请、义务机关答复、复议或决定和送达记录；交付适用于当前阶段的请求书底稿、机关与附件清单，标出不同路径的时点。用于赔偿请求与救济程序中的该项任务。"
 ---
 

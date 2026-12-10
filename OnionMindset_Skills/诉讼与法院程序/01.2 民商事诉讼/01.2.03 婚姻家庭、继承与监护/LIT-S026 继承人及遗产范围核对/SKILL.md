@@ -1,5 +1,5 @@
 ---
-name: heirs-and-estate-scope-review
+name: lit-heirs-and-estate-scope-review
 description: "对照亲属关系、遗嘱及资产材料，列出继承人、遗产及待核事项；形成亲属关系图、遗嘱版本序列和遗产债务清单，标出冲突及未核权属。用于婚姻家庭、继承与监护中的该项任务。"
 ---
 

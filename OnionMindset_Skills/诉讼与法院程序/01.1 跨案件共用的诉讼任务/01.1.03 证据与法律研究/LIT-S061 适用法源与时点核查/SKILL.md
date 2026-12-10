@@ -1,5 +1,5 @@
 ---
-name: applicable-law-and-temporal-scope-review
+name: lit-applicable-law-and-temporal-scope-review
 description: "按行为时间、地域和争点检索官方文本，核对修订、施行及过渡规定；生成可复查的法源表，每条附版本、条文、出处与适用时点，列出待解释问题。用于证据与法律研究中的该项任务。"
 ---
 

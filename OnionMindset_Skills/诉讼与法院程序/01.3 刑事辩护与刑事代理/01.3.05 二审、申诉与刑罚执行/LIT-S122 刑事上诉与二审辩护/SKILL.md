@@ -1,5 +1,5 @@
 ---
-name: criminal-appeal-and-defense
+name: lit-criminal-appeal-and-defense
 description: "对照判决、抗诉或上诉文书和原卷，区分定罪、量刑、程序及涉财产异议；形成逐项二审意见，明确拟争取的裁判结果及需要调查的证据。用于二审、申诉与刑罚执行中的该项任务。"
 ---
 

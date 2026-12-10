@@ -1,5 +1,5 @@
 ---
-name: insolvency-avoidance-recovery-and-setoff
+name: lit-insolvency-avoidance-recovery-and-setoff
 description: "将受理日、交易日、财产归属、债权取得及支付材料按请求类型分列；生成分请求的时间窗和证据表，能识别与普通债权申报重复的部分。用于破产衍生诉讼与其他商事纠纷中的该项任务。"
 ---
 

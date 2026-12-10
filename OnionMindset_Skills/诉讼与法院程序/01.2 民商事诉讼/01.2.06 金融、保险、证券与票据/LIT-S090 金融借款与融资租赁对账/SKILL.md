@@ -1,5 +1,5 @@
 ---
-name: financial-loan-and-finance-lease-reconciliation
+name: lit-financial-loan-and-finance-lease-reconciliation
 description: "以合同、放款、租赁物交付和回款材料重算本金、费用及违约后金额；形成可逐期复算的台账，列明费用是否重复及未证实的实际放款。用于金融、保险、证券与票据中的该项任务。"
 ---
 

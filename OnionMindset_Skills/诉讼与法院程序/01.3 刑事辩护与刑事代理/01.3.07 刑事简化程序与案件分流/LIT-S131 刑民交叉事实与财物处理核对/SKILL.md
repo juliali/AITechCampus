@@ -1,5 +1,5 @@
 ---
-name: civil-criminal-overlap-and-property-handling
+name: lit-civil-criminal-overlap-and-property-handling
 description: "将同一交易涉及的民事请求、刑事指控、查封与追赃退赔记录并列；按事实和财物指出各案已处理、未处理及重复请求部分，列明程序衔接问题。用于刑事简化程序与案件分流中的该项任务。"
 ---
 

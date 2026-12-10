@@ -1,5 +1,5 @@
 ---
-name: wrongful-judicial-preservation-and-enforcement-compensation
+name: lit-wrongful-judicial-preservation-and-enforcement-compensation
 description: "对照查控、处置、解除、纠错和财产价值材料，重建受损过程；逐资产列行为、申请人主张、直接损失、已返还及待评估数额。用于刑事赔偿与非刑事司法赔偿中的该项任务。"
 ---
 

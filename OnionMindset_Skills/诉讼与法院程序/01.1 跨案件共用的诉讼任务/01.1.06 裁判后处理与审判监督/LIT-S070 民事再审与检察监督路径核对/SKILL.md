@@ -1,5 +1,5 @@
 ---
-name: civil-retrial-and-procuratorial-supervision
+name: lit-civil-retrial-and-procuratorial-supervision
 description: "按生效裁判、历次救济、知悉时间和拟主张事由核对对应程序；生成分路径材料表，逐项写明事由、原卷位置、新材料及期限疑点。用于裁判后处理与审判监督中的该项任务。"
 ---
 

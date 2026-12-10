@@ -1,5 +1,5 @@
 ---
-name: comparable-case-fact-analysis
+name: lit-comparable-case-fact-analysis
 description: "对照候选案例与本案，列出影响裁判结论的事实差异；生成类案卡，显示审级、争点、共同点、关键差异和可引用段落。用于证据与法律研究中的该项任务。"
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: medical-treatment-timeline-and-appraisal
+name: lit-medical-treatment-timeline-and-appraisal
 description: "按病历、检查、知情同意和用药记录还原诊疗节点，定位分歧；交付带病历页码的时间线与拟鉴定事项，区分记录缺失和待专业判断的问题。用于消费者权益、产品责任与医疗损害中的该项任务。"
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: pollution-source-and-harm-linkage
+name: lit-pollution-source-and-harm-linkage
 description: "比对排放、监测、气象水文、受损位置与时间，保留其他可能来源；交付排放至受损点的证据链、替代原因和补测问题，供确定鉴定范围。用于环境资源与生态损害中的该项任务。"
 ---
 

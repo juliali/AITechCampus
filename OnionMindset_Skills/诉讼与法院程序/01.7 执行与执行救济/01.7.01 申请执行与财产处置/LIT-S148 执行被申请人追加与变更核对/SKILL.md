@@ -1,5 +1,5 @@
 ---
-name: enforcement-party-addition-and-substitution
+name: lit-enforcement-party-addition-and-substitution
 description: "按生效文书主体、继受变动、出资及清算资料核对拟追加对象；逐人列程序依据、责任限额和证明缺口，区分应另诉的实体争议。用于申请执行与财产处置中的该项任务。"
 ---
 

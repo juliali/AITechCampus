@@ -1,5 +1,5 @@
 ---
-name: conflict-of-interest-search-list
+name: lit-conflict-of-interest-search-list
 description: "从材料提取当事人、关联方及代理关系，生成利益冲突检索名单；生成带别名、历史名称、关系和材料出处的名单，供律所查库并记录人工判断。用于接案与首次访谈中的该项任务。"
 ---
 

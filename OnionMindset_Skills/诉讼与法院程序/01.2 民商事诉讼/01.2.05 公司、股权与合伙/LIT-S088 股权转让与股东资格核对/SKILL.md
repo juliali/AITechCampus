@@ -1,5 +1,5 @@
 ---
-name: equity-transfer-and-shareholder-status
+name: lit-equity-transfer-and-shareholder-status
 description: "对照转让协议、付款、名册、登记及实际行权材料；按争议股权列出合同履行与股东身份的证据，注明相互冲突的记录。用于公司、股权与合伙中的该项任务。"
 ---
 

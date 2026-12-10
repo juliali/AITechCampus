@@ -1,5 +1,5 @@
 ---
-name: evidence-catalog-preparation
+name: lit-evidence-catalog-preparation
 description: "按提交方、来源、取得时间和证明目的整理原件与副本，处理同件异名；产出编号连续的提交目录，律师可凭编号找到文件、页码和待补原件。用于证据与法律研究中的该项任务。"
 ---
 

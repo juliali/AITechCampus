@@ -1,5 +1,5 @@
 ---
-name: litigation-deadline-calculation
+name: lit-litigation-deadline-calculation
 description: "从送达凭证和程序文书提取起算事件，制作可复算的期限表；交付含送达方式、起算事件、期间规则、计算过程和截止日的日历；日期不明时分别列方案。用于程序与期限中的该项任务。"
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: patent-and-trademark-grant-validity-litigation
+name: lit-patent-and-trademark-grant-validity-litigation
 description: "对照行政决定、权利文本、引证材料及审查程序中的陈述，提取决定理由；逐项列出被诉理由、引证位置、双方分歧和拟提出的诉请，与侵权比对单独处理。用于知识产权授权确权行政诉讼中的该项任务。"
 ---
 

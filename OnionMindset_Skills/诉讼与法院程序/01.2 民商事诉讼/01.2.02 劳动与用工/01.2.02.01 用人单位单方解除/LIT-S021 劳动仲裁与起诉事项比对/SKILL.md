@@ -1,5 +1,5 @@
 ---
-name: labor-arbitration-and-lawsuit-comparison
+name: lit-labor-arbitration-and-lawsuit-comparison
 description: "核对劳动仲裁请求、裁决与拟起诉事项，列出需要处理的差异；逐项标出仲裁请求、裁决结果、起诉请求和未经过仲裁的事项，提示程序核查点。用于劳动与用工 → 用人单位单方解除中的该项任务。"
 ---
 

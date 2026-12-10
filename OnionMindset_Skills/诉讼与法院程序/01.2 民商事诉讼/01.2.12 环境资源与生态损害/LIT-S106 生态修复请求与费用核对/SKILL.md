@@ -1,5 +1,5 @@
 ---
-name: ecological-restoration-claims-and-costs
+name: lit-ecological-restoration-claims-and-costs
 description: "对照损害调查、修复方案、费用测算和验收指标；每项请求对应受损对象、修复行动、费用来源及可核验的完成标准。用于环境资源与生态损害中的该项任务。"
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: public-interest-standing-and-prelitigation-review
+name: lit-public-interest-standing-and-prelitigation-review
 description: "按民事或行政公益诉讼分别核对起诉主体、公告、检察建议、回复及履职资料；列明本案路径、已完成的诉前步骤与凭证；不同类型的条件分别核对。用于环境、消费与行政公益诉讼中的该项任务。"
 ---
 

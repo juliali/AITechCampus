@@ -1,5 +1,5 @@
 ---
-name: arbitration-agreement-and-award-judicial-review
+name: lit-arbitration-agreement-and-award-judicial-review
 description: "结合法院申请事项，核对仲裁条款、仲裁卷宗、裁决和送达材料；分别列效力确认、撤销或不予执行的申请条件、法定审查事项及相应证据。用于境外裁判、仲裁司法审查与国际协助中的该项任务。"
 ---
 

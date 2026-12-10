@@ -1,5 +1,5 @@
 ---
-name: litigation-fact-timeline
+name: lit-litigation-fact-timeline
 description: "从当事人口述中提取人物、事件、日期和原话出处；逐条列出时间、人物、事件和原话出处；“春节前”等模糊日期保留原表述，可按材料回查。用于接案与首次访谈中的该项任务。"
 ---
 

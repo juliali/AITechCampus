@@ -1,5 +1,5 @@
 ---
-name: security-interest-realization-application
+name: lit-security-interest-realization-application
 description: "对照担保合同、登记、债权到期、担保财产及实质争议材料；按担保财产列权利、债权范围和处分请求，标出可能需要另诉的争点。用于财产权利与其他特别申请中的该项任务。"
 ---
 

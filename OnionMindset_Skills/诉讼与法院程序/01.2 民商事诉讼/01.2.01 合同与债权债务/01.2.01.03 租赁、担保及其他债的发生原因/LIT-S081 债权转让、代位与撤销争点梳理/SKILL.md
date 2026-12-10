@@ -1,5 +1,5 @@
 ---
-name: assignment-subrogation-and-creditor-revocation
+name: lit-assignment-subrogation-and-creditor-revocation
 description: "从通知、基础债权、债务人处分和第三人受领材料区分权利来源及行使对象；交付债权流转图和分请求证明事项，区分直接债务人与被主张的第三人。用于合同与债权债务 → 租赁、担保及其他债的发生原因中的该项任务。"
 ---
 

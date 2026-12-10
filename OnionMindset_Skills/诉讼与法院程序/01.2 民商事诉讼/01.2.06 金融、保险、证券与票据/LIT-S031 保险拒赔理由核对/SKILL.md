@@ -1,5 +1,5 @@
 ---
-name: insurance-claim-denial-review
+name: lit-insurance-claim-denial-review
 description: "对照保单、投保过程、出险及拒赔材料，列出拒赔理由与反证；按每条拒赔理由列条款、提示说明记录、事故事实与反证，区分责任和金额争点。用于金融、保险、证券与票据中的该项任务。"
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: ship-collision-and-maritime-security
+name: lit-ship-collision-and-maritime-security
 description: "结合航海记录、海事报告、船舶登记与担保材料，整理事故时序及可主张对象；交付碰撞事实对照与索赔、担保对象清单，标记需专业鉴定的数据。用于海事海商、运输与物流中的该项任务。"
 ---
 

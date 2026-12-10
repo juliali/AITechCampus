@@ -1,5 +1,5 @@
 ---
-name: guarantee-and-debt-assumption-liability
+name: lit-guarantee-and-debt-assumption-liability
 description: "对照担保文本、主债务变动及催告记录，列出各方责任争点；逐人列责任性质、范围、期间、触发事件及相反证据，供确定被告与请求范围。用于合同与债权债务 → 租赁、担保及其他债的发生原因中的该项任务。"
 ---
 

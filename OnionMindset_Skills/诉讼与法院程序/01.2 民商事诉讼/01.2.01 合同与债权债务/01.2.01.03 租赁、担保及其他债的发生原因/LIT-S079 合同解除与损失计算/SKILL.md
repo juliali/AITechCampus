@@ -1,5 +1,5 @@
 ---
-name: contract-termination-and-loss-calculation
+name: lit-contract-termination-and-loss-calculation
 description: "按约定、履行偏差、催告、解约通知及替代交易梳理解除与损失主张；交付解除依据和损失底稿；写明每项费用对应的违约行为、减损行动及凭证。用于合同与债权债务 → 租赁、担保及其他债的发生原因中的该项任务。"
 ---
 

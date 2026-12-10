@@ -1,5 +1,5 @@
 ---
-name: administrative-act-and-filing-conditions
+name: lit-administrative-act-and-filing-conditions
 description: "从决定书、复议文书和送达凭证中梳理被诉行为、被告及起诉条件；列出被诉行为、作出机关、原告利害关系、前置程序及期限证据，支持选定请求。用于起诉、应诉与裁判救济中的该项任务。"
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: sales-payment-reconciliation
+name: lit-sales-payment-reconciliation
 description: "逐笔勾稽订单、送货单、签收单和回款，列出可主张与待核货款；每笔应收款可追溯到合同、交付及回款；区分已匹配、欠签收和无法归属的款项。用于合同与债权债务 → 买卖合同中的该项任务。"
 ---
 

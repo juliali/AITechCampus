@@ -1,5 +1,5 @@
 ---
-name: enforcement-settlement-performance
+name: lit-enforcement-settlement-performance
 description: "核对和解义务、已履行部分及违约节点，制作剩余履行明细；逐期对比和解约定与实际履行，列出违约节点和不同处理方案下的剩余金额。用于和解、终本与恢复中的该项任务。"
 ---
 

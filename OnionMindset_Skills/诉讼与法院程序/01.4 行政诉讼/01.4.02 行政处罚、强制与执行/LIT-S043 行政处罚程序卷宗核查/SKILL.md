@@ -1,5 +1,5 @@
 ---
-name: administrative-penalty-procedure-review
+name: lit-administrative-penalty-procedure-review
 description: "按时间复原立案、调查、告知、听证、决定和送达，标出卷内缺项；每个程序节点有日期、经办机关、凭证及缺项，能直接定位告知或听证争点。用于行政处罚、强制与执行中的该项任务。"
 ---
 

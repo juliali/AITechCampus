@@ -1,5 +1,5 @@
 ---
-name: child-support-contact-and-family-maintenance
+name: lit-child-support-contact-and-family-maintenance
 description: "整理实际照护、生活支出、就学就医、双方履行能力及当事人意愿材料；交付可执行的时间、费用和交接安排备选，逐项记录证据与尚有分歧的前提。用于婚姻家庭、继承与监护中的该项任务。"
 ---
 

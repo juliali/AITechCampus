@@ -1,5 +1,5 @@
 ---
-name: administrative-duty-request-and-response
+name: lit-administrative-duty-request-and-response
 description: "对照申请内容、收件凭证和机关答复，列出未答复或答非所请的事项；逐项列原申请、签收记录、答复内容及未处理事项，可据此限定诉请。用于履职、政府信息公开与行政许可中的该项任务。"
 ---
 

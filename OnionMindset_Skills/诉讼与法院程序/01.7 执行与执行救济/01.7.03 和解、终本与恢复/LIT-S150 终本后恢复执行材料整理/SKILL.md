@@ -1,5 +1,5 @@
 ---
-name: enforcement-resumption-after-no-assets-closure
+name: lit-enforcement-resumption-after-no-assets-closure
 description: "对照终本裁定、已调查财产、新财产线索和未履行余额；形成说明新增发现的恢复申请底稿，区分新线索和法院已查无果事项。用于和解、终本与恢复中的该项任务。"
 ---
 

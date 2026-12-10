@@ -1,5 +1,5 @@
 ---
-name: estate-administrator-appointment
+name: lit-estate-administrator-appointment
 description: "梳理继承关系、候选人、遗产线索、利益冲突和当事人分歧；申请底稿写明为何需要法院指定、候选依据和待通知人员。用于身份、监护与遗产管理中的该项任务。"
 ---
 

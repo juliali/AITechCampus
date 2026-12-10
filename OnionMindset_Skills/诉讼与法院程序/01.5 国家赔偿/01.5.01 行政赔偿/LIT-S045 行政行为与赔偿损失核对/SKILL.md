@@ -1,5 +1,5 @@
 ---
-name: administrative-act-compensation-losses
+name: lit-administrative-act-compensation-losses
 description: "对照行政行为、损害材料和付款凭证，梳理因果关系及金额缺口；把每项损失连到行政行为、因果事实和金额凭证，区分已补偿及尚争议数额。用于行政赔偿中的该项任务。"
 ---
 

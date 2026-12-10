@@ -1,5 +1,5 @@
 ---
-name: partnership-exit-and-liquidation
+name: lit-partnership-exit-and-liquidation
 description: "结合协议、投入、分配、退伙及债务材料重建各合伙人账户；交付分人结算表，区分约定份额、已分配金额和待确认共同债务。用于公司、股权与合伙中的该项任务。"
 ---
 

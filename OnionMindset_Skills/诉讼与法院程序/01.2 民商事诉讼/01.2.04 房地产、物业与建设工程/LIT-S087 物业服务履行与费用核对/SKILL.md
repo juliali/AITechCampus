@@ -1,5 +1,5 @@
 ---
-name: property-management-services-and-fees
+name: lit-property-management-services-and-fees
 description: "根据服务合同、业主决议、维修记录、收费凭证核对期间与项目；按户和期间列欠费、服务异议、通知与对应证据，便于调解或答辩。用于房地产、物业与建设工程中的该项任务。"
 ---
 

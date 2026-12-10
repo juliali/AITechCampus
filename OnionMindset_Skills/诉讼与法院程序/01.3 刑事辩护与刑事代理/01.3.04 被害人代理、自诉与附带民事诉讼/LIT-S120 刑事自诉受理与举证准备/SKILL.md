@@ -1,5 +1,5 @@
 ---
-name: private-criminal-prosecution-preparation
+name: lit-private-criminal-prosecution-preparation
 description: "核对拟控事实、案件类型、被告身份、证据和既往报案处理材料；交付自诉受理核对单及证据目录，将需公权力调查的事实另列。用于被害人代理、自诉与附带民事诉讼中的该项任务。"
 ---
 

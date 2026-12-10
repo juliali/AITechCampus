@@ -1,5 +1,5 @@
 ---
-name: construction-payment-reconciliation
+name: lit-construction-payment-reconciliation
 description: "对照合同、签证、计量和付款材料，分出已确认与有争议的工程款；分合同价、变更、签证、计量和已付款列底稿，每项标明确认人及争议差额。用于房地产、物业与建设工程中的该项任务。"
 ---
 

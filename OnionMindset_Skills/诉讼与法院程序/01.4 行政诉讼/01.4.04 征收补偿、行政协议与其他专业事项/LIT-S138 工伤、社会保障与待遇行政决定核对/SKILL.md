@@ -1,5 +1,5 @@
 ---
-name: work-injury-and-social-security-decisions
+name: lit-work-injury-and-social-security-decisions
 description: "将认定、核定或不予支付理由与申请材料、事故及参保证明对照；生成决定理由与反证表，分别列行政争议及需另循劳动争议程序的事项。用于征收补偿、行政协议与其他专业事项中的该项任务。"
 ---
 

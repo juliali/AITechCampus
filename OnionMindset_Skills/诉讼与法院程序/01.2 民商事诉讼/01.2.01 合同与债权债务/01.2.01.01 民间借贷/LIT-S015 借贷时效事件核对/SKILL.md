@@ -1,5 +1,5 @@
 ---
-name: loan-limitation-period-events
+name: lit-loan-limitation-period-events
 description: "从催收、承诺和付款记录中提取时效争议的关键事件；列出到期、催告、承认、送达等事件及其证据；有争议的起算或中断分情形展示。用于合同与债权债务 → 民间借贷中的该项任务。"
 ---
 

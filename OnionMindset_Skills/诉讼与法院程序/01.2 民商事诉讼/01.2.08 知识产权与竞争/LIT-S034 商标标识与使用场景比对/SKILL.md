@@ -1,5 +1,5 @@
 ---
-name: trademark-sign-and-use-comparison
+name: lit-trademark-sign-and-use-comparison
 description: "对照权利凭证、被诉标识和使用场景，制作侵权比对底稿；并列权利范围、被诉标识、商品服务和使用证据，每处差异可回到样本。用于知识产权与竞争中的该项任务。"
 ---
 

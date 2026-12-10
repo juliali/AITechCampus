@@ -1,5 +1,5 @@
 ---
-name: engagement-scope-and-agency-authority
+name: lit-engagement-scope-and-agency-authority
 description: "对照委托合同、授权书、身份和主体证明，提取代理阶段、特别授权事项及签署人；交付权限核对单，指出哪一步需要补签或核实代表资格。用于接案与首次访谈中的该项任务。"
 ---
 

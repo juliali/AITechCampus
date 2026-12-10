@@ -1,5 +1,5 @@
 ---
-name: administrative-adjudication-and-civil-disputes
+name: lit-administrative-adjudication-and-civil-disputes
 description: "比对行政裁决、基础权属或民事关系材料、双方请求及前置处理；列明行政合法性问题与基础民事争议，指出分别需要的当事人和证据。用于行政裁决与税务监管中的该项任务。"
 ---
 

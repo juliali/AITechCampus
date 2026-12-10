@@ -1,5 +1,5 @@
 ---
-name: settlement-performance-review
+name: lit-settlement-performance-review
 description: "核对和解方案中的金额、期限、担保及不履行后果；双方可以据清单核对每笔给付、期限、条件、担保和违约后的处理。用于开庭与和解中的该项任务。"
 ---
 

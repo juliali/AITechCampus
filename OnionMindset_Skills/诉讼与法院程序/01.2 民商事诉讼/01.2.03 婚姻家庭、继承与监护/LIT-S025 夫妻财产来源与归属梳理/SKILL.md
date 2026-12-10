@@ -1,5 +1,5 @@
 ---
-name: marital-property-source-and-ownership
+name: lit-marital-property-source-and-ownership
 description: "按取得时间、资金来源及登记情况，整理夫妻财产争议清单；逐项列资产、登记、取得和资金路径，区分双方认可与待查控财产。用于婚姻家庭、继承与监护中的该项任务。"
 ---
 

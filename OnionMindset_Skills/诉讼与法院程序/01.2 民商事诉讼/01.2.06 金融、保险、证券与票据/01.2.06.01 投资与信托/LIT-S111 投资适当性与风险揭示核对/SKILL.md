@@ -1,5 +1,5 @@
 ---
-name: investment-suitability-and-risk-disclosure
+name: lit-investment-suitability-and-risk-disclosure
 description: "对照投资者测评、产品分级、推介、双录及认购时间，重建销售经过；逐环节列出销售方说明、投资者回应和证明缺口，区分市场损失及争议行为。用于金融、保险、证券与票据 → 投资与信托中的该项任务。"
 ---
 

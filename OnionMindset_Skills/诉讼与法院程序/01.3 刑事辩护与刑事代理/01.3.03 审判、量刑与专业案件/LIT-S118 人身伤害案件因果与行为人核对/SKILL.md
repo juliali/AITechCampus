@@ -1,5 +1,5 @@
 ---
-name: criminal-injury-causation-and-actor-identification
+name: lit-criminal-injury-causation-and-actor-identification
 description: "对照证言、现场记录、诊疗及鉴定材料，还原各人在各阶段的行为；按致伤行为、结果和替代解释列证据，明确鉴定意见未回答的问题。用于审判、量刑与专业案件中的该项任务。"
 ---
 

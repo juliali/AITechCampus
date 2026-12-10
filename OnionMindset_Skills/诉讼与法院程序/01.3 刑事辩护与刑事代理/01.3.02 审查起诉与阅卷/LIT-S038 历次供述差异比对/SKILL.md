@@ -1,5 +1,5 @@
 ---
-name: defendant-statement-comparison
+name: lit-defendant-statement-comparison
 description: "对照同一人的历次讯问笔录，标出供述变化、卷页和核实方向；围绕同一事实并排显示各次问答、讯问条件和卷页，列出可向当事人核实的问题。用于审查起诉与阅卷中的该项任务。"
 ---
 

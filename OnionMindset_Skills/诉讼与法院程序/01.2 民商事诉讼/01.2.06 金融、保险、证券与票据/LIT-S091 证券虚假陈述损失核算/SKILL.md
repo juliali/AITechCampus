@@ -1,5 +1,5 @@
 ---
-name: securities-misrepresentation-loss-calculation
+name: lit-securities-misrepresentation-loss-calculation
 description: "对照披露、更正、交易记录与拟采用的计算依据，整理交易期间和价格；产出逐笔损失底稿，明确关键日期、基准、扣除项及对结果敏感的假设。用于金融、保险、证券与票据中的该项任务。"
 ---
 

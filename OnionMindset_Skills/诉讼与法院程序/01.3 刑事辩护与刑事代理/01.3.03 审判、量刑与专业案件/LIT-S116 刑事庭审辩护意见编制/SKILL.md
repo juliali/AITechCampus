@@ -1,5 +1,5 @@
 ---
-name: criminal-trial-defense-submissions
+name: lit-criminal-trial-defense-submissions
 description: "以起诉书、庭审笔录、证据调查和双方意见整理定罪与量刑争点；交付分争点辩护稿，每项区分无罪、罪轻或量刑主张及依据。用于审判、量刑与专业案件中的该项任务。"
 ---
 

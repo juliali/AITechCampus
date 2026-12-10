@@ -1,5 +1,5 @@
 ---
-name: cargo-loss-segments-and-carrier-liability
+name: lit-cargo-loss-segments-and-carrier-liability
 description: "对照提单、运单、交接、检验及通知材料，追踪每一运输区段；列明货损发生的可能区段、实际控制人、通知时间和待调的交接凭证。用于海事海商、运输与物流中的该项任务。"
 ---
 

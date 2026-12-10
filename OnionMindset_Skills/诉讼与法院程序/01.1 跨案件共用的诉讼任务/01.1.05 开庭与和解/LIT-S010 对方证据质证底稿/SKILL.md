@@ -1,5 +1,5 @@
 ---
-name: opposing-evidence-examination
+name: lit-opposing-evidence-examination
 description: "按证明目的逐项整理对方证据，形成质证意见初稿；逐件列明认可和异议部分、异议理由、反证出处及需要出示的原件。用于开庭与和解中的该项任务。"
 ---
 

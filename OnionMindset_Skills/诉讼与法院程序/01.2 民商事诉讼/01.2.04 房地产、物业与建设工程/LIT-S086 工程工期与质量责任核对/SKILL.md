@@ -1,5 +1,5 @@
 ---
-name: construction-delay-and-quality-liability
+name: lit-construction-delay-and-quality-liability
 description: "把开工、变更、停复工、验收及修复记录按施工段排列；分段标明延误或缺陷、责任主张、对工期和金额的影响及待鉴定事项。用于房地产、物业与建设工程中的该项任务。"
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: jurisdiction-and-dispute-clause-review
+name: lit-jurisdiction-and-dispute-clause-review
 description: "根据当事人、争议事项和协议条款，列出管辖依据及待核事实；列出候选法院或仲裁机构、连接点、条款原文和争议事实，供律师选定或提出异议。用于程序与期限中的该项任务。"
 ---
 

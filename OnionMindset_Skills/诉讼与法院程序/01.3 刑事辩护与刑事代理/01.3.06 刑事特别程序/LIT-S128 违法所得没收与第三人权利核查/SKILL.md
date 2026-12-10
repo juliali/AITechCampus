@@ -1,5 +1,5 @@
 ---
-name: unlawful-proceeds-confiscation-and-third-party-rights
+name: lit-unlawful-proceeds-confiscation-and-third-party-rights
 description: "对照申请文书、涉案财物清单、来源凭证及利害关系人陈述；逐项列权属、关联行为、混同款项及异议材料，供参加程序或申请排除。用于刑事特别程序中的该项任务。"
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: death-sentence-review-submissions
+name: lit-death-sentence-review-submissions
 description: "核对全案证据、量刑理由、程序文书和被告人陈述，定位未排除疑点；意见按事实认定、证据、程序、量刑分列，逐项注明需复核的卷页。用于二审、申诉与刑罚执行中的该项任务。"
 ---
 

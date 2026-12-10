@@ -1,5 +1,5 @@
 ---
-name: final-judgment-compliance-checklist
+name: lit-final-judgment-compliance-checklist
 description: "将生效文书拆成可履行义务、到期日和履行凭证清单；按义务人列金额或行为、触发条件、到期日及证明履行的材料，便于交接。用于裁判后处理与审判监督中的该项任务。"
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: claim-evidence-mapping
+name: lit-claim-evidence-mapping
 description: "把每项待证事实对应到证据原文，标出缺证和反证；每项主张能回到证据编号、页码或时间戳；无证和有反证的项目单列。用于证据与法律研究中的该项任务。"
 ---
 

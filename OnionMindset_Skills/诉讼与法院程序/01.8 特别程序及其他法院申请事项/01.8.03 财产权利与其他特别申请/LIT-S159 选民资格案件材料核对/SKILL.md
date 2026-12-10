@@ -1,5 +1,5 @@
 ---
-name: voter-eligibility-case-materials
+name: lit-voter-eligibility-case-materials
 description: "对照选民名单、原处理决定、身份与居住证明等材料核对异议；形成个人资格、处理经过、选举时间的材料表，突出紧迫期限。用于财产权利与其他特别申请中的该项任务。"
 ---
 

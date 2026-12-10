@@ -1,5 +1,5 @@
 ---
-name: post-trial-submissions-and-transcript-review
+name: lit-post-trial-submissions-and-transcript-review
 description: "对照庭审笔录、当庭承认、法庭归纳争点和已提交证据，核查遗漏、误记；产出笔录补正事项与分争点代理意见，标明哪些事实已确认、哪些仍有争议。用于开庭与和解中的该项任务。"
 ---
 

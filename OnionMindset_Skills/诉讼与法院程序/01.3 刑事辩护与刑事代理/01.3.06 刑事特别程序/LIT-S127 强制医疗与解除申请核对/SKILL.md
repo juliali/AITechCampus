@@ -1,5 +1,5 @@
 ---
-name: compulsory-medical-treatment-and-release
+name: lit-compulsory-medical-treatment-and-release
 description: "对照危险行为、鉴定意见、治疗评估和家属照护安排；列出申请或异议所需事实、医学待询问题及证据，保留专业判断边界。用于刑事特别程序中的该项任务。"
 ---
 

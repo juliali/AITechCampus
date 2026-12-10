@@ -1,5 +1,5 @@
 ---
-name: rural-land-and-collective-rights
+name: lit-rural-land-and-collective-rights
 description: "对照承包合同、集体成员资料、地块档案、流转及收益分配决议；按户和地块整理资格、使用与收益争议，指出应查档案和责任主体。用于物权、土地与相邻关系中的该项任务。"
 ---
 

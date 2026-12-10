@@ -1,5 +1,5 @@
 ---
-name: juvenile-criminal-procedure-safeguards
+name: lit-juvenile-criminal-procedure-safeguards
 description: "从年龄材料、讯问、通知、法律援助与社会调查记录检查保障落实情况；按程序节点记录实际参与人、凭证及遗漏，形成补正或保护建议。用于刑事特别程序中的该项任务。"
 ---
 

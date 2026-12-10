@@ -1,5 +1,5 @@
 ---
-name: asset-preservation-application-review
+name: lit-asset-preservation-application-review
 description: "依据请求金额、财产线索、担保文件和紧迫性材料，核对保全对象与范围；生成含权属线索、限额、担保缺口的申请清单，可识别重复或超额范围。用于起诉、答辩与案件管理中的该项任务。"
 ---
 

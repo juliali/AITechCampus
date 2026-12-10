@@ -1,5 +1,5 @@
 ---
-name: data-rights-and-virtual-property-ownership
+name: lit-data-rights-and-virtual-property-ownership
 description: "核对账号控制、数据形成、授权条款、平台规则、交易及损失记录；列出争议权益、控制变动、估值来源与相对方，区分可证事实与价格假设。用于数据与网络虚拟财产中的该项任务。"
 ---
 

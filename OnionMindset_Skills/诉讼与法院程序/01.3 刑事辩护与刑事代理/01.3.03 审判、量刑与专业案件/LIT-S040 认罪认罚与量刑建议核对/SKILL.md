@@ -1,5 +1,5 @@
 ---
-name: guilty-plea-and-sentencing-review
+name: lit-guilty-plea-and-sentencing-review
 description: "把认罪认罚材料、量刑建议和在卷情节逐项核对；对照认罪范围、具结内容、已评价情节和具体建议，列出处罚差异与待核问题。用于审判、量刑与专业案件中的该项任务。"
 ---
 

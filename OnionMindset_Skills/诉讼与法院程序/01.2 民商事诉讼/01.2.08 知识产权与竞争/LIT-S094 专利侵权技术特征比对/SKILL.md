@@ -1,5 +1,5 @@
 ---
-name: patent-infringement-technical-comparison
+name: lit-patent-infringement-technical-comparison
 description: "拆分权利要求，逐项对应被诉方案、实物或技术资料，并记录争议解释；形成逐特征比对表，标出未覆盖、证据不足及需要专业验证的位置。用于知识产权与竞争中的该项任务。"
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: administrative-licensing-and-registration-disputes
+name: lit-administrative-licensing-and-registration-disputes
 description: "对照申请条件、补正、审查意见及准予或拒绝文书；按每个拒绝或撤销理由列条件、证据与反证，明确需复核的条件版本。用于履职、政府信息公开与行政许可中的该项任务。"
 ---
 

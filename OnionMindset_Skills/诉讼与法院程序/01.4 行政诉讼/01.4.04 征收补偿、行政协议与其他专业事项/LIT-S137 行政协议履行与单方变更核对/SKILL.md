@@ -1,5 +1,5 @@
 ---
-name: administrative-agreement-performance-and-changes
+name: lit-administrative-agreement-performance-and-changes
 description: "对照协议、职权依据、履行付款与单方变更或解除材料；按条款列双方履行、行政决定及损失，区分履约与行政职权争点。用于征收补偿、行政协议与其他专业事项中的该项任务。"
 ---
 

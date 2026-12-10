@@ -1,5 +1,5 @@
 ---
-name: copyright-ownership-and-work-comparison
+name: lit-copyright-ownership-and-work-comparison
 description: "按创作、授权、发表和被诉使用记录比对作品表达、版本和使用范围；交付权利链及带位置的比对稿，剔出未主张权利或无法定位的部分。用于知识产权与竞争中的该项任务。"
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: foreign-judgment-and-award-recognition-enforcement
+name: lit-foreign-judgment-and-award-recognition-enforcement
 description: "区分外国与港澳台、裁判与裁决，核对裁判文本、生效、送达、译本、适用安排及财产线索；按来源法域和文书种类列管辖、材料及争议事由，律师可逐项确认欠缺手续。用于境外裁判、仲裁司法审查与国际协助中的该项任务。"
 ---
 

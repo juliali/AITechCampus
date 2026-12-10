@@ -1,5 +1,5 @@
 ---
-name: defective-product-and-loss-causation
+name: lit-defective-product-and-loss-causation
 description: "追踪批次、销售链、故障、检测和损害记录，区分使用原因与产品缺陷；形成生产者、销售者与缺陷证据对照表，标出需保全的实物及检测问题。用于消费者权益、产品责任与医疗损害中的该项任务。"
 ---
 

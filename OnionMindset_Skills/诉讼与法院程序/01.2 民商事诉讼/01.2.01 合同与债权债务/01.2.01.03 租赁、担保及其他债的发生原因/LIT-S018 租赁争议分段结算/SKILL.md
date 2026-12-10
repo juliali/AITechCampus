@@ -1,5 +1,5 @@
 ---
-name: lease-dispute-periodic-settlement
+name: lit-lease-dispute-periodic-settlement
 description: "根据交付、欠租、解约和腾退材料，分段核算双方争议款项；形成按期间拆列的租金、押金、占用费和抵扣表，列出起止日分歧对结果的影响。用于合同与债权债务 → 租赁、担保及其他债的发生原因中的该项任务。"
 ---
 

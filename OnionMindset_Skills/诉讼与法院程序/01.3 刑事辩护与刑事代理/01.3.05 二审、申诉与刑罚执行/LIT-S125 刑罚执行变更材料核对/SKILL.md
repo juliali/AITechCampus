@@ -1,5 +1,5 @@
 ---
-name: sentence-enforcement-modification-review
+name: lit-sentence-enforcement-modification-review
 description: "按服刑记录、考核、诊断或家庭情况以及所申请事项梳理证明材料；分别输出减刑、假释或暂予监外执行事项的材料缺口与需核实机关。用于二审、申诉与刑罚执行中的该项任务。"
 ---
 
