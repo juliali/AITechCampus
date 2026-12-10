@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "死刑复核意见整理",
+  "business_id": "LIT-S124",
+  "deliverable": "意见按事实认定、证据、程序、量刑分列，逐项注明需复核的卷页。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "裁判认定",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "证据定位",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "未排疑点",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "量刑材料",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "拟请复核事项",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "分别检验定罪证据、死刑适用事实和程序保障",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "将关键疑点与不可逆后果对应并核对遗漏的有利材料",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "形成有主次且可追溯的复核意见和提交记录",
+      "legal": false
+    }
+  ]
+}

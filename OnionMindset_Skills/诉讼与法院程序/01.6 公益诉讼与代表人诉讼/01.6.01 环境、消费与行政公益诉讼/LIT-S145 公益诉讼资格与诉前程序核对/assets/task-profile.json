@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "公益诉讼资格与诉前程序核对",
+  "business_id": "LIT-S145",
+  "deliverable": "列明本案路径、已完成的诉前步骤与凭证；不同类型的条件分别核对。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "类型",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "主体依据",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "诉前步骤",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "证据",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "后续履职",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "缺项",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "区分公益类型、法定起诉主体与受损公共利益",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "核对公告、检察建议等实际适用的诉前程序",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "将诉求范围与法定保护对象和证据对应",
+      "legal": true
+    }
+  ]
+}

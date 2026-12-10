@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "主体追加与请求变更",
+  "business_id": "LIT-S065",
+  "deliverable": "列出拟申请事项、受影响当事人、需补证据和程序节点，便于决定是否提出。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "人或请求",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "现状",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "拟变更",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "依据",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "受影响方",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "程序节点",
+      "legal": true
+    },
+    {
+      "id": "A1",
+      "label": "明确新增主体或变更请求的事实原因",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "核对程序阶段、授权及对管辖举证费用的连带影响",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "同步诉请、证据目录和送达材料并保留旧版本",
+      "legal": true
+    }
+  ]
+}

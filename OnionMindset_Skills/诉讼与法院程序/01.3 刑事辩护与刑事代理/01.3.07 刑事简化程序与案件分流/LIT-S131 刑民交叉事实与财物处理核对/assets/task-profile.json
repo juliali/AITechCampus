@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "刑民交叉事实与财物处理核对",
+  "business_id": "LIT-S131",
+  "deliverable": "按事实和财物指出各案已处理、未处理及重复请求部分，列明程序衔接问题。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "事项",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "刑案处理",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "民案请求",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "财物状态",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "重复与衔接",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "按同一事实的不同法律关系分开刑民争点",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "核对立案状态、证据使用和程序先后依赖",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "对查扣财物、返还和赔偿避免重复处置",
+      "legal": true
+    }
+  ]
+}

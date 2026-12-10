@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "劳动仲裁与起诉事项比对",
+  "business_id": "LIT-S021",
+  "deliverable": "逐项标出仲裁请求、裁决结果、起诉请求和未经过仲裁的事项，提示程序核查点。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "仲裁请求",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "裁项",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "送达",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "诉请",
+      "legal": true
+    },
+    {
+      "id": "C05",
+      "label": "增减差异",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "程序待核",
+      "legal": true
+    },
+    {
+      "id": "A1",
+      "label": "逐人逐份裁决对照仲裁请求和拟诉事项",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "核裁决类型、实际受理及双方各自程序",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "区分同一事项调整、新争议和仲裁前置缺口",
+      "legal": false
+    }
+  ]
+}

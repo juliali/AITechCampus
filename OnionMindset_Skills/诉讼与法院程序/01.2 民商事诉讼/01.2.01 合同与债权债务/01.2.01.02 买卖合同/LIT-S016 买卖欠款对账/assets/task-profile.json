@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "name": "买卖欠款对账",
+  "business_id": "LIT-S016",
+  "deliverable": "每笔应收款可追溯到合同、交付及回款；区分已匹配、欠签收和无法归属的款项。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "批次",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "交付证据",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "计价",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "退抵",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "已归属付款",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "余额",
+      "legal": false
+    },
+    {
+      "id": "C07",
+      "label": "未分配款",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "从原件核订单、交付、验收和实际收退款",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "分开互斥归属建议、累计分录和未分配池，跨页解释退款与最终授权版本",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "将核定记录作为唯一计算输入，分别列到期、未到期和待证金额",
+      "legal": true
+    }
+  ]
+}

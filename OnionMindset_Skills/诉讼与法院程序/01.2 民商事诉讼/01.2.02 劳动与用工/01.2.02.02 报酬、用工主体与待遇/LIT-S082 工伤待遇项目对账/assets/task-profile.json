@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "工伤待遇项目对账",
+  "business_id": "LIT-S082",
+  "deliverable": "逐项列待遇、支付主体、已付和争议金额；行政认定争议另指向行政诉讼。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "项目",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "前置决定",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "基数期间",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "应付方",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "实付",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "争议金额",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "把认定、劳动能力鉴定和待遇计算分阶段",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "按待遇项目对应支付主体、工资基数及凭证",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "核对已付款、基金承担和争议救济避免重复计算",
+      "legal": true
+    }
+  ]
+}

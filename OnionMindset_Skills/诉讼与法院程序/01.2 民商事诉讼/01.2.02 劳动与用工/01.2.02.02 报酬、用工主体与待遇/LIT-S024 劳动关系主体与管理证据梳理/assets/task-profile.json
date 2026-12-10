@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "劳动关系主体与管理证据梳理",
+  "business_id": "LIT-S024",
+  "deliverable": "列出各主体招用、管理和发薪证据，形成可核实的关系图及待访谈对象。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "时期",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "合同方",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "管理人",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "支付人",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "控制证据",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "相反解释",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "沿签约、招聘、指挥管理、报酬和业务组成识别实际参与人",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分劳动关系主体与特定法定责任承担者",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "核主体变更前后的连续性和相反证据",
+      "legal": false
+    }
+  ]
+}

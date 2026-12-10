@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "专利商标授权确权裁判材料核对",
+  "business_id": "LIT-S142",
+  "deliverable": "逐项列出被诉理由、引证位置、双方分歧和拟提出的诉请，与侵权比对单独处理。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "决定理由",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "权利项或指定商品",
+      "legal": true
+    },
+    {
+      "id": "C03",
+      "label": "引证位置",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "陈述差异",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "诉请",
+      "legal": true
+    },
+    {
+      "id": "A1",
+      "label": "核对被审查权利、申请及优先权和公开时点",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "区分授权确权标准与侵权判断",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "将对比文件、商标事实和行政决定理由逐项对应",
+      "legal": false
+    }
+  ]
+}

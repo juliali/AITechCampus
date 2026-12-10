@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "实现担保物权申请核对",
+  "business_id": "LIT-S156",
+  "deliverable": "按担保财产列权利、债权范围和处分请求，标出可能需要另诉的争点。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "债项",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "担保物",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "权利顺位",
+      "legal": true
+    },
+    {
+      "id": "C04",
+      "label": "触发",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "范围",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "争议性质",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核对担保权成立、登记、债务到期与标的身份",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "区分是否存在实体争议及可用特别程序",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "核对请求范围和处分受偿条件",
+      "legal": true
+    }
+  ]
+}

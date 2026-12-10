@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "支付令申请准备",
+  "business_id": "LIT-S053",
+  "deliverable": "形成到期债权、送达及管辖核对单，识别可能导致程序转轨的缺口。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "债项",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "金额",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "到期",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "送达信息",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "受理条件",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "争议",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核请求是否为确定到期债权及送达条件",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "核已有争议、管辖和所需材料",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "列申请稿及异议或送达受阻后的程序转轨条件",
+      "legal": true
+    }
+  ]
+}

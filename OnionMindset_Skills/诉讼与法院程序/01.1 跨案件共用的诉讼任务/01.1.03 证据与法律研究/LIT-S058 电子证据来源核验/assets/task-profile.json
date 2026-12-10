@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "电子证据来源核验",
+  "business_id": "LIT-S058",
+  "deliverable": "交付溯源表，区分可回到原始载体的内容和仅存截屏、截段的内容。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "载体",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "账号归属",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "提取经过",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "定位",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "完整性与反证",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "补查",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "重建电子数据产生、控制、提取与转交链",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分原始载体、导出件、截图和转述并检查时间元数据",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "列出完整性疑点及可合法实施的复核动作",
+      "legal": true
+    }
+  ]
+}

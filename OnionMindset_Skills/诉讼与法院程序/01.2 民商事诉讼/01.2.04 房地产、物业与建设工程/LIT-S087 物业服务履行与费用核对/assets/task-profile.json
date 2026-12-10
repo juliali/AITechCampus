@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "物业服务履行与费用核对",
+  "business_id": "LIT-S087",
+  "deliverable": "按户和期间列欠费、服务异议、通知与对应证据，便于调解或答辩。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "房号期间",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "费率",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "服务与异议",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "决定依据",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "实付",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "差额",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "按约定服务项目核对实际履行和异议证据",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分公共部位权益、服务瑕疵与费用抗辩",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "复算计费基础、期间、已付款及可支持的请求",
+      "legal": true
+    }
+  ]
+}

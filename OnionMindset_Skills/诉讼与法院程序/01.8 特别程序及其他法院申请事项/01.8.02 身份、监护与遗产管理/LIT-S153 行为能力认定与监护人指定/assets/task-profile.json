@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "行为能力认定与监护人指定",
+  "business_id": "LIT-S153",
+  "deliverable": "分清能力认定与监护人选争点，列明利害关系人及需要专业评估的问题。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "申请事项",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "本人意愿",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "评估",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "候选及冲突",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "临时安排",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核对能力认定请求、实际生活状态及鉴定材料",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "区分能力认定、临时保护和监护人指定撤换",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "检验候选监护人的适格性与被监护人权益",
+      "legal": true
+    }
+  ]
+}

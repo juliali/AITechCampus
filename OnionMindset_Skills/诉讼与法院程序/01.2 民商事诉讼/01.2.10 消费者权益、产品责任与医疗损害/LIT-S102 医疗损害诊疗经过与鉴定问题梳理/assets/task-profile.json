@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "医疗损害诊疗经过与鉴定问题梳理",
+  "business_id": "LIT-S102",
+  "deliverable": "交付带病历页码的时间线与拟鉴定事项，区分记录缺失和待专业判断的问题。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "诊疗节点",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "来源页码",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "争议行为",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "可能影响",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "鉴定问题",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "按诊疗时间轴核对病历、医嘱和实际实施记录",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分诊疗过错、因果关系、参与度及损害",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "将病历缺失矛盾转成可回答的鉴定问题",
+      "legal": false
+    }
+  ]
+}

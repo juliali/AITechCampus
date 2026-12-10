@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "行政协议履行与单方变更核对",
+  "business_id": "LIT-S137",
+  "deliverable": "按条款列双方履行、行政决定及损失，区分履约与行政职权争点。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "条款",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "履行",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "单方行为",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "职权或合同依据",
+      "legal": true
+    },
+    {
+      "id": "C05",
+      "label": "损失",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "请求",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核对行政协议性质、义务和实际履行",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分公共利益变更、普通违约与行政权行使",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "比较继续履行、补偿或其他请求的成立条件",
+      "legal": true
+    }
+  ]
+}

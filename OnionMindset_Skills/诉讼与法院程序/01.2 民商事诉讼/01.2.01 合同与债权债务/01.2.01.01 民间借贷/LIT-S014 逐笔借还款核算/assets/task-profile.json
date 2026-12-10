@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "逐笔借还款核算",
+  "business_id": "LIT-S014",
+  "deliverable": "输出可复算台账，区分交付本金、利息、还款和归属未明款项，每笔回到凭证。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "借款批次",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "实收本金",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "还款",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "抵充依据",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "争议余额",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "凭证",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "将借贷合意与每笔实际交付分别核实",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "按发生时点核退款、代付、抵充和换据结转，保留未归属款",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "分别复算本金、利息及全程约束",
+      "legal": false
+    }
+  ]
+}

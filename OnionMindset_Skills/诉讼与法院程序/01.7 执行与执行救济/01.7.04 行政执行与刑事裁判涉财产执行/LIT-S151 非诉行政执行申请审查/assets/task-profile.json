@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "非诉行政执行申请审查",
+  "business_id": "LIT-S151",
+  "deliverable": "形成程序顺序和待补附件清单，标出原决定与申请执行内容的差异。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "条件",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "证明材料",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "时间顺序",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "主文和申请差异",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "缺件",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核对行政决定效力、履行和催告状态",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "区分行政机关自身执行与申请法院执行权限",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "逐项检查申请条件及明显违法争点",
+      "legal": true
+    }
+  ]
+}

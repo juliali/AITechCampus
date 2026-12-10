@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "合伙退出与清算结算",
+  "business_id": "LIT-S089",
+  "deliverable": "交付分人结算表，区分约定份额、已分配金额和待确认共同债务。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "合伙人",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "投入与分配",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "债务及储备",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "退出日",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "方案差额",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核对合伙关系、退出约定和实际资产负债",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分内部份额结算、对外债务和未了事务",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "以统一基准日复算分配并列未实现资产处理",
+      "legal": false
+    }
+  ]
+}

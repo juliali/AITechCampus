@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "调解协议司法确认材料核对",
+  "business_id": "LIT-S054",
+  "deliverable": "交付双方身份、协议内容、调解来源、申请时间及签章核对单。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "当事人",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "授权",
+      "legal": true
+    },
+    {
+      "id": "C03",
+      "label": "调解来源",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "时点",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "协议事项",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "缺件",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核调解来源、双方真实意思及代理权限",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "逐项检查协议义务、申请主体、期间和签章",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "形成待签核申请及缺项清单",
+      "legal": false
+    }
+  ]
+}

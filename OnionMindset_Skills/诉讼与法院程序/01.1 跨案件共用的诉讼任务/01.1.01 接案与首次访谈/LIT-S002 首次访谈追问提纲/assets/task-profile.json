@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "首次访谈追问提纲",
+  "business_id": "LIT-S002",
+  "deliverable": "按当事人能回答、需找第三方、需查文件分列问题；每问对应一个会影响判断的事实缺口。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "事项",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "已有说法",
+      "legal": true
+    },
+    {
+      "id": "C03",
+      "label": "另一可能",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "非诱导问题",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "核实人或材料",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "从委托目的和已有叙述识别会改变案件路径的缺口",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "为每问列不同答案的影响及适当回答人",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "实际答复更新案情，未答保持条件分支",
+      "legal": false
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "利益冲突检索名单",
+  "business_id": "LIT-S003",
+  "deliverable": "生成带别名、历史名称、关系和材料出处的名单，供律所查库并记录人工判断。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "标准名",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "曾用名",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "关系",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "代表哪一方",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "出处",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "查库状态",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "按主体身份及关系展开别名和关联方名单",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "分别记录检索范围、命中依据与尚缺授权数据库",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "将疑似冲突交有权人员决定，未命中不作无冲突保证",
+      "legal": true
+    }
+  ]
+}

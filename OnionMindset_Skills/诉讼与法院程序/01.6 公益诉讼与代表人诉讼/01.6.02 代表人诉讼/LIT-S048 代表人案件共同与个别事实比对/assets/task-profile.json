@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "代表人案件共同与个别事实比对",
+  "business_id": "LIT-S048",
+  "deliverable": "提取共通争点，生成逐人差异表，保留个人金额、证据及授权差别。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "组别",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "共通事实",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "个人例外",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "独有证据",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "影响请求",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "建立逐人材料与交易记录",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "比较共同争点和个人差异，分开损失、抗辩及授权",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "检验共同结论可以覆盖谁并留个别处理入口",
+      "legal": false
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "单方解除理由证据核对",
+  "business_id": "LIT-S020",
+  "deliverable": "把通知中每条解除理由对应到制度条款、告知记录和行为证据，标记事后新增理由。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "理由原文",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "制度版本",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "告知",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "违纪事实",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "程序证据",
+      "legal": true
+    },
+    {
+      "id": "C06",
+      "label": "缺口",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "固定解除通知当时提出的理由",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "核岗位标准、实际行为、制度及合同适用，分别查培训转岗或裁员程序",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "不以事后补材料自动补正当时条件",
+      "legal": false
+    }
+  ]
+}

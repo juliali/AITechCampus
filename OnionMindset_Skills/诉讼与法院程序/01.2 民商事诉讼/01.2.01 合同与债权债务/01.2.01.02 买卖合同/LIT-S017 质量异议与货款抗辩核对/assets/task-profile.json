@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "质量异议与货款抗辩核对",
+  "business_id": "LIT-S017",
+  "deliverable": "按批次列明瑕疵主张、通知日期及检测或退换货材料，指出影响哪一笔货款。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "批次",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "标准",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "通知与到达",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "样品链",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "补救",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "影响货款",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "按批次核质量约定、验收范围及异议形成",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "对缺陷、原因、通知、修复及价款影响分别取证",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "区分未验收、部分合格与已修复，给可支持抗辩范围",
+      "legal": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "著作权权属与作品比对",
+  "business_id": "LIT-S095",
+  "deliverable": "交付权利链及带位置的比对稿，剔出未主张权利或无法定位的部分。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "权利及期间",
+      "legal": true
+    },
+    {
+      "id": "C02",
+      "label": "作品位置",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "对应表达",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "接触材料",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "排除项",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核对作品、作者及授权转让链",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "区分思想、公共素材与可保护表达并定位相似部分",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "结合接触、独立创作等证据形成限制明确的判断",
+      "legal": false
+    }
+  ]
+}

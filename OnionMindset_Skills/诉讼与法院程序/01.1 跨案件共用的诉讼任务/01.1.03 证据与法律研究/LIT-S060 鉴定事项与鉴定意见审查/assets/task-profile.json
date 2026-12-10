@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "鉴定事项与鉴定意见审查",
+  "business_id": "LIT-S060",
+  "deliverable": "给出拟鉴定问题或补充质询清单，每项标明材料依据及对争点的影响。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "问题",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "鉴定人",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "检材链",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "方法",
+      "legal": true
+    },
+    {
+      "id": "C05",
+      "label": "结论原文",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "补问",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "拆开鉴定事项、主体资格、检材来源和方法适用性",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "核对检材能否支持结论及结论的不确定范围",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "形成补充鉴定、质询或重新鉴定的具体问题",
+      "legal": false
+    }
+  ]
+}

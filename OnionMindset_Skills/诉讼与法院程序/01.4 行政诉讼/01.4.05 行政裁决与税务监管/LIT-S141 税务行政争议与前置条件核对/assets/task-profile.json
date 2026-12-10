@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "税务行政争议与前置条件核对",
+  "business_id": "LIT-S141",
+  "deliverable": "按行为分别列金额计算争议、程序条件和已办手续，避免混用救济路径。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "税务文书",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "性质",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "争议数额",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "前置条件",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "凭证",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "期限",
+      "legal": true
+    },
+    {
+      "id": "A1",
+      "label": "区分纳税争议、处罚与其他税务行为",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "逐项核对缴税、担保、复议等路径条件",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "按争议类型列救济入口及未满足前置条件的处理",
+      "legal": true
+    }
+  ]
+}

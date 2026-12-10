@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "行为保全申请与答辩",
+  "business_id": "LIT-S074",
+  "deliverable": "写明请求动作、对象和范围，列出反方可提出的事实及较小影响的替代方案。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "行为",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "时间窗",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "紧迫证据",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "不采取损害",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "措施代价",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "替代",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "界定拟禁止或要求的具体行为和迫切损害",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "比较临时措施范围、可逆性及双方影响",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "对应担保、执行和解除条件形成申请或答辩",
+      "legal": false
+    }
+  ]
+}

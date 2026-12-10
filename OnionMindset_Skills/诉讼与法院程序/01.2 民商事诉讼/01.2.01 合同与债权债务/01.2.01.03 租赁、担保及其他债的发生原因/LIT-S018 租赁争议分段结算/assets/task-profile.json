@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "name": "租赁争议分段结算",
+  "business_id": "LIT-S018",
+  "deliverable": "形成按期间拆列的租金、押金、占用费和抵扣表，列出起止日分歧对结果的影响。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "期间",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "项目",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "费率与日数",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "应计",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "实收",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "抵扣",
+      "legal": false
+    },
+    {
+      "id": "C07",
+      "label": "差额",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "分段核租期、交付、占用、解除及返还",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "逐笔对应租金、押金、费用和减免的发生期间",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "核终止后仍存义务并避免跨期间重复计收",
+      "legal": false
+    }
+  ]
+}

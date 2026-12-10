@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "刑事庭审辩护意见编制",
+  "business_id": "LIT-S116",
+  "deliverable": "交付分争点辩护稿，每项区分无罪、罪轻或量刑主张及依据。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "争点",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "庭审变化",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "主位与卷页",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "备位条件",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "请求",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "将控方构成要件与证据链逐项对应",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "明确无罪或罪轻的主位理由及备位理由成立条件",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "检验各理由是否自相矛盾并保留事实争议边界",
+      "legal": false
+    }
+  ]
+}

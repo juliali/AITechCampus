@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "司法赔偿职权行为与受限期间核对",
+  "business_id": "LIT-S046",
+  "deliverable": "列明机关、决定、终局处理、实际起止日及凭证，避免重复或漏算期间。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "措施",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "机关",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "起止凭证",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "终局处理",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "期间",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "缺口",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "逐文书核职权行为、实施机关与案件终局状态",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "按实际受限起止及交接去重核期间",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "区分人身限制和财产限制对应请求",
+      "legal": true
+    }
+  ]
+}

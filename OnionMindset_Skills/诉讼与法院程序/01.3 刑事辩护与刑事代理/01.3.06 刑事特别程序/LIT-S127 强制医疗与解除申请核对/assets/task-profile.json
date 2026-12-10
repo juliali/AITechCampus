@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "强制医疗与解除申请核对",
+  "business_id": "LIT-S127",
+  "deliverable": "列出申请或异议所需事实、医学待询问题及证据，保留专业判断边界。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "程序",
+      "legal": true
+    },
+    {
+      "id": "C02",
+      "label": "事实",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "评估日期与范围",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "风险及变化",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "安置条件",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "待询",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "分开行为事实、责任能力和继续危险性判断",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "核对鉴定、申请、听证及代理保障",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "对解除申请核查状态变化和替代措施证据",
+      "legal": false
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "海事请求保全与船舶扣押材料准备",
+  "business_id": "LIT-S113",
+  "deliverable": "列明拟扣船舶、请求依据、紧急时点、担保及缺件，与普通财产保全区分。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "船舶",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "请求与义务人",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "关联证明",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "港口时间",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "担保",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "缺项",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "识别海事请求、责任主体和拟扣船舶",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "核对船舶身份、所有权关系及可扣押条件",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "形成担保、申请和释放或后续诉讼的衔接清单",
+      "legal": false
+    }
+  ]
+}

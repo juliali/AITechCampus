@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "隐私与个人信息权益主张核对",
+  "business_id": "LIT-S093",
+  "deliverable": "按处理行为列依据、争点与救济请求，分清信息来源和传播环节。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "信息类型",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "处理者",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "行为及依据",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "请求",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "影响",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "未覆盖系统",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "区分隐私内容、个人信息及处理行为和实际控制者",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "核对取得使用披露的范围、依据和损害",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "按停止、删除、更正或赔偿分别列要件证据",
+      "legal": true
+    }
+  ]
+}

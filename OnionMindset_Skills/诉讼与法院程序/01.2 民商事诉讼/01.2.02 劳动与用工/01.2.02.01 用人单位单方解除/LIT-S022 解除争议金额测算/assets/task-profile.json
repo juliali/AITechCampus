@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "解除争议金额测算",
+  "business_id": "LIT-S022",
+  "deliverable": "分方案列工资基数、工作年限、算法和差额，基数或起算日有争议时可替换重算。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "情形",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "工龄",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "基数",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "适用口径",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "分项金额",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "差额",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "分别核解除性质、工龄、工资基数和已付项目",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "对补偿、赔偿及其他请求分模型计算，不混同互斥项目",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "输出不同争议前提下的差额及需要补证变量",
+      "legal": false
+    }
+  ]
+}

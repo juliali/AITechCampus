@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "宣告失踪、死亡与撤销宣告",
+  "business_id": "LIT-S154",
+  "deliverable": "列出申请人、起算事实、证明材料及公告或撤销环节，保留不确定日期。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "程序",
+      "legal": true
+    },
+    {
+      "id": "C02",
+      "label": "申请人",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "起算事实",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "查找记录",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "公告及待证时间",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核实失联事实、查找过程和身份关系",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分宣告失踪、死亡及撤销宣告的事实条件",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "对应公告、申请人和后续财产身份影响",
+      "legal": false
+    }
+  ]
+}

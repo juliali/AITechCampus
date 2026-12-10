@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "公共利益损害与诉请对应",
+  "business_id": "LIT-S047",
+  "deliverable": "逐项列受影响群体或资源、损害范围、拟请求措施及证据，注明个体损害的区别。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "公共利益对象",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "损害范围",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "诉请",
+      "legal": true
+    },
+    {
+      "id": "C04",
+      "label": "支持证据",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "个体损失区分",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "明确受损公共利益对象、范围及因果线索",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "把停止、修复或赔偿等请求连接必要事实",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "区分公共损害与个体损害及可能重复救济",
+      "legal": true
+    }
+  ]
+}

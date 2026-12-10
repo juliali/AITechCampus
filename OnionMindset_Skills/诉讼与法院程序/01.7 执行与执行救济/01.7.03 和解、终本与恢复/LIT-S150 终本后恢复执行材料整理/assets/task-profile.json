@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "终本后恢复执行材料整理",
+  "business_id": "LIT-S150",
+  "deliverable": "形成说明新增发现的恢复申请底稿，区分新线索和法院已查无果事项。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "原查控",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "新增线索",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "信息日期",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "可定位信息",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "余额",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "申请",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核对终本状态和新发现财产的来源与可执行性",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分旧线索重复、新财产及条件变化",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "形成恢复申请并跟踪查控处置和实际入账",
+      "legal": false
+    }
+  ]
+}

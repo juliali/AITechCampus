@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "证据保全方案",
+  "business_id": "LIT-S067",
+  "deliverable": "申请底稿说明要保全什么、在哪里、何以紧迫及可行的保全方式。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "待保全对象",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "控制人",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "紧迫依据",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "方式范围",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "核验凭据",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "识别证据灭失风险、保管主体和待证事项",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "选择能保存来源及上下文的保全方式和范围",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "核对保全过程记录及是否实际取得可用材料",
+      "legal": false
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "行政行为与赔偿损失核对",
+  "business_id": "LIT-S045",
+  "deliverable": "把每项损失连到行政行为、因果事实和金额凭证，区分已补偿及尚争议数额。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "行为",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "损害",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "因果凭证",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "反证",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "已填补",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "净额",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "连接具体行政行为、受损权益和损失形成过程",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "分开违法或赔偿前提、因果和金额",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "核已补偿返还及待鉴定项目",
+      "legal": false
+    }
+  ]
+}

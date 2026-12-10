@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "继承人及遗产范围核对",
+  "business_id": "LIT-S026",
+  "deliverable": "形成亲属关系图、遗嘱版本序列和遗产债务清单，标出冲突及未核权属。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "人员关系",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "死亡时间",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "遗嘱版本",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "遗产及债务",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "分配前提",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "先核死亡顺序、亲属支系及遗嘱版本",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "析出他人份额并核债务、遗赠接受和必要保留",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "在可分遗产内计算继承路径和争议分支",
+      "legal": false
+    }
+  ]
+}

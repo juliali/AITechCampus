@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "消费交易主体与退款赔偿测算",
+  "business_id": "LIT-S100",
+  "deliverable": "列出退款与赔偿备选金额、触发事实和对应经营者，避免重复计算。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "经营者",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "交易批次",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "承诺与实物",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "请求事由",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "基数",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "备选额",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "重建真实交易主体、商品服务和退款条件",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分退款、损失赔偿与惩罚性赔偿基础",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "对已退、已赔及竞合请求逐项复算",
+      "legal": true
+    }
+  ]
+}

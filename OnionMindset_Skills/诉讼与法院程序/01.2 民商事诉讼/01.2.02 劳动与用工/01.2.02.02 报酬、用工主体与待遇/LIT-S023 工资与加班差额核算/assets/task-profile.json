@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "工资与加班差额核算",
+  "business_id": "LIT-S023",
+  "deliverable": "按月列工时、已付和争议差额；无考勤或付款用途不明的月份单列。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "月份",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "工时类别",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "计薪依据",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "应付",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "实付",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "差额与缺证",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "逐期间核工时制度、出勤、支付和工资构成",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "分开正常报酬、加班、津贴与已付，校验漏项及跨期重复",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "将无法证明的工时和计薪口径单列",
+      "legal": true
+    }
+  ]
+}

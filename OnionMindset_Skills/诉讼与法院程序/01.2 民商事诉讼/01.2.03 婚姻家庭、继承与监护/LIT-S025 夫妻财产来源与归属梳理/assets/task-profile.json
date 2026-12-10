@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "夫妻财产来源与归属梳理",
+  "business_id": "LIT-S025",
+  "deliverable": "逐项列资产、登记、取得和资金路径，区分双方认可与待查控财产。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "资产",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "取得时间",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "资金来源",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "登记",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "约定",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "争点与估值",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "逐项追财产取得、资金来源、权属登记及处分",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "分别核共有与个人主张、负债和第三人份额",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "给出有据范围及争议分配方案",
+      "legal": false
+    }
+  ]
+}

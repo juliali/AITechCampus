@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "技术成果交付与许可范围核对",
+  "business_id": "LIT-S112",
+  "deliverable": "按成果版本列交付、验收、授权范围及超范围使用线索。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "成果及版本",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "来源",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "验收",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "权属",
+      "legal": true
+    },
+    {
+      "id": "C05",
+      "label": "许可用途与期间",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "超用证据",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核对技术成果版本、交付物和验收条件",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分所有权、使用许可、改进成果和再许可范围",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "将实际使用及交付差异对应救济请求",
+      "legal": true
+    }
+  ]
+}

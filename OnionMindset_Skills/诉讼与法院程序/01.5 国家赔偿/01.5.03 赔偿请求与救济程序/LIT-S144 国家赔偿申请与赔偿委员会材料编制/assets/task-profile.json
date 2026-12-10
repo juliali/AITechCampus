@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "国家赔偿申请与赔偿委员会材料编制",
+  "business_id": "LIT-S144",
+  "deliverable": "交付适用于当前阶段的请求书底稿、机关与附件清单，标出不同路径的时点。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "路径阶段",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "机关",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "已办事项",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "请求及凭证",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "待办时点",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核对赔偿义务机关、先行程序和已作决定",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "将赔偿请求逐项对应违法行为与损害证据",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "校验申请文件、附件和赔偿委员会受理路径",
+      "legal": true
+    }
+  ]
+}

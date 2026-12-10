@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "刑事裁判涉财产执行核对",
+  "business_id": "LIT-S152",
+  "deliverable": "按财物列裁判依据、权属异议、已执行与待处理部分，能区别案外人财产。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "裁判项",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "财物与权属",
+      "legal": true
+    },
+    {
+      "id": "C03",
+      "label": "处置",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "已履行或退还",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "剩余",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "异议",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "将刑事裁判涉财产部分拆成追缴退赔罚金没收等项目",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "核对财产归属、受害人和第三人权益",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "按项目记录处置价款及抵扣避免交叉清偿错误",
+      "legal": true
+    }
+  ]
+}

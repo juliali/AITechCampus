@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "船舶碰撞与海事担保核对",
+  "business_id": "LIT-S104",
+  "deliverable": "交付碰撞事实对照与索赔、担保对象清单，标记需专业鉴定的数据。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "时间与船舶",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "动作证据",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "损害",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "替代解释",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "责任及担保线索",
+      "legal": true
+    },
+    {
+      "id": "A1",
+      "label": "重建航行、碰撞、救助及损失事实",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分碰撞责任、担保物及债权顺位",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "核对船舶身份和担保范围对实际受偿的影响",
+      "legal": false
+    }
+  ]
+}

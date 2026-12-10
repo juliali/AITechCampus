@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "执行异议之诉实体权利证明",
+  "business_id": "LIT-S149",
+  "deliverable": "交付按标的区分的排除或许可执行举证表，标明每项权利形成时间。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "标的",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "权利变动",
+      "legal": true
+    },
+    {
+      "id": "C03",
+      "label": "查封",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "权利依据",
+      "legal": true
+    },
+    {
+      "id": "C05",
+      "label": "排除要件",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "反证",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "先核对异议之诉的当事人及程序前提",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "围绕具体执行标的建立独立实体权利证据链",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "检验权利是否足以排除执行及反方抗辩",
+      "legal": true
+    }
+  ]
+}

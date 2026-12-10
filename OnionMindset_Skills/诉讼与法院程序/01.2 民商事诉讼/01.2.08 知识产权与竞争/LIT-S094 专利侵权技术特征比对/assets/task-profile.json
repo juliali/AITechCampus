@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "专利侵权技术特征比对",
+  "business_id": "LIT-S094",
+  "deliverable": "形成逐特征比对表，标出未覆盖、证据不足及需要专业验证的位置。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "权利项",
+      "legal": true
+    },
+    {
+      "id": "C02",
+      "label": "技术特征",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "解释",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "产品位置及证据",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "匹配与争议",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "确定权利要求版本、有效状态和解释范围",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "将被诉方案逐项对应全部技术特征及取证出处",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "逐项检验等同、现有技术等抗辩并标出缺失特征",
+      "legal": true
+    }
+  ]
+}

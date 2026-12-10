@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "财产保全申请核对",
+  "business_id": "LIT-S066",
+  "deliverable": "生成含权属线索、限额、担保缺口的申请清单，可识别重复或超额范围。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "财产",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "权属线索",
+      "legal": true
+    },
+    {
+      "id": "C03",
+      "label": "限额",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "紧迫事实",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "担保",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "替代",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "将保全目的、可识别财产和风险事实对应",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "比较保全范围、担保成本和对被申请人的影响",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "形成紧急性依据、申请材料及执行反馈核对项",
+      "legal": false
+    }
+  ]
+}

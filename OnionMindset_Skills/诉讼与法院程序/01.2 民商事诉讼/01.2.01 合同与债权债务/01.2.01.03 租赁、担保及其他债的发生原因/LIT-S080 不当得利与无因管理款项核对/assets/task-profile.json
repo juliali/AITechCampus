@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "不当得利与无因管理款项核对",
+  "business_id": "LIT-S080",
+  "deliverable": "分别形成返还或费用请求的事实表，标出可能存在合同依据的付款。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "款项",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "付款原因",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "主张基础",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "受益或费用",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "反证",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "缺口",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "逐笔识别利益取得、支付主体和实际归属",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分无合法依据受益与为他人管理事务的事实条件",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "核对返还范围、必要费用及已返还款项避免重复",
+      "legal": false
+    }
+  ]
+}

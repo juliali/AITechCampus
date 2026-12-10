@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "金融借款与融资租赁对账",
+  "business_id": "LIT-S090",
+  "deliverable": "形成可逐期复算的台账，列明费用是否重复及未证实的实际放款。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "期次",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "交付本金或租物",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "收费",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "本金利息",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "回款",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "差额",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "分别重建融资本金、租赁物和真实资金流",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "识别换据滚息、担保化买卖及已回收款",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "按备选法律定性分别计算余额避免方案合并",
+      "legal": true
+    }
+  ]
+}

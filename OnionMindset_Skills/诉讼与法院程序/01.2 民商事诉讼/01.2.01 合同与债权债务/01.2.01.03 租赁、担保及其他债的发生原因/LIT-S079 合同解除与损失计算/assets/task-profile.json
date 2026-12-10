@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "合同解除与损失计算",
+  "business_id": "LIT-S079",
+  "deliverable": "交付解除依据和损失底稿；写明每项费用对应的违约行为、减损行动及凭证。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "触发与送达",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "解除日",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "善后项目",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "损失公式",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "减损",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "证据",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核对解除权基础、触发事实及通知到达",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "区分已履行返还、存续义务和赔偿范围",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "以替代交易及减损资料复算损失并列争议项",
+      "legal": false
+    }
+  ]
+}

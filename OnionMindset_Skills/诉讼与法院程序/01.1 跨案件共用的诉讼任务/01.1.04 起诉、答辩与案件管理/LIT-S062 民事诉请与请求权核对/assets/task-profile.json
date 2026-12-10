@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "民事诉请与请求权核对",
+  "business_id": "LIT-S062",
+  "deliverable": "形成逐项诉请底稿，标出重复计款、互斥方案及缺乏支撑的请求。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "请求",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "相对方",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "基础与要件",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "事实证据",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "竞合",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "金额",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "将诉请拆成权利基础、构成条件、抗辩和证明负担",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "双向核对事实证据是否满足要件及是否存在其他请求基础",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "核对请求之间的竞合、顺序和可执行内容",
+      "legal": true
+    }
+  ]
+}

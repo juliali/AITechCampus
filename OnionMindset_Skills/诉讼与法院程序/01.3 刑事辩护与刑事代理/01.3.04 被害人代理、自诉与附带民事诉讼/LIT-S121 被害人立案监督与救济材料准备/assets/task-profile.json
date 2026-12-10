@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "被害人立案监督与救济材料准备",
+  "business_id": "LIT-S121",
+  "deliverable": "按不同决定列可核查的救济渠道、受理机关、时点与申请附件。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "决定",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "机关",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "日期",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "申请人",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "救济对象",
+      "legal": true
+    },
+    {
+      "id": "C06",
+      "label": "期限与反证",
+      "legal": true
+    },
+    {
+      "id": "A1",
+      "label": "重建报案、受理、不立案及通知记录",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "将监督请求对应原决定及遗漏的具体事实证据",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "核对可用复议复核或检察监督入口及反馈",
+      "legal": false
+    }
+  ]
+}

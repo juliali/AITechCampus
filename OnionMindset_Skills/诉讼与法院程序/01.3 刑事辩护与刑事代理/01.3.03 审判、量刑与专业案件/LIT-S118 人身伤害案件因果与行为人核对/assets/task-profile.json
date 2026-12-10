@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "人身伤害案件因果与行为人核对",
+  "business_id": "LIT-S118",
+  "deliverable": "按致伤行为、结果和替代解释列证据，明确鉴定意见未回答的问题。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "人及动作",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "影像或证词位置",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "结果",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "鉴定范围",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "其他解释",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "重建行为人、行为顺序和伤害形成过程",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分医学损伤结论与法律因果及共同参与",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "核对防卫、意外或其他原因的具体证据",
+      "legal": false
+    }
+  ]
+}

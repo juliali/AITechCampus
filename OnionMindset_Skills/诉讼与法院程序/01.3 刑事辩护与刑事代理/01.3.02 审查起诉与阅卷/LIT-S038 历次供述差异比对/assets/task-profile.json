@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "历次供述差异比对",
+  "business_id": "LIT-S038",
+  "deliverable": "围绕同一事实并排显示各次问答、讯问条件和卷页，列出可向当事人核实的问题。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "事项",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "历次原句及卷页",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "询问方式",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "变化",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "待核",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "按同一人同一事实对齐历次完整问答和讯问条件",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分补充、口径变化、实质矛盾与转写差异",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "提出可验证的核实问题并检查非法取证线索",
+      "legal": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "调查取证申请准备",
+  "business_id": "LIT-S059",
+  "deliverable": "申请底稿列明向谁取何物、为何相关、为何无法自行取得；排除无指向的请求。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "待证事实",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "持有人",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "指定材料",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "自行取得障碍",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "拟调查范围",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "从具体待证事实列出缺失证据和实际保管人",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "说明自行取得障碍、调取范围及对争点的影响",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "将申请、回执、取得结果与替代取证路径接回证据表",
+      "legal": false
+    }
+  ]
+}

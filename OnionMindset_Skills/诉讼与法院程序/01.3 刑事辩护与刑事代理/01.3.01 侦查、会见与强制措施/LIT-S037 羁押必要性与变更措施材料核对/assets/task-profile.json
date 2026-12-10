@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "羁押必要性与变更措施材料核对",
+  "business_id": "LIT-S037",
+  "deliverable": "按个人状况、社会危险性相关事实、替代措施及证明人列出申请依据和缺件。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "阶段",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "申请与机关",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "社会危险性事实",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "反证",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "新情况",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "附件",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "先核当前强制措施与有权机关",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "按相应路径分别核证据条件、危险性、健康等事实",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "比较实际可行替代措施与变化后的复审请求",
+      "legal": true
+    }
+  ]
+}

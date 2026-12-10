@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "执行被申请人追加与变更核对",
+  "business_id": "LIT-S148",
+  "deliverable": "逐人列程序依据、责任限额和证明缺口，区分应另诉的实体争议。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "原主体",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "拟新增主体",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "事由",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "证据",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "上限",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "救济",
+      "legal": true
+    },
+    {
+      "id": "A1",
+      "label": "核对拟追加或变更主体与执行名义的关系",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "按具体法定事由收集主体沿革及责任证据",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "区分可直接程序处理与需另诉确认的责任",
+      "legal": true
+    }
+  ]
+}

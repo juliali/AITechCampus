@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "行政规范性文件附带审查准备",
+  "business_id": "LIT-S139",
+  "deliverable": "形成附带审查请求底稿，注明争议条款怎样影响本案及适用版本。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "文件性质",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "适用版本",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "争议条款",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "上位依据",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "影响",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "请求",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "定位被诉行政行为实际依据的规范性文件条款",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "核对文件性质、制定权限与上位法冲突",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "将附带审查请求和个案影响相连",
+      "legal": true
+    }
+  ]
+}

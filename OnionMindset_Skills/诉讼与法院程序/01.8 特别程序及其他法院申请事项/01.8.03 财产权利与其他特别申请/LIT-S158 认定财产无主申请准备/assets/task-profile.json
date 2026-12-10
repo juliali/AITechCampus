@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "认定财产无主申请准备",
+  "business_id": "LIT-S158",
+  "deliverable": "交付财产范围和查找记录，指出出现权利主张时需另行核查的争议。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "财物",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "占管",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "查找对象及回执",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "公告",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "新主张",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "处理",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核对财产范围及提出无主判断的依据",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "主动查找可能权利人及保管来源",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "区分暂时无人主张与法律上无主并核对公告程序",
+      "legal": true
+    }
+  ]
+}

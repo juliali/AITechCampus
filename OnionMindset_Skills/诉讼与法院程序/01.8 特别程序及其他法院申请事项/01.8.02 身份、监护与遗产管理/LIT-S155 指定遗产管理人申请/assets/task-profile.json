@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "指定遗产管理人申请",
+  "business_id": "LIT-S155",
+  "deliverable": "申请底稿写明为何需要法院指定、候选依据和待通知人员。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "遗产范围",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "既有安排",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "争议",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "候选与利益关系",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "通知",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核对遗产范围、继承人和现有管理安排",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "识别管理人选任争议或无人管理风险",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "将指定请求对应保全、清理、报告等实际职责",
+      "legal": true
+    }
+  ]
+}

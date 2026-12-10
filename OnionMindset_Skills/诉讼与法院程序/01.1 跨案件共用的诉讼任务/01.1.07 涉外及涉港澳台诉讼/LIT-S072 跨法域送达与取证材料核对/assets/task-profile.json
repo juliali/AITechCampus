@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "跨法域送达与取证材料核对",
+  "business_id": "LIT-S072",
+  "deliverable": "逐份列明目的地、提交形式、已办手续及缺件，区分不同法域。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "来源与目的法域",
+      "legal": true
+    },
+    {
+      "id": "C02",
+      "label": "文书",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "方式依据",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "完成证明",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "译件或手续",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "识别送达或取证目的地、受送达人和跨法域连接",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "核对可用渠道、译文、认证和隐私限制",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "以实际回执及取得材料核验完成而非以寄出认定",
+      "legal": false
+    }
+  ]
+}

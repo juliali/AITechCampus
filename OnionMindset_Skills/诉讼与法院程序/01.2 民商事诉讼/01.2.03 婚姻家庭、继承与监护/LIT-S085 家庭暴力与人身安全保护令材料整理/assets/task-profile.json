@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "家庭暴力与人身安全保护令材料整理",
+  "business_id": "LIT-S085",
+  "deliverable": "按事件列出处，将每项申请措施对应到具体危险，便于快速审查并保护敏感信息。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "事件与位置索引",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "危险对象",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "证据",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "请求措施",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "安全联络",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "识别现实危险及安全陈述条件",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "将暴力线索、关系、具体保护措施和证据对应",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "安排紧急申请、送达执行反馈及后续风险复查",
+      "legal": false
+    }
+  ]
+}

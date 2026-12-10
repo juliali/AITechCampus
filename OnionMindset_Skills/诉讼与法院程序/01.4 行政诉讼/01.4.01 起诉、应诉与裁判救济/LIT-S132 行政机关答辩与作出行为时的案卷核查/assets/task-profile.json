@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "行政机关答辩与作出行为时的案卷核查",
+  "business_id": "LIT-S132",
+  "deliverable": "交付分争点答辩底稿，分别标出当时卷内、事后形成及无法定位的材料。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "决定理由",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "原有卷证",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "形成与入卷",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "事后材料",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "欠缺及异议",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "冻结行政行为作出时的权限、事实、依据和案卷",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "区分原有证据与诉后补充说明及补办行为",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "逐项回应起诉理由并检验实际程序履行",
+      "legal": true
+    }
+  ]
+}

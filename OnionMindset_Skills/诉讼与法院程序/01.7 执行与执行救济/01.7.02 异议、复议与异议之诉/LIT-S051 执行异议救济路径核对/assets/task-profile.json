@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "执行异议救济路径核对",
+  "business_id": "LIT-S051",
+  "deliverable": "将对执行行为的异议与案外人实体权利主张分开，列出对应文书、时限疑点和证据。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "对象",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "主张",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "提出人",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "文书阶段",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "候选救济",
+      "legal": true
+    },
+    {
+      "id": "C06",
+      "label": "缺件",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "先分执行行为、执行标的实体权利及给付计算异议",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "核申请人身份、当前文书和请求效果",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "比较对应异议、复议或诉讼路径及期限依据",
+      "legal": true
+    }
+  ]
+}

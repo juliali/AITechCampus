@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "农村土地与集体权益核对",
+  "business_id": "LIT-S099",
+  "deliverable": "按户和地块整理资格、使用与收益争议，指出应查档案和责任主体。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "户与地块",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "资格时点",
+      "legal": true
+    },
+    {
+      "id": "C03",
+      "label": "权利依据",
+      "legal": true
+    },
+    {
+      "id": "C04",
+      "label": "分配规则",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "差异",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "待调档",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核对土地性质、权属沿革和成员身份",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "区分承包经营、宅基地及集体收益等权利",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "按争议类型核对请求对象、程序与取得限制",
+      "legal": true
+    }
+  ]
+}

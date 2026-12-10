@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "公司决议程序核对",
+  "business_id": "LIT-S029",
+  "deliverable": "按议案列通知对象、出席、表决权、票数与会议记录出处，定位可争议环节。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "议案",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "召集机关",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "通知",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "法定及章程门槛",
+      "legal": true
+    },
+    {
+      "id": "C05",
+      "label": "票数",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "瑕疵",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "先确定公司类型、决策机关和事项",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "核通知、参会、表决、签署及实际形成时间",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "区分决议不成立、无效、可撤销等候选并列证据",
+      "legal": false
+    }
+  ]
+}

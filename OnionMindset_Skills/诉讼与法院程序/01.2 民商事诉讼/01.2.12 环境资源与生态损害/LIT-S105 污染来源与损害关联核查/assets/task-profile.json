@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "污染来源与损害关联核查",
+  "business_id": "LIT-S105",
+  "deliverable": "交付排放至受损点的证据链、替代原因和补测问题，供确定鉴定范围。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "样点时段",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "污染物",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "潜在源",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "扩散条件",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "替代原因",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "补测",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "对应污染源、排放时间、传播途径和受损对象",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "核查采样检测来源及背景值和其他污染源",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "区分关联线索、因果推断与尚需鉴定的环节",
+      "legal": false
+    }
+  ]
+}

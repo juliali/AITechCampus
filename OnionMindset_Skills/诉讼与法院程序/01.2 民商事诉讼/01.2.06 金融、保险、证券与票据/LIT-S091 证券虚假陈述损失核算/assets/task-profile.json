@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "证券虚假陈述损失核算",
+  "business_id": "LIT-S091",
+  "deliverable": "产出逐笔损失底稿，明确关键日期、基准、扣除项及对结果敏感的假设。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "交易日",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "数量价格",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "关键日期及依据",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "基准",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "扣除项",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "净损",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核对虚假陈述行为、揭露更正与交易时序",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "分离交易因果、损失因果和市场等其他因素",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "记录模型口径及逐笔样本并独立复算敏感性",
+      "legal": false
+    }
+  ]
+}

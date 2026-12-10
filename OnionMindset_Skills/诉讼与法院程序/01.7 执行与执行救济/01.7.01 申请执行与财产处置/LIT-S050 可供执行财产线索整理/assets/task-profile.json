@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "可供执行财产线索整理",
+  "business_id": "LIT-S050",
+  "deliverable": "逐项列财产类型、权属、识别信息、来源和查控请求，法院可据线索定位。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "线索",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "识别信息",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "来源和日期",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "权属与负担",
+      "legal": true
+    },
+    {
+      "id": "C05",
+      "label": "建议查控",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "分开法院查控、债务人报告和外部合法线索",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "逐财产核识别信息、权属及到期权益",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "交付可供法院定位的核查请求并标已发现与已控制",
+      "legal": true
+    }
+  ]
+}

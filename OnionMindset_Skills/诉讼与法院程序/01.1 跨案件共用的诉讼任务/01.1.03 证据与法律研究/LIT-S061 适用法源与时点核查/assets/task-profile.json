@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "适用法源与时点核查",
+  "business_id": "LIT-S061",
+  "deliverable": "生成可复查的法源表，每条附版本、条文、出处与适用时点，列出待解释问题。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "争点",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "法源名称及版本",
+      "legal": true
+    },
+    {
+      "id": "C03",
+      "label": "原条落点",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "时点",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "过渡",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "待解释",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "按争点列可能适用的法源层级及连接事实",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "核实发布、施行、修改、废止和过渡规定",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "把引用定位到现行或行为时有效条文并解释冲突",
+      "legal": false
+    }
+  ]
+}

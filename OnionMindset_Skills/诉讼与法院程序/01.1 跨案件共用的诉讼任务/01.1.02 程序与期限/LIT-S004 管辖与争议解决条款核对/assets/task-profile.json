@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "管辖与争议解决条款核对",
+  "business_id": "LIT-S004",
+  "deliverable": "列出候选法院或仲裁机构、连接点、条款原文和争议事实，供律师选定或提出异议。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "事项",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "争议条款及版本",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "法院或仲裁",
+      "legal": true
+    },
+    {
+      "id": "C04",
+      "label": "连接事实",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "异议与补件",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "拆开案件类型、实际争议和争议解决条款",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "按主体住所、履行连接点及专属约束比较候选法院或仲裁",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "形成路径选择依据并列无效或不适用条款的分支",
+      "legal": false
+    }
+  ]
+}

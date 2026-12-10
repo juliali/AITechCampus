@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "诉讼费用与预交节点核算",
+  "business_id": "LIT-S075",
+  "deliverable": "列示分段试算、法院通知额、差额和截止节点，区分预交与最终承担。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "项目",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "计费基数与分段",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "试算",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "通知数",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "缴费时点",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "差异",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "区分案件受理、申请、鉴定等费用及计费基础",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "按诉请类型和变更节点复算费用与预交日期",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "列减免退补费用条件并核对通知和缴费回执",
+      "legal": false
+    }
+  ]
+}

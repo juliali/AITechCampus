@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "执行和解履行核对",
+  "business_id": "LIT-S052",
+  "deliverable": "逐期对比和解约定与实际履行，列出违约节点和不同处理方案下的剩余金额。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "履行期",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "原义务",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "和解约定",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "实付",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "剩余",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "违约凭证",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "逐期核和解约定、实际履行及违约事件",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "分开原执行名义和新安排的剩余义务",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "比较不同依法可用路径的金额及重复清偿风险",
+      "legal": true
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "认罪认罚与量刑建议核对",
+  "business_id": "LIT-S040",
+  "deliverable": "对照认罪范围、具结内容、已评价情节和具体建议，列出处罚差异与待核问题。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "事项",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "具结原文",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "本人意见",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "量刑情节",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "建议差异",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "待核",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "区分承认的事实、罪名及程序选择",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "核具结真实表达、量刑情节和建议计算，分开主位及备位前提",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "把不同结果和未确认选择交有权主体",
+      "legal": true
+    }
+  ]
+}

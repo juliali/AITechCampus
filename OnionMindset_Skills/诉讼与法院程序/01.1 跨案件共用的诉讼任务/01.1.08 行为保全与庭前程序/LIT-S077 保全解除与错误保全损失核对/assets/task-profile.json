@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "保全解除与错误保全损失核对",
+  "business_id": "LIT-S077",
+  "deliverable": "分别形成解除或变更申请要点及损失底稿，分清实际损失与推测影响。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "资产",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "措施期间",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "解除条件",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "实际损失",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "其他原因",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "差额",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核对保全依据变化、解除条件及财产现状",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分错误申请、执行问题与损失发生原因",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "按因果链核算损失并比较解除、变更或赔偿路径",
+      "legal": true
+    }
+  ]
+}

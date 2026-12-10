@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "刑事上诉与二审辩护",
+  "business_id": "LIT-S122",
+  "deliverable": "形成逐项二审意见，明确拟争取的裁判结果及需要调查的证据。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "被告及罪名",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "原判",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "上诉或抗诉项",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "证据差异",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "拟求结果",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "逐项对照一审认定、证据与量刑理由",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "区分事实、法律、程序及量刑上诉理由",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "核对二审范围、期限及主备位意见的一致性",
+      "legal": true
+    }
+  ]
+}

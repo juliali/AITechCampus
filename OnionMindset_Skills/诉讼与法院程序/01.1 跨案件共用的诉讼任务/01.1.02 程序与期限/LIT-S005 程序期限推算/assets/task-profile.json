@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "程序期限推算",
+  "business_id": "LIT-S005",
+  "deliverable": "交付含送达方式、起算事件、期间规则、计算过程和截止日的日历；日期不明时分别列方案。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "事项",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "起算依据",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "送达或知悉",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "日历算法",
+      "legal": true
+    },
+    {
+      "id": "C05",
+      "label": "截止",
+      "legal": true
+    },
+    {
+      "id": "C06",
+      "label": "不确定点",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "逐份文书逐人核救济种类及送达事实",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "按对应法域日历与实际起算条件计算并独立复算",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "将未知送达、法定截止和内部提醒分列，更新受影响任务",
+      "legal": true
+    }
+  ]
+}

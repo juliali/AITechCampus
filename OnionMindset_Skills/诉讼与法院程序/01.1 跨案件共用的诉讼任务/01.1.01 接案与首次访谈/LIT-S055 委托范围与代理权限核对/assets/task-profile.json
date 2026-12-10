@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "委托范围与代理权限核对",
+  "business_id": "LIT-S055",
+  "deliverable": "交付权限核对单，指出哪一步需要补签或核实代表资格。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "案号阶段",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "事项",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "代理人",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "授权原文",
+      "legal": true
+    },
+    {
+      "id": "C05",
+      "label": "签署资格",
+      "legal": true
+    },
+    {
+      "id": "C06",
+      "label": "补正",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核对委托人与实际权利主体及签署权限",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "将授权事项对应拟实施行为并标出特别授权缺口",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "在提交或处分权利前核对授权版本和范围",
+      "legal": true
+    }
+  ]
+}

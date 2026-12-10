@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "违法所得没收与第三人权利核查",
+  "business_id": "LIT-S128",
+  "deliverable": "逐项列权属、关联行为、混同款项及异议材料，供参加程序或申请排除。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "财物",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "来源及归属",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "与行为关系",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "第三人异议",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "待查",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "按具体财产重建来源、流转和控制关系",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分涉案所得、替代财产和第三人独立权利",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "核对特别程序条件、通知参与和请求范围",
+      "legal": true
+    }
+  ]
+}

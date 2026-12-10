@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "开庭排期与证人出庭准备",
+  "business_id": "LIT-S076",
+  "deliverable": "交付出庭任务单，注明人员、待证事实、申请期限及可定位的证据。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "时间",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "任务",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "证人",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "感知范围",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "申请与材料",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "负责人",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "将庭审争点对应证人亲历范围及拟询问题",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "核对出庭申请、通知、身份和实际可到场条件",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "对不能出庭或临时新证据准备程序内替代安排",
+      "legal": true
+    }
+  ]
+}

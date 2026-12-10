@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "股东出资履行核对",
+  "business_id": "LIT-S030",
+  "deliverable": "逐人列认缴、到期、实缴、转股及资金流回，说明归属不明的出资。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "股东及时段",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "应缴",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "实到",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "流出",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "到期与催缴",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "可能责任",
+      "legal": true
+    },
+    {
+      "id": "A1",
+      "label": "核每名股东的出资期限、实缴及资产到位",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "对催缴、失权、转让各事件分别检查权限和实际通知",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "按责任来源列金额及抗辩",
+      "legal": true
+    }
+  ]
+}

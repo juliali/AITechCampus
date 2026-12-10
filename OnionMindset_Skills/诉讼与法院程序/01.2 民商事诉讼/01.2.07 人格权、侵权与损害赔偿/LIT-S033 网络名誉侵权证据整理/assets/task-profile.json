@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "网络名誉侵权证据整理",
+  "business_id": "LIT-S033",
+  "deliverable": "逐条列出发布者、被指对象、言论全文、传播和影响证据，保留原始链接或留存位置。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "原文位置",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "对象",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "发布者与转载者",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "事实依据",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "影响",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "留存",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "固定完整言论、上下文、账号身份及传播链",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分事实陈述、评论、指向和可核实基础",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "将各项请求接到损害及因果证据",
+      "legal": true
+    }
+  ]
+}

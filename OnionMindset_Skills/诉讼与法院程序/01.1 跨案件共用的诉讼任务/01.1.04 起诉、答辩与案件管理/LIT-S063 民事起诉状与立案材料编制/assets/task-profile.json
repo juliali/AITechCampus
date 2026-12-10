@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "民事起诉状与立案材料编制",
+  "business_id": "LIT-S063",
+  "deliverable": "交付可供律师签核的诉状和附件目录，缺失地址、材料、签章逐项列出。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "起诉状正文",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "诉请序号",
+      "legal": true
+    },
+    {
+      "id": "C03",
+      "label": "事实与证号",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "附件",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "补正事项",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "将已核定主体、请求、事实和证据填入实际立案表单",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "逐项检查材料内容、附件引用和签署授权",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "分别验证文件结构、渲染、上传要求和实际受理状态",
+      "legal": true
+    }
+  ]
+}

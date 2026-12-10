@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "证据目录编制",
+  "business_id": "LIT-S057",
+  "deliverable": "产出编号连续的提交目录，律师可凭编号找到文件、页码和待补原件。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "证号",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "文件与版本",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "来源",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "证明目的",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "页码",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "原件状况",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "按原件身份及页码登记证据而不按文件名猜内容",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "将待证事实对应具体页面并记录支持限度",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "核对提交版本、目录、原页与缺页并形成未覆盖清单",
+      "legal": false
+    }
+  ]
+}

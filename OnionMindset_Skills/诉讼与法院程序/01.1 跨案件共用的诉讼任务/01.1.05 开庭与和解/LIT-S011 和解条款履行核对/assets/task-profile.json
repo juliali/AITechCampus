@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "和解条款履行核对",
+  "business_id": "LIT-S011",
+  "deliverable": "双方可以据清单核对每笔给付、期限、条件、担保和违约后的处理。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "义务人",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "条件",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "金额或动作",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "履行凭证",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "违约后路径",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "分别核和解范围、处分权限及真实接受版本",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "逐项连接履行人、条件、期限、担保及失败后处理",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "比较可执行的替代安排并保留未获同意部分",
+      "legal": false
+    }
+  ]
+}

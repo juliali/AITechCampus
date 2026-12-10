@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "司法保全与错误执行赔偿核查",
+  "business_id": "LIT-S143",
+  "deliverable": "逐资产列行为、申请人主张、直接损失、已返还及待评估数额。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "资产",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "执行行为",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "纠错凭证",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "损失因果",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "填补",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "剩余",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "区分司法保全或执行行为、错误类型与受损权利",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "重建措施实施及损失形成链",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "核对赔偿途径、范围和扣减避免重复请求",
+      "legal": true
+    }
+  ]
+}

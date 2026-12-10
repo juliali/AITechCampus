@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "保险拒赔理由核对",
+  "business_id": "LIT-S031",
+  "deliverable": "按每条拒赔理由列条款、提示说明记录、事故事实与反证，区分责任和金额争点。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "拒赔理由",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "保单条款",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "投保告知凭证",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "反证",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "赔付差额",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "逐项对应拒赔理由、保险条款及投保告知说明",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "核事故、承保范围、免责触发及通知证据",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "区分事实争议与条款解释并提出定向反证",
+      "legal": false
+    }
+  ]
+}

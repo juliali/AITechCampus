@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "破产债权确认争议核对",
+  "business_id": "LIT-S107",
+  "deliverable": "分笔列申报额、审查额、争议差额、担保及异议记录，供起诉或答辩。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "债权",
+      "legal": true
+    },
+    {
+      "id": "C02",
+      "label": "申报及核定",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "担保物",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "争议差额",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "异议日",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "证据",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "区分债权申报、审查、确认及异议状态",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "将金额性质、担保和形成时间对应证据",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "核对争议程序与清偿顺位而不把登记视为确认",
+      "legal": true
+    }
+  ]
+}

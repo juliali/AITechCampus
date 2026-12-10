@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "非法证据排除线索整理",
+  "business_id": "LIT-S114",
+  "deliverable": "按时间、地点、人员和证据编号生成申请底稿，分开已证事实与待调查指称。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "证据编号",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "时间地点",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "取证人",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "异常与出处",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "请求调查事项",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "将排除申请对应具体证据及取得行为",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "整理非法取证线索、人员时间地点和可核查材料",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "区分排除门槛、证明争议及排除后证据链变化",
+      "legal": false
+    }
+  ]
+}

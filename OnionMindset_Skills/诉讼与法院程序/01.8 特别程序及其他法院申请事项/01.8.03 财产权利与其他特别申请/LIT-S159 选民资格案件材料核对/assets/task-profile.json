@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "选民资格案件材料核对",
+  "business_id": "LIT-S159",
+  "deliverable": "形成个人资格、处理经过、选举时间的材料表，突出紧迫期限。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "选民",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "名单版本",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "异议与处理",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "资格证明",
+      "legal": true
+    },
+    {
+      "id": "C05",
+      "label": "选举日",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "截止",
+      "legal": true
+    },
+    {
+      "id": "A1",
+      "label": "核对选举阶段、争议名册及申诉处理",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "将申请人资格、异议事实和适用选举规则对应",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "核对法定受理法院和时点及实际提交结果",
+      "legal": true
+    }
+  ]
+}

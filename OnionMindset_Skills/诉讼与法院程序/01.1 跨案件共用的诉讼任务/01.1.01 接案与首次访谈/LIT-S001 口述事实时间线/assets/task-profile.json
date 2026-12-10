@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "口述事实时间线",
+  "business_id": "LIT-S001",
+  "deliverable": "逐条列出时间、人物、事件和原话出处；“春节前”等模糊日期保留原表述，可按材料回查。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "事件",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "时间原词与区间",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "行为人",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "亲历或转述",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "出处",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "待核",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "区分亲历、听闻和分析者推断",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "分别登记事件发生、材料形成和获知时间，保留模糊日期与局部先后",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "让当事人核对叙事并将纠正接回时间线",
+      "legal": false
+    }
+  ]
+}

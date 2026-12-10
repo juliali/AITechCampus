@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "查封顺位与执行分配核算",
+  "business_id": "LIT-S147",
+  "deliverable": "分资产列处分价、受偿顺位、争议债权与备选分配额，便于提出异议。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "财产",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "净处置价",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "权利层级及依据",
+      "legal": true
+    },
+    {
+      "id": "C04",
+      "label": "可分额",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "各债权受偿",
+      "legal": true
+    },
+    {
+      "id": "A1",
+      "label": "逐项核对执行财产、担保权和各查封时间状态",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "区分处置控制、优先权和分配顺序",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "复算可分配净额及各方案受偿并核对异议",
+      "legal": false
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "行政强制措施与强制执行核对",
+  "business_id": "LIT-S134",
+  "deliverable": "分开措施和执行行为，列出各自范围、期限、财物状况及对应诉请。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "行为性质",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "机关",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "财物",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "起止日",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "文书及送达",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "救济",
+      "legal": true
+    },
+    {
+      "id": "A1",
+      "label": "先区分强制措施和强制执行及实施主体",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "按行为过程核对授权、催告、决定和实施",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "对应违法点与停止、撤销或赔偿请求",
+      "legal": true
+    }
+  ]
+}

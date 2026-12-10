@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "未成年人程序保障核对",
+  "business_id": "LIT-S126",
+  "deliverable": "按程序节点记录实际参与人、凭证及遗漏，形成补正或保护建议。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "节点",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "年龄",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "应落实保障",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "实际参与",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "凭据",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "补正或保护",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核实年龄依据、程序阶段和保护需要",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "逐项核对合适成年人、法律帮助和隐私保护等程序措施",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "记录缺失措施的影响及可行补救",
+      "legal": false
+    }
+  ]
+}

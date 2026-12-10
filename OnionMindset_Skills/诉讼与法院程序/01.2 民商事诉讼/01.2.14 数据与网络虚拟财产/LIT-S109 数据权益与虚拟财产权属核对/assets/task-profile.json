@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "数据权益与虚拟财产权属核对",
+  "business_id": "LIT-S109",
+  "deliverable": "列出争议权益、控制变动、估值来源与相对方，区分可证事实与价格假设。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "资产标识",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "实际控制",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "权利依据",
+      "legal": true
+    },
+    {
+      "id": "C04",
+      "label": "交易及时间",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "估值",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "未证身份",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "区分数据内容、访问控制、合同权益和实际利用行为",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "对虚拟资产核对取得、控制、交易和境内联系",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "分开权利保护、交易效力与监管限制形成条件结论",
+      "legal": true
+    }
+  ]
+}

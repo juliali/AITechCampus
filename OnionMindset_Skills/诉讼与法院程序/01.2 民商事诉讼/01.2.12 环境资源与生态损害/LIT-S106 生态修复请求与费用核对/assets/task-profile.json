@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "生态修复请求与费用核对",
+  "business_id": "LIT-S106",
+  "deliverable": "每项请求对应受损对象、修复行动、费用来源及可核验的完成标准。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "区块",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "基线",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "行动",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "费用依据",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "验收指标",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "未覆盖损害",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "界定受损生态范围和修复目标",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "比较可行修复方案、成本和替代性赔偿",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "把费用请求对应实际措施、验收标准及责任主体",
+      "legal": true
+    }
+  ]
+}

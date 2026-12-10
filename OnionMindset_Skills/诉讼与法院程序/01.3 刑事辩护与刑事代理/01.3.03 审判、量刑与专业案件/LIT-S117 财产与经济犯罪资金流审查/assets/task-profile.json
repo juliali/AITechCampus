@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "财产与经济犯罪资金流审查",
+  "business_id": "LIT-S117",
+  "deliverable": "产出逐笔资金表，排除内部划转重复计入，列出数额及参与角色分歧。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "流水号",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "来源去向",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "控制人与证据",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "涉案口径",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "归还",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "净额",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "按账户、实际控制人和交易逐笔重建资金流",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分经营往来、代收、借贷与被指控的财产转移",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "对资金用途、主观认知和损失分别求证并复算",
+      "legal": false
+    }
+  ]
+}

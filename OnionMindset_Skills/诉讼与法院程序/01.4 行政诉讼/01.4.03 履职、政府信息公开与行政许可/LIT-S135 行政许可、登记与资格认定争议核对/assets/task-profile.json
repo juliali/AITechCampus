@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "行政许可、登记与资格认定争议核对",
+  "business_id": "LIT-S135",
+  "deliverable": "按每个拒绝或撤销理由列条件、证据与反证，明确需复核的条件版本。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "条件版本",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "申请材料",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "机关认定",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "反证",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "补正或程序争点",
+      "legal": true
+    },
+    {
+      "id": "A1",
+      "label": "核对申请、受理、审查及决定的实际过程",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "区分许可、登记、资格认定的条件和法律效果",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "检验行为时已满足的条件与后续补充材料",
+      "legal": false
+    }
+  ]
+}

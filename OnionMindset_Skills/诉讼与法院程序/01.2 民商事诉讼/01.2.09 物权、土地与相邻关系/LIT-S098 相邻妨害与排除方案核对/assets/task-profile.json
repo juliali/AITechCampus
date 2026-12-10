@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "相邻妨害与排除方案核对",
+  "business_id": "LIT-S098",
+  "deliverable": "给出带位置标记的事实表及可执行请求，标明需现场勘验或测量的点。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "位置",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "实际使用",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "妨害证据",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "可行替代",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "成本与效果",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "识别相邻双方具体使用与妨害事实",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "核对适用规范及必要便利和容忍边界",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "比较排除、改造和补偿方案的实际可行性",
+      "legal": false
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "投资适当性与风险揭示核对",
+  "business_id": "LIT-S111",
+  "deliverable": "逐环节列出销售方说明、投资者回应和证明缺口，区分市场损失及争议行为。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "时点",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "产品风险",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "测评级别",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "揭示方式",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "客户回应",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "损失关联",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "重建客户分类、产品风险和实际推介过程",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分形式签字、充分揭示与客户真实理解和匹配",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "把适当性义务违反、交易因果和损失分别核对",
+      "legal": false
+    }
+  ]
+}

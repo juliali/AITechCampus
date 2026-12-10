@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "破产撤销、取回与抵销事实核对",
+  "business_id": "LIT-S108",
+  "deliverable": "生成分请求的时间窗和证据表，能识别与普通债权申报重复的部分。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "请求类别",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "财产或互负债务",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "时点",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "相对人",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "依据",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "重叠",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "分别建立撤销、取回和抵销的构成事实",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "核对资产归属、行为时点及对价和债务取得情况",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "将各请求范围与破产财产变动对应避免混用",
+      "legal": true
+    }
+  ]
+}

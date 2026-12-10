@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "刑事申诉与再审事由核对",
+  "business_id": "LIT-S123",
+  "deliverable": "形成申诉事项表，标出已审理由、新增事实和足以影响裁判的具体环节。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "历次处理",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "事由",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "新增材料",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "对应判项",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "影响",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "待取证",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "将申诉主张对应生效裁判的具体错误及法定再审事由",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "核对既往申诉处理和新材料",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "区分启动再审条件与实体改判理由",
+      "legal": false
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "商标标识与使用场景比对",
+  "business_id": "LIT-S034",
+  "deliverable": "并列权利范围、被诉标识、商品服务和使用证据，每处差异可回到样本。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "注册范围",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "被诉使用位置",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "标志差异",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "受众",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "混淆证据",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "分别核权利状态、标识及实际使用场景",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "按商品关系、相关公众、来源识别及混淆条件比较",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "保留正当使用及授权抗辩",
+      "legal": true
+    }
+  ]
+}

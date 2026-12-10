@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "工程工期与质量责任核对",
+  "business_id": "LIT-S086",
+  "deliverable": "分段标明延误或缺陷、责任主张、对工期和金额的影响及待鉴定事项。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "区段",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "计划与实际",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "阻碍及归责",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "质量证据",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "工期或金额影响",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "重建实际开工条件、变更、停工和关键工期链",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分质量缺陷、原因、整改与验收异议",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "分别核算延误和质量责任并处理责任交叉",
+      "legal": true
+    }
+  ]
+}

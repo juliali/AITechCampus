@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "履职申请与机关答复核查",
+  "business_id": "LIT-S044",
+  "deliverable": "逐项列原申请、签收记录、答复内容及未处理事项，可据此限定诉请。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "申请项",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "签收凭证",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "对应职责",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "答复原句",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "遗漏",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "救济",
+      "legal": true
+    },
+    {
+      "id": "A1",
+      "label": "逐项对照申请对象、请求内容及收件",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "核机关职责、处理期限和答复实际覆盖",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "分别列未处理、转交、拒绝及答非所请的事项",
+      "legal": false
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "对方证据质证底稿",
+  "business_id": "LIT-S010",
+  "deliverable": "逐件列明认可和异议部分、异议理由、反证出处及需要出示的原件。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "证号",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "证明目的",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "认可部分",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "争执理由",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "反证",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "请求出示",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "逐份核来源、形成过程、完整上下文和拟证明命题",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分真实性、关联及证明范围，检查共同上游和相反材料",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "交付具体质证意见及补查对象",
+      "legal": false
+    }
+  ]
+}

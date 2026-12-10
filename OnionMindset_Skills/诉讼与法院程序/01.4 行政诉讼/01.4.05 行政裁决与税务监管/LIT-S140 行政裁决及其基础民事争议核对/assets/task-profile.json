@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "行政裁决及其基础民事争议核对",
+  "business_id": "LIT-S140",
+  "deliverable": "列明行政合法性问题与基础民事争议，指出分别需要的当事人和证据。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "处理事项",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "法律关系",
+      "legal": true
+    },
+    {
+      "id": "C03",
+      "label": "当事人",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "待证事实",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "程序接口",
+      "legal": true
+    },
+    {
+      "id": "A1",
+      "label": "区分行政裁决权限与基础民事权利争议",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "重建裁决认定事实及双方民事主张",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "核对行政审查与民事处理的衔接及证据使用",
+      "legal": false
+    }
+  ]
+}

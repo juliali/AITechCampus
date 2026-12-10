@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "不动产权属与占有沿革核对",
+  "business_id": "LIT-S097",
+  "deliverable": "逐地块或房屋生成权属时间线，标出登记与实际占有分离的位置。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "标的",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "时点",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "登记",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "占有",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "权利来源",
+      "legal": true
+    },
+    {
+      "id": "C06",
+      "label": "冲突",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "重建登记、交易、交付和占有沿革",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分名义登记、实际权利和占有保护请求",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "对相冲突来源列待证事项及可获得登记原始资料",
+      "legal": false
+    }
+  ]
+}

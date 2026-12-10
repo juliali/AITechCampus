@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "交通事故损失核算",
+  "business_id": "LIT-S032",
+  "deliverable": "交付分类索赔明细，列出每笔票据、责任分配假设、已赔付及重复项目。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "项目",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "票据",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "口径与公式",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "责任方案",
+      "legal": true
+    },
+    {
+      "id": "C05",
+      "label": "已赔",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "争议净额",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "按损害项目核责任行为、诊疗、伤残及实际支付",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "区分赔偿口径、保险赔付与其他补偿",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "按侵权时点和统计口径复算并留重叠扣减依据",
+      "legal": true
+    }
+  ]
+}

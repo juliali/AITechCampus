@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "商业秘密点与接触证据核对",
+  "business_id": "LIT-S035",
+  "deliverable": "每个秘密点对应载体、非公开性材料、保密措施、接触路径和被诉使用线索。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "秘密点编号",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "载体版本",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "非公开性",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "保密",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "接触",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "使用比对",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "明确具体秘密点及其形成版本",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "分别核非公开性、价值、保密措施、接触和被诉使用",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "形成受控披露的证据对应及损失路径",
+      "legal": false
+    }
+  ]
+}

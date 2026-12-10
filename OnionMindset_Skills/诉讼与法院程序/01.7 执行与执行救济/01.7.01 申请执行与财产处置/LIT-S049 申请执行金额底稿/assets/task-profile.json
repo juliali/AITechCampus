@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "申请执行金额底稿",
+  "business_id": "LIT-S049",
+  "deliverable": "分列本金、文书确定的利息、迟延履行金额及已付，标注分段公式与截止日。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "主文项",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "期间",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "基数与利率",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "公式",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "抵扣",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "申请净额",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "逐项摘录执行名义的本金、利息及履行方式",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "对应真实付款、分段时点和迟延后果",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "独立复算并区分主文不明与计算错误",
+      "legal": false
+    }
+  ]
+}

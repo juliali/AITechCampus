@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "民事答辩与反诉分流",
+  "business_id": "LIT-S064",
+  "deliverable": "形成逐项答辩提纲及反诉备选清单；每项能定位对方主张与己方证据。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "诉请",
+      "legal": true
+    },
+    {
+      "id": "C02",
+      "label": "承认与否",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "抗辩事实",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "反证",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "反诉诉求",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "补证",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "逐项回应对方要件主张并提出有依据的否认或抗辩",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "区分抵销抗辩、独立反请求和另案事项",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "核对反诉条件、期限及与本诉的事实依赖",
+      "legal": true
+    }
+  ]
+}

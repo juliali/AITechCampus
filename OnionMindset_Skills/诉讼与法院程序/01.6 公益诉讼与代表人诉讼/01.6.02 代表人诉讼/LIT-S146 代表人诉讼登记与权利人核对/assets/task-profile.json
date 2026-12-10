@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "代表人诉讼登记与权利人核对",
+  "business_id": "LIT-S146",
+  "deliverable": "逐人显示参与依据、范围、材料缺项和需单独处理的请求。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "权利人",
+      "legal": true
+    },
+    {
+      "id": "C02",
+      "label": "参与依据",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "授权或登记",
+      "legal": true
+    },
+    {
+      "id": "C04",
+      "label": "共同事实",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "个人证据",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "差异",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核对权利人范围、共同争议和登记条件",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "区分代表人的产生、授权与个别成员差异",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "检查登记名单及通知退出等状态避免遗漏或重复",
+      "legal": false
+    }
+  ]
+}

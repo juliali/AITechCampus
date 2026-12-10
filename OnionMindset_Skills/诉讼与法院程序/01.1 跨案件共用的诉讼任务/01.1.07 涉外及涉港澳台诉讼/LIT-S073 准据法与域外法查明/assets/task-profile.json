@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "准据法与域外法查明",
+  "business_id": "LIT-S073",
+  "deliverable": "形成争点与候选准据法对照表，附法源日期、原文、译文差异及待查问题。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "争点",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "连接点",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "候选法",
+      "legal": true
+    },
+    {
+      "id": "C04",
+      "label": "原文与译文",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "生效证据",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "待查",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "拆开需要确定准据法的不同争点",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "核对冲突规范、连接点及法律选择范围",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "记录域外法来源、解释分歧和查明不足对裁判的影响",
+      "legal": true
+    }
+  ]
+}

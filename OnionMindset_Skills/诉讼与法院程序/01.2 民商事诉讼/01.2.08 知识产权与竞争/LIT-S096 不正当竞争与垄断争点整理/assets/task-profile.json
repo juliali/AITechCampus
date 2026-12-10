@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "不正当竞争与垄断争点整理",
+  "business_id": "LIT-S096",
+  "deliverable": "分别列行为证据、竞争影响与损害材料，标明需市场数据或经济分析的事项。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "行为",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "候选规则",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "竞争影响",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "比较对象",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "合理解释",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "数据缺口",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "分别界定被诉竞争行为、市场关系和实际利益损害",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "先核对专门行为规则再审查一般条款适用空间",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "涉及垄断时独立建立市场界定、竞争效果和抗辩分析",
+      "legal": true
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "票据追索链核查",
+  "business_id": "LIT-S092",
+  "deliverable": "按被追索人列权利链、时点与缺失凭证，能定位断链环节。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "票号",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "前后手",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "签章",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "提示与拒付",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "追索时点",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "缺口",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核对票据原件、签章和背书连续链",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "逐一识别各追索对象及提示承兑付款等行为",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "区分票据权利、基础交易抗辩和替代请求",
+      "legal": true
+    }
+  ]
+}

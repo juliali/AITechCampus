@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "货损责任区段与承运人核对",
+  "business_id": "LIT-S103",
+  "deliverable": "列明货损发生的可能区段、实际控制人、通知时间和待调的交接凭证。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "运段",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "交接人",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "货况",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "通知",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "适用安排",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "争议责任",
+      "legal": true
+    },
+    {
+      "id": "A1",
+      "label": "重建货物交接、承运链及损害区段",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分合同承运人、实际承运人与货代身份",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "核对风险转移、费用负担和运输责任各自依据",
+      "legal": true
+    }
+  ]
+}

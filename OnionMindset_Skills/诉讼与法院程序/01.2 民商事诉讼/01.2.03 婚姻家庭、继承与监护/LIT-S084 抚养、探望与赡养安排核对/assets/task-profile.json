@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "抚养、探望与赡养安排核对",
+  "business_id": "LIT-S084",
+  "deliverable": "交付可执行的时间、费用和交接安排备选，逐项记录证据与尚有分歧的前提。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "人员",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "实际安排",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "费用",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "约束",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "备选安排",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "本人意愿",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "分开抚养费用、日常照料、探望和赡养请求",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "核对实际需要、履行能力及未成年人意见的取得条件",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "比较可执行安排并明确变化后的调整触发",
+      "legal": false
+    }
+  ]
+}

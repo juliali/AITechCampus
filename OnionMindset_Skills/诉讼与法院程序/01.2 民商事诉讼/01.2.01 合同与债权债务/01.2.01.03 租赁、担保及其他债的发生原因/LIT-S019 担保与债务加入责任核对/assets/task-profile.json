@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "担保与债务加入责任核对",
+  "business_id": "LIT-S019",
+  "deliverable": "逐人列责任性质、范围、期间、触发事件及相反证据，供确定被告与请求范围。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "主体",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "承诺原句",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "定性分支",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "范围",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "触发证据",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "抗辩",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "区分保证、物保、债务加入及名义交易担保",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "按主体逐项核意思表示、主债范围、期间和抗辩",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "将内部负担约定与对外责任分开交付",
+      "legal": true
+    }
+  ]
+}

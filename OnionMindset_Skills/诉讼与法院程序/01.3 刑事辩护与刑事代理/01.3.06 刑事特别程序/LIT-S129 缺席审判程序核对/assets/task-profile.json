@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "缺席审判程序核对",
+  "business_id": "LIT-S129",
+  "deliverable": "形成送达与权利保障时间线，标明待补证明及可提出的程序异议。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "对象",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "程序条件",
+      "legal": true
+    },
+    {
+      "id": "C03",
+      "label": "送达途径及回执",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "辩护参与",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "异议",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核对缺席审判适用情形和被追诉人状态",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "逐项核实送达、辩护及到案后的程序保障",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "区分无法到庭事实与准许缺席的法定条件",
+      "legal": true
+    }
+  ]
+}

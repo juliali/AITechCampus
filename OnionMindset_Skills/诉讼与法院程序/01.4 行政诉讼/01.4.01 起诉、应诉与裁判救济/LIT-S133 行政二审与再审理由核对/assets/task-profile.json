@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "行政二审与再审理由核对",
+  "business_id": "LIT-S133",
+  "deliverable": "按二审或再审分别列可提出的请求、理由及卷页，标明程序与实体问题。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "判项",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "原审审查",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "救济类型",
+      "legal": true
+    },
+    {
+      "id": "C04",
+      "label": "错误及卷页",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "拟求结果",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "对照原行政裁判及被诉行为列具体错误",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分二审上诉与再审事由和审查范围",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "核对新增材料、请求、期限及程序入口",
+      "legal": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "速裁、简易程序与认罪自愿性核对",
+  "business_id": "LIT-S130",
+  "deliverable": "列出当事人已确认及仍有争议的事项，标明需面谈确认的选择与后果。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "程序选项",
+      "legal": true
+    },
+    {
+      "id": "C02",
+      "label": "告知事项",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "本人复述",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "尚有争议",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "证据与请求",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核对简化程序适用条件及排除情形",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "分别检验事实承认、认罪自愿性和法律帮助实际情况",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "对程序转换和量刑协商分歧保留处理路径",
+      "legal": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "被诉行政行为与起诉条件核对",
+  "business_id": "LIT-S042",
+  "deliverable": "列出被诉行为、作出机关、原告利害关系、前置程序及期限证据，支持选定请求。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "行为",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "作出机关",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "法律效果",
+      "legal": true
+    },
+    {
+      "id": "C04",
+      "label": "原告关系",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "救济与期间",
+      "legal": true
+    },
+    {
+      "id": "A1",
+      "label": "识别实际被诉行为、作出者和原告利益联系",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "核复议等已走程序及送达事件",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "把所求裁判接到起诉条件和欠缺材料",
+      "legal": false
+    }
+  ]
+}

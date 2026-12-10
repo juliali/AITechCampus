@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "庭审后裁判与结案交接",
+  "business_id": "LIT-S078",
+  "deliverable": "形成当事人可读的结案说明和带责任人、日期、原始凭证位置的交接表。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "案号",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "结果",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "下一动作",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "起止点",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "经手人",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "原件凭据",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核对裁判全文、实际送达和未处理事项",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "将救济期限、履行和执行条件交给明确责任人",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "核验原件归还、费用、保全续期及未结事项接收",
+      "legal": false
+    }
+  ]
+}

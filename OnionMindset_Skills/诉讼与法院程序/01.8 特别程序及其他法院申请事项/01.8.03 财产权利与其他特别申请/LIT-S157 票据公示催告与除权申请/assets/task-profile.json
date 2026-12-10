@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "票据公示催告与除权申请",
+  "business_id": "LIT-S157",
+  "deliverable": "形成可识别票据的申请底稿，列明办理阶段与后续需跟进的公告事项。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "票据",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "失票证据",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "已办手续",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "公告起止",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "申报",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "下一步",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核对票据身份、遗失过程及最后合法持有链",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "记录止付、公告和权利申报状态",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "区分除权申请条件与已有权属争议的诉讼路径",
+      "legal": true
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "职务犯罪职权与利益往来核对",
+  "business_id": "LIT-S119",
+  "deliverable": "逐项关联职务行为、具体利益和时间，标明靠推断连接的环节。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "职权依据",
+      "legal": true
+    },
+    {
+      "id": "C02",
+      "label": "请托",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "职务行为",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "利益及收受人",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "时间",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "关联证据",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核对职权来源、具体职务行为和利益往来",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "区分礼尚往来、交易对价、代持及事后解释",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "逐项建立利益与职务行为及主观认识的证据联系",
+      "legal": false
+    }
+  ]
+}

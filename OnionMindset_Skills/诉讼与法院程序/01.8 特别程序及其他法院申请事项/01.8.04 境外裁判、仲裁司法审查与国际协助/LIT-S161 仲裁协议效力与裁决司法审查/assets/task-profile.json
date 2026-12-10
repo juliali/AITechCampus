@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "仲裁协议效力与裁决司法审查",
+  "business_id": "LIT-S161",
+  "deliverable": "分别列效力确认、撤销或不予执行的申请条件、法定审查事项及相应证据。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "路径",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "申请人",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "法院与时点",
+      "legal": true
+    },
+    {
+      "id": "C04",
+      "label": "法定事由",
+      "legal": true
+    },
+    {
+      "id": "C05",
+      "label": "程序记录",
+      "legal": true
+    },
+    {
+      "id": "C06",
+      "label": "请求",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核对仲裁协议文本、主体、范围及有效状态",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分效力确认、撤销和不予执行及各自审查对象",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "将程序节点与法定司法审查事由和证据对应",
+      "legal": true
+    }
+  ]
+}

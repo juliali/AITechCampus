@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "股权转让与股东资格核对",
+  "business_id": "LIT-S088",
+  "deliverable": "按争议股权列出合同履行与股东身份的证据，注明相互冲突的记录。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "股权批次",
+      "legal": true
+    },
+    {
+      "id": "C02",
+      "label": "时点",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "名义与实际主体",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "履约",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "权利行使",
+      "legal": true
+    },
+    {
+      "id": "C06",
+      "label": "争点",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "重建股权取得、登记、转让和出资状态",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "区分股东资格、合同履行与公司内部决议影响",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "按各行为时点核对出资责任和请求对象",
+      "legal": true
+    }
+  ]
+}

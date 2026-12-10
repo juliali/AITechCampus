@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "境外判决与仲裁裁决承认执行核对",
+  "business_id": "LIT-S160",
+  "deliverable": "按来源法域和文书种类列管辖、材料及争议事由，律师可逐项确认欠缺手续。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "来源地",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "文书",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "法律依据",
+      "legal": true
+    },
+    {
+      "id": "C04",
+      "label": "终局及送达",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "资产连接",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "拒绝事由",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "区分境外法院判决和仲裁裁决及作出法域",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "核对效力、认证译文、条约安排及拒绝事由",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "将承认与执行请求、财产及当地程序分别核对",
+      "legal": true
+    }
+  ]
+}

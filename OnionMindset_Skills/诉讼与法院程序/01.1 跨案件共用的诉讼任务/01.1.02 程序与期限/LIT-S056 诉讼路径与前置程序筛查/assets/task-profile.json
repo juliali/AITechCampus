@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "诉讼路径与前置程序筛查",
+  "business_id": "LIT-S056",
+  "deliverable": "形成程序选择单，列出已完成步骤、缺少凭证及错选可能耽误的期限。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "目标",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "可选程序",
+      "legal": true
+    },
+    {
+      "id": "C03",
+      "label": "前置事实",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "既往处理",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "期限风险",
+      "legal": true
+    },
+    {
+      "id": "C06",
+      "label": "下一步",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "从期望救济逆推可用程序及受理条件",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "核对仲裁、复议等前置步骤和例外",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "列出并行程序的依赖及冲突处理",
+      "legal": true
+    }
+  ]
+}

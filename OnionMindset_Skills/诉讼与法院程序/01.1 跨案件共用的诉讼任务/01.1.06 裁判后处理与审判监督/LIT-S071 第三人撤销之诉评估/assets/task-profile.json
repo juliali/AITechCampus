@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "第三人撤销之诉评估",
+  "business_id": "LIT-S071",
+  "deliverable": "列出拟撤销内容、权利受损方式、未参诉原因和需要补证的时间节点。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "原判范围",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "自身权利",
+      "legal": true
+    },
+    {
+      "id": "C03",
+      "label": "损害",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "未参诉原因",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "时间证明",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "重建第三人权利与原裁判之间的影响链",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "核对未参加原诉的原因和知悉时间",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "将撤销范围、证据与其他救济路径作具体比较",
+      "legal": true
+    }
+  ]
+}

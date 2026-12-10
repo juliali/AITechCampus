@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "生效文书履行清单",
+  "business_id": "LIT-S013",
+  "deliverable": "按义务人列金额或行为、触发条件、到期日及证明履行的材料，便于交接。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "义务人",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "受领人",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "主文原句",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "条件与到期",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "履行证明",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "从生效文书提取义务人、项目及履行条件",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "逐项核已履行凭据和剩余义务，分开金额与非金钱事项",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "形成期限、责任人及后续执行交接清单",
+      "legal": true
+    }
+  ]
+}

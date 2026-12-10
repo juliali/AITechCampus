@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "类案关键事实比对",
+  "business_id": "LIT-S008",
+  "deliverable": "生成类案卡，显示审级、争点、共同点、关键差异和可引用段落。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "争点",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "案号审级",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "决定性事实",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "理由位置",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "本案异同",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "引用边界",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "按决定性行为关系检索并去除同一裁判重复入口",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "比较事实、规范时点、证明及判决理由，保留不利类案",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "说明差异如何影响本案及检索覆盖",
+      "legal": false
+    }
+  ]
+}

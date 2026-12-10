@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "指控事实证据矩阵",
+  "business_id": "LIT-S039",
+  "deliverable": "逐项列有罪、无罪和存疑材料，显示缺少哪个行为、主观要素或因果环节的证据。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "指控及要素",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "控方证据",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "反向材料",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "关联推理",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "合理疑点",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "将指控拆为行为、主体、主观要素和结果等具体待证项",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "对应支持、反证和替代解释，检查依赖同源证据",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "明确不足影响哪项指控及应补查什么",
+      "legal": false
+    }
+  ]
+}

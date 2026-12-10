@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "缺陷产品与损害因果材料核对",
+  "business_id": "LIT-S101",
+  "deliverable": "形成生产者、销售者与缺陷证据对照表，标出需保全的实物及检测问题。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "批次",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "环节",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "缺陷与检测",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "替代原因",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "损害",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "留样状态",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "重建产品批次、流通、使用及损害发生过程",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分缺陷、正常风险、不当使用和其他原因",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "将检验材料对应生产销售主体与损失项目",
+      "legal": false
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "庭后代理意见与笔录核对",
+  "business_id": "LIT-S068",
+  "deliverable": "产出笔录补正事项与分争点代理意见，标明哪些事实已确认、哪些仍有争议。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "争点",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "笔录页行",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "实际陈述依据",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "拟补正",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "庭后意见",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "将庭审新增陈述、出示证据和争点变化对照笔录",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分记录纠错、事实争议和法律意见",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "在可用程序内提出具体更正及补充意见并保留反馈",
+      "legal": true
+    }
+  ]
+}

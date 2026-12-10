@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "待证事实与证据对应",
+  "business_id": "LIT-S006",
+  "deliverable": "每项主张能回到证据编号、页码或时间戳；无证和有反证的项目单列。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "要件",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "待证事实",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "责任方",
+      "legal": true
+    },
+    {
+      "id": "C04",
+      "label": "正反证位置",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "推断桥梁",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "缺口",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "把复合主张拆成事实和推理连接",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "实际核原件片段并连接跨页前提、规则与计算，分别列支持及反证",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "将不能证明的环节转成针对性取证动作",
+      "legal": false
+    }
+  ]
+}

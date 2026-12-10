@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "行政处罚程序卷宗核查",
+  "business_id": "LIT-S043",
+  "deliverable": "每个程序节点有日期、经办机关、凭证及缺项，能直接定位告知或听证争点。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "节点",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "行为性质",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "职权依据",
+      "legal": true
+    },
+    {
+      "id": "C04",
+      "label": "实际记录",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "时间",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "争点",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "按实际记录复原调查、告知、听证、决定和送达",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "分别核职权、行为时点的法定条件与事后材料",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "将具体缺陷连接争点而非只按文书缺页定性",
+      "legal": false
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "审查起诉书面意见准备",
+  "business_id": "LIT-S115",
+  "deliverable": "生成分项辩护意见和补查清单，每条连到卷页并注明能够影响的结论。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "指控",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "主位理由",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "备位前提",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "有利及不利证据",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "补查项",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "按审查起诉阶段逐项检验犯罪构成与证据",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "区分法定、存疑、酌定不起诉路径及各自条件",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "将补查需求、排除意见和替代处理条件写成可核查意见",
+      "legal": false
+    }
+  ]
+}

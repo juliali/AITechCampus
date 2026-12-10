@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "被害人损失归因与核算",
+  "business_id": "LIT-S041",
+  "deliverable": "每笔损失列责任行为、证明凭证、已获赔付及需审查的请求范围。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "受损人",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "行为",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "项目",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "关联证据",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "已赔",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "程序与金额",
+      "legal": true
+    },
+    {
+      "id": "A1",
+      "label": "逐损失核受害人、责任行为、损害和因果",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "核金额凭证及既往退赔赔付",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "分开附带民事可请求范围和其他救济",
+      "legal": true
+    }
+  ]
+}

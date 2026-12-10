@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "裁判回应与上诉切入点核对",
+  "business_id": "LIT-S012",
+  "deliverable": "输出逐项对照表，标明原请求、裁判结论、原文位置及可能改变结果的错误。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "请求",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "争点",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "理由页",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "主文项",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "差错影响",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "拟救济",
+      "legal": true
+    },
+    {
+      "id": "A1",
+      "label": "把诉辩请求、证据争点与裁判理由主文逐项对读",
+      "legal": true
+    },
+    {
+      "id": "A2",
+      "label": "区分漏回应、事实认定、规则适用及程序争议",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "说明拟改变哪个判项并接到适当救济",
+      "legal": true
+    }
+  ]
+}

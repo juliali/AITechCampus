@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "民事再审与检察监督路径核对",
+  "business_id": "LIT-S070",
+  "deliverable": "生成分路径材料表，逐项写明事由、原卷位置、新材料及期限疑点。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "救济路径",
+      "legal": true
+    },
+    {
+      "id": "C02",
+      "label": "既往处理",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "具体事由",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "关键材料",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "受理与期限",
+      "legal": true
+    },
+    {
+      "id": "A1",
+      "label": "区分再审申请、检察监督与其他纠错入口",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "将主张对应法定事由及新增材料",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "核对前置处理、期限与重复申请限制并列可行分支",
+      "legal": true
+    }
+  ]
+}

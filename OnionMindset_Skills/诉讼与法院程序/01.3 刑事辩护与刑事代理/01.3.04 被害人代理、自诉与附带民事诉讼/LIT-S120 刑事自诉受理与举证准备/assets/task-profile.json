@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "刑事自诉受理与举证准备",
+  "business_id": "LIT-S120",
+  "deliverable": "交付自诉受理核对单及证据目录，将需公权力调查的事实另列。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "事实",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "自诉案型及依据",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "相对人",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "现有证据",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "待调查",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "附件",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "区分拟控罪名是否属于可自诉范围",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "核对主体、具体被告及已有证据可达到的证明程度",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "比较自诉、控告及其他程序并列材料缺口",
+      "legal": true
+    }
+  ]
+}

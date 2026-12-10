@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "竞业限制履行与违约核对",
+  "business_id": "LIT-S110",
+  "deliverable": "按争议期间列补偿、限制范围及涉嫌竞争证据，标明哪些信息只有推测。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "职责",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "所知秘密",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "限制项",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "实际行为",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "补偿",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "抗辩",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核对竞业约定、实际接触的信息和限制范围",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "对履行期间、补偿支付及竞争活动逐项取证",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "分别核验解除、违约责任和商业秘密请求条件",
+      "legal": true
+    }
+  ]
+}

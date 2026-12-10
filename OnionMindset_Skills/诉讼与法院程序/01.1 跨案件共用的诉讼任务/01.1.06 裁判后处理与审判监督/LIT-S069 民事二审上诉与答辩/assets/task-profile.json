@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "民事二审上诉与答辩",
+  "business_id": "LIT-S069",
+  "deliverable": "形成逐项改判或发回请求与理由，或对每项上诉理由的答辩；新证据单列来源。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "上诉项",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "原判项",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "错误类型",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "原卷或新证",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "请求结果",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "从原判具体认定和处理列上诉攻击点",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "对应审理范围、证据及程序错误构造上诉或答辩理由",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "核对请求、期限和原审未处理事项的路径",
+      "legal": true
+    }
+  ]
+}

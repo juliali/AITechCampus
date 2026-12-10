@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "商品房面积差异核对",
+  "business_id": "LIT-S027",
+  "deliverable": "并列合同面积、实测面积、约定口径及计算式，标出需确认的计价条件。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "约定面积",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "实测口径",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "差额及比例",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "合同方案",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "价款",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "待核",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "核实合同计价方式及测绘口径",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "按面积误差方向、约定与退房选择分别建模",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "核单价、已付及利息来源并保存差额",
+      "legal": false
+    }
+  ]
+}

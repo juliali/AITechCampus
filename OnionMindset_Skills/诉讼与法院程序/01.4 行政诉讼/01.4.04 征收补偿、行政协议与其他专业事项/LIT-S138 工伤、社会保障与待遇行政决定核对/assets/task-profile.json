@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "name": "工伤、社会保障与待遇行政决定核对",
+  "business_id": "LIT-S138",
+  "deliverable": "生成决定理由与反证表，分别列行政争议及需另循劳动争议程序的事项。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "被诉决定",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "机关",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "拒绝理由",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "证据与反证",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "另循路径",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "明确被诉的是认定、鉴定还是待遇行政决定",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "对应申请主体、行为时材料和适用条件",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "核对程序分工及各决定之间的依赖而不混同",
+      "legal": true
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "跨材料事实冲突核对",
+  "business_id": "LIT-S007",
+  "deliverable": "产出并排引文及原件位置，列明冲突影响哪项认定、还需调哪份材料。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "争议字段",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "两处原文",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "形成时间",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "是否同源",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "影响",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "补查",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "先核是否同一对象、时点和命题",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "并排核原件、文字层、OCR和形成版本，区分识别噪声与事实不相容",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "定位冲突影响及可区分解释的原件或询问",
+      "legal": false
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "征收补偿方案与个户核算",
+  "business_id": "LIT-S136",
+  "deliverable": "形成逐项补偿差额、评估异议及行为时间线，明确争议对象。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "标的",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "权属",
+      "legal": true
+    },
+    {
+      "id": "C03",
+      "label": "核定与主张面积",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "单价",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "差额",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "评估异议",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "区分征收决定、补偿方案和个户处理",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "核对权利人、面积、用途、基准日及已付款",
+      "legal": true
+    },
+    {
+      "id": "A3",
+      "label": "逐项复算补偿并说明争议项目和救济对象",
+      "legal": true
+    }
+  ]
+}

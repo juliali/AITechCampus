@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "建设工程价款对账",
+  "business_id": "LIT-S028",
+  "deliverable": "分合同价、变更、签证、计量和已付款列底稿，每项标明确认人及争议差额。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "分项",
+      "legal": false
+    },
+    {
+      "id": "C02",
+      "label": "结算文本",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "计量与单价",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "签证",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "已付款",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "争议",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "按争议工程范围选结算文本及有效变更",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "核工程量、签证、验收、已付及保留金，区分审计意见与约定效果",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "逐项说明结算依据并复算",
+      "legal": false
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "刑罚执行变更材料核对",
+  "business_id": "LIT-S125",
+  "deliverable": "分别输出减刑、假释或暂予监外执行事项的材料缺口与需核实机关。",
+  "criteria": [
+    {
+      "id": "C01",
+      "label": "程序",
+      "legal": true
+    },
+    {
+      "id": "C02",
+      "label": "刑种及执行期",
+      "legal": false
+    },
+    {
+      "id": "C03",
+      "label": "条件",
+      "legal": false
+    },
+    {
+      "id": "C04",
+      "label": "证明机关与日期",
+      "legal": false
+    },
+    {
+      "id": "C05",
+      "label": "矛盾",
+      "legal": false
+    },
+    {
+      "id": "C06",
+      "label": "补件",
+      "legal": false
+    },
+    {
+      "id": "A1",
+      "label": "明确申请的减刑、假释或暂予监外执行路径",
+      "legal": false
+    },
+    {
+      "id": "A2",
+      "label": "核对执行阶段、表现和医学等材料的来源与时间",
+      "legal": false
+    },
+    {
+      "id": "A3",
+      "label": "将法定条件、排除情形及审批结果分开记录",
+      "legal": true
+    }
+  ]
+}
